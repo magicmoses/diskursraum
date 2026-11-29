@@ -8,7 +8,7 @@
       "source_id": "tagesschau",
       "source": "Tagesschau (ARD)",
       "bias": "neutral",
-      "article_count": 167,
+      "article_count": 166,
       "sample_titles": [
         "Warum das Aus der Ford-Produktion Saarlouis bisher kaum geschadet hat",
         "Wirkt Lohnverzicht für den Standort NRW?",
@@ -32,8 +32,8 @@
           "count": 7
         },
         {
-          "emotion": "annoyance",
-          "count": 5
+          "emotion": "curiosity",
+          "count": 4
         }
       ]
     },
@@ -41,18 +41,18 @@
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 96,
+      "article_count": 97,
       "sample_titles": [
+        "Kolumne „Mein Urteil“: Ist es für einen Betriebsrat nie zu spät?",
         "Neue Zahlen der BA: Schulden und ein trüber Arbeitsmarkt",
         "Großbritannien: Streit um das Ölfeld Rosebank wird zur Zerreißprobe für Labour",
-        "IG-Metall-Chefin Benner: „Die 35-Stunden-Woche bleibt“",
-        "Bundesregierung: Bundestag verabschiedet Haushalt 2027 mit 555,9 Milliarden Euro"
+        "IG-Metall-Chefin Benner: „Die 35-Stunden-Woche bleibt“"
       ],
       "urls": [
+        "https://www.faz.net/aktuell/karriere-hochschule/mein-urteil/arbeitsrecht-und-mitbestimmung-betriebsraete-koennen-auch-spaet-rechte-haben-accg-201711722.html",
         "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/bundesarbeitsagentur-schulden-von-zehn-milliarden-und-trueber-arbeitsmarkt-201723118.html",
         "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/oelfeld-rosebank-spaltet-labour-rebellion-gegen-andy-burnham-201723867.html",
-        "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/christiane-benner-verteidigt-die-35-stunden-woche-der-ig-metall-201722993.html",
-        "https://www.faz.net/video/bundestag-verabschiedet-haushalt-2027-mit-555-9-milliarden-euro-201724554.html"
+        "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/christiane-benner-verteidigt-die-35-stunden-woche-der-ig-metall-201722993.html"
       ],
       "dominant_emotion": "anger",
       "top_emotions": [
@@ -66,7 +66,7 @@
         },
         {
           "emotion": "optimism",
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -107,7 +107,7 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 66,
+      "article_count": 65,
       "sample_titles": [
         "Kommentar: Die Tarifpartner haben geliefert – jetzt ist Merz dran",
         "Morning Briefing: SAP zeigt, wie KI den Arbeitsmarkt wirklich verändert",
@@ -136,11 +136,44 @@
         }
       ]
     },
+    "ntv": {
+      "source_id": "ntv",
+      "source": "n-tv",
+      "bias": "right-conservative",
+      "article_count": 57,
+      "sample_titles": [
+        "Mehr Hürden bei der Rente mit 63: Klingbeil lobt Schweitzers Renten-Vorschlag als \"klugen Kompromiss\"",
+        "Fachkräfte auch in Krise gefragt: Nahles erwartet Aufschwung am Arbeitsmarkt frühestens im Sommer",
+        "Experte für Viertagewoche: Fällt jetzt die 35-Stunden-Woche bei VW?",
+        "Mehr als 2,9 Millionen ohne Job: Arbeitsmarkt bleibt schwach - 51.000 Arbeitslose mehr als vor einem Jahr"
+      ],
+      "urls": [
+        "https://www.n-tv.de/politik/Klingbeil-verteidigt-Schweitzers-Rentenreform-Vorschlag-gegen-massive-Kritik-id31589772.html",
+        "https://www.n-tv.de/wirtschaft/Nahles-erwartet-Aufschwung-am-Arbeitsmarkt-fruehestens-im-Sommer-id31587731.html",
+        "https://www.n-tv.de/wirtschaft/Faellt-jetzt-die-35-Stunden-Woche-bei-VW-id31586657.html",
+        "https://www.n-tv.de/wirtschaft/Arbeitsmarkt-bleibt-schwach-51-000-Arbeitslose-mehr-als-vor-einem-Jahr-id31584340.html"
+      ],
+      "dominant_emotion": "disapproval",
+      "top_emotions": [
+        {
+          "emotion": "disapproval",
+          "count": 4
+        },
+        {
+          "emotion": "confusion",
+          "count": 3
+        },
+        {
+          "emotion": "optimism",
+          "count": 3
+        }
+      ]
+    },
     "spiegel": {
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 58,
+      "article_count": 55,
       "sample_titles": [
         "IG Metall und Arbeitgeber einigen sich: Das Herz der Wirtschaft schlägt noch – Meinung",
         "News: Bundestag stimmt über umstrittenen Haushalt 2027 ab, Black Friday, Tech-Bros",
@@ -169,55 +202,22 @@
         }
       ]
     },
-    "ntv": {
-      "source_id": "ntv",
-      "source": "n-tv",
-      "bias": "right-conservative",
-      "article_count": 56,
-      "sample_titles": [
-        "Fachkräfte auch in Krise gefragt: Nahles erwartet Aufschwung am Arbeitsmarkt frühestens im Sommer",
-        "Experte für Viertagewoche: Fällt jetzt die 35-Stunden-Woche bei VW?",
-        "Mehr als 2,9 Millionen ohne Job: Arbeitsmarkt bleibt schwach - 51.000 Arbeitslose mehr als vor einem Jahr",
-        "Konzern zeigt sich unbeeindruckt: Verdi will am Black Friday elf Amazon-Standorte lahmlegen"
-      ],
-      "urls": [
-        "https://www.n-tv.de/wirtschaft/Nahles-erwartet-Aufschwung-am-Arbeitsmarkt-fruehestens-im-Sommer-id31587731.html",
-        "https://www.n-tv.de/wirtschaft/Faellt-jetzt-die-35-Stunden-Woche-bei-VW-id31586657.html",
-        "https://www.n-tv.de/wirtschaft/Arbeitsmarkt-bleibt-schwach-51-000-Arbeitslose-mehr-als-vor-einem-Jahr-id31584340.html",
-        "https://www.n-tv.de/wirtschaft/Verdi-macht-Amazon-Druck-Warnstreiks-am-Black-Friday-elf-Standorte-betroffen-id31583171.html"
-      ],
-      "dominant_emotion": "disapproval",
-      "top_emotions": [
-        {
-          "emotion": "disapproval",
-          "count": 4
-        },
-        {
-          "emotion": "confusion",
-          "count": 3
-        },
-        {
-          "emotion": "optimism",
-          "count": 3
-        }
-      ]
-    },
     "taz": {
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 52,
+      "article_count": 53,
       "sample_titles": [
+        "Geplante Rentenreform: Kritik an Schweitzers Gesetzentwurf",
         "Tarifeinigung Metall- und Elektrobranche: Standortzusage an erster Stelle",
         "Raus aus der China-Falle: Aufbruch nach Indien",
-        "Tarifeinigung der IG Metall: Bob Dylan hat recht",
-        "Gewerkschaft in NRW: Angeblich Hunderte Protestaustritte bei Verdi"
+        "Tarifeinigung der IG Metall: Bob Dylan hat recht"
       ],
       "urls": [
+        "https://taz.de/Geplante-Rentenreform/!6234030/",
         "https://taz.de/Tarifeinigung-Metall--und-Elektrobranche/!6233782/",
         "https://taz.de/Raus-aus-der-China-Falle/!6233477/",
-        "https://taz.de/Tarifeinigung-der-IG-Metall/!6233778/",
-        "https://taz.de/Gewerkschaft-in-NRW/!6233631/"
+        "https://taz.de/Tarifeinigung-der-IG-Metall/!6233778/"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -239,18 +239,18 @@
       "source_id": "stern",
       "source": "Stern",
       "bias": "left-liberal",
-      "article_count": 43,
+      "article_count": 44,
       "sample_titles": [
+        "Autokonzern in der Krise: Lies attackiert VW im Tarifstreit: „Keine Art des Umgangs“",
         "Arbeitsmarkt: Schweitzer sorgt sich um Jobchancen junger Leute",
         "Handel: Kaum Beteiligung am ersten Amazon-Warnstreik in Gera",
-        "Nach Verhandlungsmarathon: Einigung im Tarifkonflikt der Metall- und Elektroindustrie",
-        "Mossad-Eklat: Nach Protestaktion: Klöckner fordert Konsequenzen für Linken-Poltikerinnen"
+        "Nach Verhandlungsmarathon: Einigung im Tarifkonflikt der Metall- und Elektroindustrie"
       ],
       "urls": [
+        "https://www.stern.de/wirtschaft/news/autokonzern-in-der-krise--lies-attackiert-vw-im-tarifstreit---keine-art-des-umgangs--38623466.html",
         "https://www.stern.de/gesellschaft/regional/nordrhein-westfalen/arbeitsmarkt--schweitzer-sorgt-sich-um-jobchancen-junger-leute-38619586.html",
         "https://www.stern.de/gesellschaft/regional/thueringen/handel--kaum-beteiligung-am-ersten-amazon-warnstreik-in-gera-38615108.html",
-        "https://www.stern.de/news/nach-verhandlungsmarathon--einigung-im-tarifkonflikt-der-metall--und-elektroindustrie-38613308.html",
-        "https://www.stern.de/politik/deutschland/julia-kloeckner-fordert-harte-folgen-fuer-linken-blockade-nach-eklat-38608862.html"
+        "https://www.stern.de/news/nach-verhandlungsmarathon--einigung-im-tarifkonflikt-der-metall--und-elektroindustrie-38613308.html"
       ],
       "dominant_emotion": "excitement",
       "top_emotions": [
@@ -272,7 +272,7 @@
       "source_id": "bild",
       "source": "BILD",
       "bias": "populist-mixed",
-      "article_count": 33,
+      "article_count": 32,
       "sample_titles": [
         "Ausgerechnet am Black Friday - ver.di bestreikt elf Amazon-Standorte",
         "Nach Urteilen zu Stuttgart-Krawallen - Polizei-Gewerkschaft greift Eintrachts Hellmann an",
@@ -305,18 +305,18 @@
       "source_id": "zdf",
       "source": "ZDF heute",
       "bias": "neutral",
-      "article_count": 29,
+      "article_count": 30,
       "sample_titles": [
+        "\"Vermurkster Versuch\": Kritik an Schweitzers Rentenentwurf",
         "Weniger Arbeitslose - aber keine Belebung am Arbeitsmarkt",
         "Inklusiver Arbeitsplatz: \"Dann habe ich das alles geschafft\"",
-        "IG Metall und Arbeitgeber: Einigung im Tarifstreit",
-        "Verdi drängt auf bessere Bedingungen bei Paketzustellung"
+        "IG Metall und Arbeitgeber: Einigung im Tarifstreit"
       ],
       "urls": [
+        "https://www.zdfheute.de/politik/deutschland/rente-schweitzer-vorschlag-reaktionen-100.html",
         "https://www.zdfheute.de/wirtschaft/arbeitslosigkeit-deutschland-arbeitsmarkt-november-100.html",
         "https://www.zdfheute.de/wirtschaft/arbeitsmarkt-behinderung-inklusion-bahn-aktion-mensch-100.html",
-        "https://www.zdfheute.de/wirtschaft/unternehmen/ig-metall-tarifstreit-einigung-100.html",
-        "https://www.zdfheute.de/politik/deutschland/verdi-forderung-entlastung-paketboten-100.html"
+        "https://www.zdfheute.de/wirtschaft/unternehmen/ig-metall-tarifstreit-einigung-100.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -470,18 +470,18 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 18,
+      "article_count": 19,
       "sample_titles": [
+        "Drei wirtschaftliche Lichtblicke – und die Krise dahinter",
         "Nachfragemangel statt Fachkräftemangel",
         "Die KI-Revolution wird den Arbeitsmarkt radikal umwälzen",
-        "Jobcenter vermitteln immer weniger Bürgergeldempfänger in Arbeit",
-        "Linksextremisten und Anarchisten unterwandern Demonstrationen"
+        "Jobcenter vermitteln immer weniger Bürgergeldempfänger in Arbeit"
       ],
       "urls": [
+        "https://jungefreiheit.de/wirtschaft/drei-wirtschaftliche-lichtblicke-und-die-krise-dahinter.html",
         "https://jungefreiheit.de/meinung/nachfragemangel-statt-fachkraeftemangel.html",
         "https://jungefreiheit.de/meinung/die-ki-revolution-wird-den-arbeitsmarkt-radikal-umwaelzen.html",
-        "https://jungefreiheit.de/wirtschaft/jobcenter-vermitteln-immer-weniger-buergergeldempfaenger-in-arbeit.html",
-        "https://jungefreiheit.de/deutschland/linksextremisten-und-anarchisten-unterwandern-demonstrationen.html"
+        "https://jungefreiheit.de/wirtschaft/jobcenter-vermitteln-immer-weniger-buergergeldempfaenger-in-arbeit.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -562,24 +562,24 @@
     }
   },
   "bias_distribution": {
-    "right-conservative": 137,
-    "conservative-liberal": 120,
-    "left-liberal": 144,
-    "populist-mixed": 33,
+    "right-conservative": 138,
+    "left-liberal": 142,
     "neutral": 199,
-    "far-right": 49,
-    "left": 52,
-    "economic-liberal": 66
+    "far-right": 50,
+    "conservative-liberal": 121,
+    "left": 53,
+    "populist-mixed": 32,
+    "economic-liberal": 65
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Trotz unterschiedlicher politischer Ausrichtung betonen fast alle deutschen Medien, dass der Fachkräftemangel ein zentrales strukturelles Problem bleibt und dass sowohl die Rückkehr von im Ausland tätigen Deutschen als auch gezielte Qualifizierungs‑ und Umschulungsprogramme als notwendige Gegenmaßnahmen hervorgehoben werden. Gleichzeitig wird in den Berichten von rechts‑ bis links‑orientierten Quellen die Bedeutung von Tarifabschlüssen und einer stabilen Tarifbindung als Schlüssel zur Sicherung von Beschäftigung und Lohnniveau hervorgehoben. Schließlich einigt sich der Diskurs darauf, dass Digitalisierung und Automatisierung den Arbeitsmarkt grundlegend verändern und deshalb ein verstärktes Augenmerk auf berufliche Weiterbildung, digitale Kompetenzen und lebenslanges Lernen gelegt werden muss.",
-      "controversial_points": "Der Streit um den Mindestlohn spaltet konservative Wirtschaftskreise, die Flexibilität fordern, und linke Kräfte, die soziale Gerechtigkeit betonen. Tarifbindung wird zum Frontkampf zwischen Gewerkschaften, die Lohn- und Mitbestimmungsrechte sichern wollen, und Arbeitgeberverbänden, die Wettbewerbsfähigkeit betonen. Fachkräftemangel löst Debatten über Rückkehr ausländischer Deutscher, Einwanderung und Qualifizierungsprogramme, wobei rechte Medien Migration als Belastung darstellen. Digitalisierung und Plattformarbeit erzeugen Spannungen zwischen Befürwortern von Flexibilisierung, die Produktivität betonen, und Kritikern, die prekäre Arbeitsbedingungen fürchten."
+      "shared_perspectives": "Synthese nicht verfügbar.",
+      "controversial_points": "Der Streit um den Mindestlohn spaltet Arbeitgeber, die Flexibilität fordern, und Gewerkschaften, die soziale Gerechtigkeit betonen. Tarifbindung wird zum politischen Frontmann, weil Liberale mehr Unternehmensfreiheit wollen, während Linke kollektive Sicherheit fordern. Fachkräftemangel erzeugt Konflikt zwischen Rückholungsversprechen für deutsche Expats und Forderungen nach besserer Ausbildung im Land. Digitalisierung und Plattformarbeit treiben Debatten über Scheinselbstständigkeit an, weil Sozialstaat und Unternehmen unterschiedliche Kostenverteilungen erwarten."
     },
     "en": {
-      "shared_perspectives": "Across the spectrum German outlets agree that the acute shortage of qualified workers is the main bottleneck for economic recovery, prompting calls for the return of emigrated talent and intensified reskilling programmes linked to digitalisation. Simultaneously there is broad consensus that collective bargaining and the preservation of the 35‑hour work week remain central to social stability, even as employers demand more flexibility in models such as four‑day weeks or remote work. Finally most reports stress that any adjustment to the minimum‑wage or mini‑job regime must balance wage growth with the risk of undermining employment levels, reflecting a shared concern for protecting the labour market while modernising it.",
-      "controversial_points": "The clash between market liberalism and collective bargaining defines the debate over minimum wage and wage floors. Employers demand flexibility while unions push for job security, creating a structural tension over work time models. Digitalization and platform work force a conflict between skill‑upgrade responsibilities of the state and profit‑driven automation strategies. Social security reforms pit basic‑income advocates against fiscal conservatives, exposing divergent visions of welfare sustainability."
+      "shared_perspectives": "Across the spectrum German outlets agree that the labour market shows a paradox of low unemployment yet persistent vacancies, especially for skilled workers, prompting calls for the return of emigrated professionals and a strong push for vocational training and reskilling. There is a broad consensus that collective bargaining, highlighted by recent tariff settlements in the metal and engineering sectors, is essential to preserve industrial competitiveness while granting firms the flexibility needed to adapt to digitalisation and automation. Even critics of welfare reforms converge on the view that pension and basic‑income proposals must be balanced against fiscal constraints and demographic pressures.",
+      "controversial_points": "The clash between market‑oriented reforms and social‑democratic protectionism defines the debate over minimum wage and basic income. Unions demand collective bargaining power while employers push for flexible contracts and platform work. Digitalization and automation create a skills shortage, pitting calls for state‑funded reskilling against corporate training autonomy. Regional disparities and migration concerns fuel right‑wing narratives linking unemployment spikes to immigration, opposing liberal integration policies."
     }
   },
-  "cached_at": "2026-11-28T13:28:42.939855"
+  "cached_at": "2026-11-29T13:23:57.191331"
 }

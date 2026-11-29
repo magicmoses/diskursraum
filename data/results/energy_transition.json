@@ -1,14 +1,14 @@
 {
   "topic_id": "energy_transition",
   "topic_label": "Energiewende",
-  "article_count": 627,
-  "candidate_count": 627,
+  "article_count": 620,
+  "candidate_count": 620,
   "outlets": {
     "tagesschau": {
       "source_id": "tagesschau",
       "source": "Tagesschau (ARD)",
       "bias": "neutral",
-      "article_count": 77,
+      "article_count": 75,
       "sample_titles": [
         "Stahl unter Strom: Plettenberger Firma produziert grünen Wasserstoff selbst",
         "Mit Gas, Solar und Wärmepumpen: Kombi-Heizkraftwerk in Ohrdruf in Betrieb",
@@ -25,7 +25,7 @@
       "top_emotions": [
         {
           "emotion": "curiosity",
-          "count": 9
+          "count": 8
         },
         {
           "emotion": "optimism",
@@ -41,7 +41,7 @@
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 65,
+      "article_count": 63,
       "sample_titles": [
         "Photovoltaik und Biogas: Die Energiewende ist mehr als eine Kostenrechnung",
         "Saudi-Arabiens Strategie: Das saudische Paradox: Ökostrom fördern, um Öl zu exportieren",
@@ -58,7 +58,7 @@
       "top_emotions": [
         {
           "emotion": "optimism",
-          "count": 11
+          "count": 10
         },
         {
           "emotion": "annoyance",
@@ -74,18 +74,18 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 61,
+      "article_count": 62,
       "sample_titles": [
+        "Interview: Achim Steiner: „Donald Trump hat der Energiewende einen kräftigen Schub gegeben“",
         "Stromversorgung: Industrie fordert schnellen Ausbau der Leitungsnetze",
         "Energie: Nur eine ähnlich große Volkswirtschaft hat höhere Strompreise als Deutschland",
-        "Energie: Finanzministerium erwägt Einstieg bei Netzbetreiber Amprion",
-        "Energie: Gasimporteur VNG sichert sich für 18 Jahre Gas aus Norwegen – pro Jahr bis zu 15,3 Terawattstunden"
+        "Energie: Finanzministerium erwägt Einstieg bei Netzbetreiber Amprion"
       ],
       "urls": [
+        "https://www.handelsblatt.com/politik/deutschland/achim-steiner-donald-trump-hat-der-energiewende-einen-kraeftigen-schub-gegeben/100271994.html",
         "https://www.handelsblatt.com/politik/deutschland/stromversorgung-industrie-fordert-schnellen-ausbau-der-leitungsnetze/100272769.html",
         "https://www.handelsblatt.com/politik/deutschland/energie-so-teuer-sind-strom-und-gas-in-deutschland-im-weltweiten-vergleich/100272128.html",
-        "https://www.handelsblatt.com/unternehmen/energie/energie-finanzministerium-erwaegt-einstieg-bei-netzbetreiber-amprion/100272487.html",
-        "https://www.handelsblatt.com/unternehmen/energie/energie-gasimporteur-vng-sichert-sich-fuer-18-jahre-gas-aus-norwegen/100271645.html"
+        "https://www.handelsblatt.com/unternehmen/energie/energie-finanzministerium-erwaegt-einstieg-bei-netzbetreiber-amprion/100272487.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -103,11 +103,44 @@
         }
       ]
     },
+    "ntv": {
+      "source_id": "ntv",
+      "source": "n-tv",
+      "bias": "right-conservative",
+      "article_count": 59,
+      "sample_titles": [
+        "Spuren führen auch nach Russland: Dobrindt: Deutschland \"Tag und Nacht\" Ziel von Sabotage-Attacken",
+        "Weidel schlägt Treffen aus: AfD streitet über Gaslieferungen aus Russland",
+        "Kartellamt legt Bericht vor: Keine günstigeren Strom- und Gaspreise in Sicht",
+        "Jackery Explorer 1000 Plus v2: Diese Powerstation ist gut, günstig und ausbaufähig"
+      ],
+      "urls": [
+        "https://www.n-tv.de/politik/Dobrindt-Deutschland-Tag-und-Nacht-Ziel-von-Sabotage-Attacken-id31589874.html",
+        "https://www.n-tv.de/politik/AfD-streitet-ueber-Gaslieferungen-aus-Russland-id31583774.html",
+        "https://www.n-tv.de/wirtschaft/Keine-guenstigeren-Strom-und-Gaspreise-in-Sicht-id31576459.html",
+        "https://www.n-tv.de/technik/Diese-Powerstation-ist-gut-guenstig-und-ausbaufaehig-id31557259.html"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 6
+        },
+        {
+          "emotion": "disapproval",
+          "count": 2
+        },
+        {
+          "emotion": "annoyance",
+          "count": 2
+        }
+      ]
+    },
     "tichys": {
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 59,
+      "article_count": 58,
       "sample_titles": [
         "Schuldenkanzler Merz: 210 Milliarden auf Pump – Niederlage für Staatsstiftung – TE-Wecker am 25. November 2026",
         "Regierung aktiviert Notfall-Kraftwerke: Gas wird knapp",
@@ -136,22 +169,22 @@
         }
       ]
     },
-    "ntv": {
-      "source_id": "ntv",
-      "source": "n-tv",
-      "bias": "right-conservative",
-      "article_count": 58,
+    "stern": {
+      "source_id": "stern",
+      "source": "Stern",
+      "bias": "left-liberal",
+      "article_count": 49,
       "sample_titles": [
-        "Weidel schlägt Treffen aus: AfD streitet über Gaslieferungen aus Russland",
-        "Kartellamt legt Bericht vor: Keine günstigeren Strom- und Gaspreise in Sicht",
-        "Jackery Explorer 1000 Plus v2: Diese Powerstation ist gut, günstig und ausbaufähig",
-        "Grüne fordern mehr Erneuerbare: Teures Gas könnte Strompreis im Winter um mehr als 60 Prozent verteuern"
+        "Insel Usedom: 300.000 Euro Schaden bei Brand von Kulturscheune",
+        "Karte Energiekosten: Die Stromsteuer sinkt, doch Ihre Rechnung wird trotzdem steigen",
+        "Energiewende: Mühlenbeck wird zum Strom-Drehkreuz im Norden",
+        "Nach eigenen Angaben: Windkraftbetrüger Holt offenbar in Dubai auf freiem Fuß"
       ],
       "urls": [
-        "https://www.n-tv.de/politik/AfD-streitet-ueber-Gaslieferungen-aus-Russland-id31583774.html",
-        "https://www.n-tv.de/wirtschaft/Keine-guenstigeren-Strom-und-Gaspreise-in-Sicht-id31576459.html",
-        "https://www.n-tv.de/technik/Diese-Powerstation-ist-gut-guenstig-und-ausbaufaehig-id31557259.html",
-        "https://www.n-tv.de/wirtschaft/Teures-Gas-koennte-Strompreis-im-Winter-um-mehr-als-60-Prozent-verteuern-id31555248.html"
+        "https://www.stern.de/gesellschaft/regional/mecklenburg-vorpommern/insel-usedom--300-000-euro-schaden-bei-brand-von-kulturscheune-38623474.html",
+        "https://www.stern.de/wirtschaft/strom--und-gaspreise--hoehere-tarife-fressen-entlastung-auf-38583688.html",
+        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/energiewende--muehlenbeck-wird-zum-strom-drehkreuz-im-norden-38584444.html",
+        "https://www.stern.de/panorama/verbrechen/windkraftbetrueger-hendrik-holt-offenbar-in-dubai-auf-freiem-fuss-38565482.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -160,12 +193,12 @@
           "count": 6
         },
         {
-          "emotion": "disapproval",
-          "count": 2
+          "emotion": "curiosity",
+          "count": 3
         },
         {
-          "emotion": "annoyance",
-          "count": 2
+          "emotion": "disapproval",
+          "count": 1
         }
       ]
     },
@@ -173,7 +206,7 @@
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 51,
+      "article_count": 48,
       "sample_titles": [
         "Ruhestätte der Castoren: In der nutzlosen Atomfabrik",
         "Französisches AKW Tricastin-1: Laufzeitverlängerung gegen geltendes Völkerrecht",
@@ -202,44 +235,11 @@
         }
       ]
     },
-    "stern": {
-      "source_id": "stern",
-      "source": "Stern",
-      "bias": "left-liberal",
-      "article_count": 50,
-      "sample_titles": [
-        "Karte Energiekosten: Die Stromsteuer sinkt, doch Ihre Rechnung wird trotzdem steigen",
-        "Energiewende: Mühlenbeck wird zum Strom-Drehkreuz im Norden",
-        "Nach eigenen Angaben: Windkraftbetrüger Holt offenbar in Dubai auf freiem Fuß",
-        "LNG-Terminal Stade: Erstes Gas soll in Stader LNG-Terminal fließen"
-      ],
-      "urls": [
-        "https://www.stern.de/wirtschaft/strom--und-gaspreise--hoehere-tarife-fressen-entlastung-auf-38583688.html",
-        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/energiewende--muehlenbeck-wird-zum-strom-drehkreuz-im-norden-38584444.html",
-        "https://www.stern.de/panorama/verbrechen/windkraftbetrueger-hendrik-holt-offenbar-in-dubai-auf-freiem-fuss-38565482.html",
-        "https://www.stern.de/gesellschaft/regional/niedersachsen-bremen/lng-terminal-stade--erstes-gas-soll-in-stader-lng-terminal-fliessen-38555392.html"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 6
-        },
-        {
-          "emotion": "curiosity",
-          "count": 4
-        },
-        {
-          "emotion": "disapproval",
-          "count": 1
-        }
-      ]
-    },
     "spiegel": {
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 34,
+      "article_count": 33,
       "sample_titles": [
         "Thanksgiving: Sturm legt Ostküste lahm – Parade in New York verschoben",
         "Stromsteuer-Senkung: Warum die Regierung hoffen muss, dass Strom teuer bleibt",
@@ -272,18 +272,18 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 30,
+      "article_count": 32,
       "sample_titles": [
+        "Taiwans Bevölkerung will zurück zur Atomkraft – Regierung zum Handeln aufgefordert",
+        "Wenn die Zimmertemperatur zum Beziehungskiller wird",
         "Ein Deutschland, das möglich gewesen wäre",
-        "„Alle 19 Minuten schließt ein Unternehmen in Deutschland“",
-        "EU verlängert Staatshilfen bis 2027 – Unternehmen und Landwirte profitieren",
-        "Sein Opa erfand die Atombombe – er setzt auf Kernenergie 2.0 und kritisiert Deutschland"
+        "„Alle 19 Minuten schließt ein Unternehmen in Deutschland“"
       ],
       "urls": [
+        "https://www.welt.de/politik/ausland/article6b0b12a97df78695bac970ce/taiwan-bevoelkerung-will-laut-referendum-zurueck-zur-atomkraft.html",
+        "https://www.welt.de/kultur/article6afdc94ca0547afb26e78fa7/thermostat-wars-wenn-die-zimmertemperatur-zum-beziehungskiller-wird.html",
         "https://www.welt.de/wissenschaft/plus6b08176c7af5dee5d20ac90d/verpasste-zukunft-besuch-in-einem-deutschland-das-moeglich-gewesen-waere.html",
-        "https://www.welt.de/videos/video6b0700f6d4a4a3142c57381a/frohnmaier-bei-meinungsfreiheit-alle-19-minuten-schliesst-ein-unternehmen-in-deutschland.html",
-        "https://www.welt.de/wirtschaft/article6b06ee6dc75e09cb88d15b5e/wegen-energiekrise-eu-verlaengert-staatshilfen-bis-2027-unternehmen-und-landwirte-profitieren.html",
-        "https://www.welt.de/wirtschaft/plus6b02cee725b618a0b5d5bba8/sein-grossvater-erfand-die-atombombe-er-setzt-auf-kernenergie-2-0-und-kritisiert-deutschland.html"
+        "https://www.welt.de/videos/video6b0700f6d4a4a3142c57381a/frohnmaier-bei-meinungsfreiheit-alle-19-minuten-schliesst-ein-unternehmen-in-deutschland.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -338,18 +338,18 @@
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 22,
+      "article_count": 23,
       "sample_titles": [
+        "Taiwans Hauptstadt Taipeh bleibt in konservativer Hand – zur Freude Pekings",
         "PODCAST «NZZ WEEKEND» - «Eine Beziehung ist wie ein Kernkraftwerk. Wenn sie funktioniert, liefert sie Energie, wenn nicht, droht Zerstörung», sagt Matthias Neuenschwander",
         "Nach dem Eklat an der COP31 in Antalya: Es braucht weniger und kleinere Klimakonferenzen",
-        "Lieben die Deutschen ihre Demokratie? Niemand weiss es. Denn verteidigen sollen sie andere",
-        "KOMMENTAR - Die globale Klimapolitik erleidet einen Realitätsschock"
+        "Lieben die Deutschen ihre Demokratie? Niemand weiss es. Denn verteidigen sollen sie andere"
       ],
       "urls": [
+        "https://www.nzz.ch/international/taiwans-hauptstadt-taipeh-bleibt-in-konservativer-hand-zur-freude-pekings-ld.10077154",
         "https://www.nzz.ch/podcast/eine-beziehung-ist-wie-ein-kernkraftwerk-wenn-sie-funktioniert-liefert-sie-energie-wenn-nicht-droht-zerstoerung-sagt-matthias-neuenschwander-ld.10074279",
         "https://www.nzz.ch/pro/nach-eklat-an-der-cop31-in-antalya-es-braucht-weniger-und-kleinere-klimakonferenzen-ld.10073611",
-        "https://www.nzz.ch/meinung/lieben-die-deutschen-ihre-demokratie-niemand-weiss-es-denn-verteidigen-sollen-sie-andere-ld.10065316",
-        "https://www.nzz.ch/pro/cop31-gescheitert-klimapolitik-im-realitaetsschock-energiewende-geht-weiter-ld.10071537"
+        "https://www.nzz.ch/meinung/lieben-die-deutschen-ihre-demokratie-niemand-weiss-es-denn-verteidigen-sollen-sie-andere-ld.10065316"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -371,7 +371,7 @@
       "source_id": "zdf",
       "source": "ZDF heute",
       "bias": "neutral",
-      "article_count": 22,
+      "article_count": 21,
       "sample_titles": [
         "Tag des offenen Heizungskellers",
         "Trump, Putin und Xi wollen Dialog über atomare Risiken",
@@ -503,7 +503,7 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 13,
+      "article_count": 12,
       "sample_titles": [
         "Nordkoreas Atomprogramm: Nordkorea baut Anlage zur Urananreicherung offenbar weiter aus",
         "Energienetze in der EU: EU will Genehmigungen für Stromnetze und Speicher beschleunigen",
@@ -516,13 +516,8 @@
         "https://www.zeit.de/wissenschaft/umwelt/2026-11/rechenzentren-usa-stromverbrauch-co2-klimawandel-harvard-studie",
         "https://www.zeit.de/news/2026-11/15/ein-akw-an-der-emsmuendung-protest-in-der-grenzregion"
       ],
-      "dominant_emotion": "annoyance",
-      "top_emotions": [
-        {
-          "emotion": "annoyance",
-          "count": 1
-        }
-      ]
+      "dominant_emotion": "neutral",
+      "top_emotions": []
     },
     "cicero": {
       "source_id": "cicero",
@@ -571,24 +566,24 @@
     }
   },
   "bias_distribution": {
-    "far-right": 103,
-    "right-conservative": 88,
-    "conservative-liberal": 91,
-    "left": 51,
-    "left-liberal": 113,
-    "economic-liberal": 61,
-    "neutral": 103,
+    "right-conservative": 91,
+    "left-liberal": 110,
+    "economic-liberal": 62,
+    "conservative-liberal": 90,
+    "far-right": 102,
+    "left": 48,
+    "neutral": 100,
     "populist-mixed": 17
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im gesamten deutschen Mediendiskurs wird die stark steigende Strompreisentwicklung als zentrales Problem benannt, das sowohl private Haushalte als auch die Industrie belastet und nachdrücklich nach preisstabilisierenden Maßnahmen verlangt wird. Gleichzeitig besteht ein breiter Konsens darüber, dass der Ausbau der Übertragungsnetze die entscheidende Engstelle darstellt, ohne die die Integration erneuerbarer Energien und die Versorgungssicherheit nicht gewährleistet werden können. Darüber hinaus wird von fast allen Seiten betont, dass das aktuelle Tempo der Energiewende das Risiko von Versorgungslücken birgt, weshalb ein ausgewogener Energiemix – häufig unter Einbeziehung von Kernenergie oder Gas als Brückentechnologien – als notwendige Ergänzung zu Wind‑ und Solarstrom angesehen wird.",
-      "controversial_points": "Der Streit um den Energiemix spaltet zwischen Befürwortern von Kernenergie und Verfechtern reiner Erneuerbarer. Die Frage nach Strompreisen verbindet Industrieinteressen, Verbraucherängste und politische Schuldzuweisungen. Der Kohleausstieg kollidiert mit regionalen Arbeitsplätzen, Klimazielen und EU Förderbedingungen. Wasserstoffstrategien erzeugen Spannungen zwischen staatlicher Förderpolitik, Technologiekritik und internationalem Wettbewerbsdruck."
+      "shared_perspectives": "Alle mediale Strömungen betonen, dass die steigenden Strompreise die privaten Haushalte stark belasten und deshalb eine wirksame Kostenkontrolle gefordert wird, wobei sowohl konservative als auch linke Beiträge die Notwendigkeit einer Preisstabilisierung hervorheben. Gleichzeitig wird in nahezu allen Artikeln die Dringlichkeit des Netzausbaus genannt, weil ohne ein leistungsfähiges Übertragungsnetz die Integration erneuerbarer Energien und die Versorgungssicherheit nicht gewährleistet werden können. Ein dritter Konsens besteht darin, dass die Energiewende nicht ausschließlich auf eine Technologie setzen kann, sondern ein ausgewogener Energiemix aus Wind, Solar, Wasserstoff und in begrenztem Umfang konventionellen Kraftwerken als Übergangslösung betrachtet wird.",
+      "controversial_points": ""
     },
     "en": {
-      "shared_perspectives": "German media, regardless of political orientation, converge on the assessment that soaring electricity prices are a pressing problem that must be curbed through more efficient market design and targeted fiscal measures. They also uniformly stress that a reliable energy transition hinges on a rapid expansion of transmission networks and storage solutions, acknowledging that renewables alone cannot guarantee supply security without interim support from low‑carbon sources such as nuclear or gas. Finally, there is broad consensus that hydrogen technology is seen as a strategic pillar for meeting Germany’s climate targets and for industrial decarbonisation.",
-      "controversial_points": "The debate pits market‑driven deregulation against state‑led subsidies for renewables. A clash exists between nuclear proponents demanding fast phase‑out reversal and anti‑nuclear forces citing safety and waste. Coal exit timing conflicts with industrial demand for cheap baseload power and regional employment concerns. Climate‑target ambition collides with rising electricity prices and public resistance to cost burdens."
+      "shared_perspectives": "Across the spectrum German outlets agree that the high cost of electricity is a pressing political issue that threatens households and industry, prompting calls for tax adjustments and price‑stabilisation mechanisms. All sides also converge on the necessity of a rapid expansion of transmission networks and storage capacity to integrate the growing share of wind and solar, acknowledging that current grid bottlenecks jeopardise both climate targets and supply security. Finally, there is a shared view that Germany must diversify its energy imports, combining domestic renewables with secured gas supplies from Norway and a strategic role for hydrogen, to reduce dependence on Russian gas and meet the 2030 climate goals.",
+      "controversial_points": "The debate divides market‑oriented liberalism from state‑driven climate ambition. Conservatives push for cheap, reliable electricity and oppose nuclear shutdown. Greens and the left call for swift decarbonisation and renewable expansion. Industry demands rapid grid build‑out and low taxes, while environmentalists stress ecological protection and social justice."
     }
   },
-  "cached_at": "2026-11-28T13:17:12.703699"
+  "cached_at": "2026-11-29T13:12:40.960427"
 }
