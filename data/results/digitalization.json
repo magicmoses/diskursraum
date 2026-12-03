@@ -4,58 +4,29 @@
   "article_count": 800,
   "candidate_count": 800,
   "outlets": {
-    "tagesschau": {
-      "source_id": "tagesschau",
-      "source": "Tagesschau (ARD)",
-      "bias": "neutral",
-      "article_count": 112,
-      "sample_titles": [
-        "Volker Wissing vertritt die Pfälzer Kirche zukünftig in der EKD-Synode",
-        "Spenden in der Adventszeit: So erkennst du seriöse Organisationen",
-        "30 Haushalte ohne Strom: Bus in Gelsenkirchen brennt komplett aus",
-        "\"Völlig beschissen\" - FCK-Totalausfall bei Schlusslicht Kiel"
-      ],
-      "urls": [
-        "https://www.swr.de/swraktuell/rheinland-pfalz/ludwigshafen/volker-wissing-neuer-vertreter-der-pfaelzer-synode-und-fusion-von-kirchenbezirken-100.html",
-        "https://www1.wdr.de/nrw/ratgeber-spenden-adventszeit-100.html",
-        "https://www1.wdr.de/nrw/ruhrgebiet/gelsenkirchen/linienbus-feuer-gelsenkirchen-strom-100.html",
-        "https://www.swr.de/sport/fussball/fck-bei-holstein-kiel-nachbericht-100.html"
-      ],
-      "dominant_emotion": "annoyance",
-      "top_emotions": [
-        {
-          "emotion": "annoyance",
-          "count": 5
-        },
-        {
-          "emotion": "desire",
-          "count": 3
-        },
-        {
-          "emotion": "joy",
-          "count": 3
-        }
-      ]
-    },
     "faz": {
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 107,
+      "article_count": 119,
       "sample_titles": [
-        "Versorgungskrise: WHO ruft USA zu Aufhebung der Kuba-Sanktionen auf",
-        "Schach-WM: Viertes Duell endet ebenfalls mit einem Remis",
-        "HIV in Deutschland: Erstmals leben mehr als 100.000 Menschen in Deutschland mit HIV",
-        "Formel 1 in Qatar: Russell lässt Antonelli hinter sich und rast zur Pole Position"
+        "Die Buffett-Strategie: Elf Millionen Prozent Rendite",
+        "Liveblog Ukrainekrieg: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+        "Bürokratieabbau: Bundesregierung kann auch Bürokratieabbau",
+        "KI im Grundsatzpapier: ChatGPT, erfinde mir die SPD!"
       ],
       "urls": [
-        "https://www.faz.net/aktuell/politik/ausland/who-ruft-usa-zu-aufhebung-der-kuba-sanktionen-auf-accg-201726789.html",
-        "https://www.faz.net/aktuell/sport/mehr-sport/schach-wm-viertes-duell-endet-ebenfalls-mit-einem-remis-accg-201726737.html",
-        "https://www.faz.net/aktuell/gesellschaft/gesundheit/erstmals-leben-mehr-als-100-000-menschen-in-deutschland-mit-hiv-accg-201726834.html",
-        "https://www.faz.net/aktuell/sport/formel-1/george-russell-holt-pole-position-in-katar-vor-kimi-antonelli-201726529.html"
+        "https://www.faz.net/aktuell/finanzen/buffett-wie-der-anti-boersen-zocker-11-millionen-prozent-rendite-schaffte-201736884.html",
+        "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-faz-110683325.html",
+        "https://www.faz.net/aktuell/wirtschaft/bundesregierung-vereinfacht-bauen-datenschutz-und-berichtspflichten-201737663.html",
+        "https://www.faz.net/aktuell/feuilleton/debatten/spd-grundsatzprogramm-hat-chatgpt-ein-drittel-der-111-thesen-geschrieben-201736811.html"
       ],
-      "dominant_emotion": "admiration",
+      "dominant_emotion": "realization",
       "top_emotions": [
+        {
+          "emotion": "realization",
+          "count": 6
+        },
         {
           "emotion": "admiration",
           "count": 6
@@ -63,9 +34,38 @@
         {
           "emotion": "curiosity",
           "count": 5
+        }
+      ]
+    },
+    "tagesschau": {
+      "source_id": "tagesschau",
+      "source": "Tagesschau (ARD)",
+      "bias": "neutral",
+      "article_count": 105,
+      "sample_titles": [
+        "Schnellere Hilfe im Notfall: Neue Rettungswache im Kreis Euskirchen",
+        "Tödliche Schüsse in Berlin-Weißensee: Zwei Brüder zu lebenslanger Haft verurteilt",
+        "Justizdrama \"Zoma\" mit Leonie Benesch soll nächste Berlinale eröffnen",
+        "Drohne schlägt vor deutscher Botschaft in Kiew ein"
+      ],
+      "urls": [
+        "https://www1.wdr.de/nrw/aachen-eifel/kreis-euskirchen/neue-rettungswache-kall-100.html",
+        "https://www.rbb24.de/panorama/beitrag/2026/12/brueder-berlin-blutrache-schuesse-weissensee.html",
+        "https://www.rbb24.de/kultur/beitrag/2026/12/berlinale-2027-eroeffnungsfilm-zoma-leonie-benesch-barbara-sukowa.html",
+        "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 4
         },
         {
-          "emotion": "realization",
+          "emotion": "desire",
+          "count": 3
+        },
+        {
+          "emotion": "confusion",
           "count": 3
         }
       ]
@@ -74,31 +74,31 @@
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 94,
+      "article_count": 99,
       "sample_titles": [
-        "Skurrilität bei Schach-WM: \"Schon im sechsten Zug hatten wir eine Stellung, die wir noch nie gesehen haben\"",
-        "\"Dringend Maßnahmen ergreifen\": Kiew beschränkt Berichterstattung zu Schäden an Energie-Infrastruktur",
-        "Nicht vor Ausweitung warnen?: CDU-Politiker will Kiew bei seiner Kriegsführung freie Hand lassen",
-        "Skurrilität bei Schach-WM: \"Schon im sechsten Zug hatten wir eine Stellung, die es noch nie gab\""
+        "Moskau warnte Diplomaten: Kiew: Russische Drohne schlägt neben deutscher Botschaft ein",
+        "Folgen der Dynamo-Razzia: Fanforscher: \"Das ist ein erhebliches Drohszenario für Ultragruppen\"",
+        "Uni-Abschluss für Gegner in Haft: Erdogan wettert gegen belgische Hilfe für Imamoglu",
+        "Entwicklung beschleunigen: Huang sagt bei Spontanauftritt KI-Skeptikern den Kampf an"
       ],
       "urls": [
-        "https://www.n-tv.de/sport/Schon-im-sechsten-Zug-hatten-wir-eine-Stellung-die-wir-noch-nie-gesehen-haben-id31589644.html",
-        "https://www.n-tv.de/politik/Ukrainische-Regierung-will-Berichterstattung-ueber-Folgen-russischer-Angriffe-einschraenken-id31589780.html",
-        "https://www.n-tv.de/politik/CDU-Politiker-will-Kiew-bei-seiner-Kriegsfuehrung-freie-Hand-lassen-id31589568.html",
-        "https://www.n-tv.de/sport/Schon-im-sechsten-Zug-hatten-wir-eine-Stellung-die-es-noch-nie-gab-id31589644.html"
+        "https://www.n-tv.de/politik/Kiew-Russische-Drohne-schlaegt-neben-deutscher-Botschaft-ein-id31603622.html",
+        "https://www.n-tv.de/sport/fussball/Fanforscher-Das-ist-ein-erhebliches-Drohszenario-fuer-Ultragruppen-id31599775.html",
+        "https://www.n-tv.de/politik/Erdogan-wettert-gegen-belgische-Hilfe-fuer-Imamoglu-id31604271.html",
+        "https://www.n-tv.de/wirtschaft/Huang-sagt-bei-Spontanauftritt-KI-Skeptikern-den-Kampf-an-id31604197.html"
       ],
       "dominant_emotion": "disapproval",
       "top_emotions": [
         {
           "emotion": "disapproval",
-          "count": 2
+          "count": 5
         },
         {
-          "emotion": "amusement",
-          "count": 2
+          "emotion": "admiration",
+          "count": 3
         },
         {
-          "emotion": "annoyance",
+          "emotion": "optimism",
           "count": 2
         }
       ]
@@ -107,32 +107,32 @@
       "source_id": "bild",
       "source": "BILD",
       "bias": "populist-mixed",
-      "article_count": 81,
+      "article_count": 85,
       "sample_titles": [
-        "DIE LAGE DER LIGA - Neuer-Affäre gefährlicher als Musiala-Drama",
-        "Winter-Wetter kippt - Blitzeis! Wo der Advent ins Rutschen kommt",
-        "Røssing-Lelesiit der Beste beim HSV - So holte der Nerv-Norweger das Kimmich-Rot raus",
-        "Eiskunst-Star Hase räumt ab - Tokio-Sieg und Berlin-Krone"
+        "Brüder erschossen 7‑fachen Vater - Zweimal lebenslänglich für Blutrache",
+        "Neue Rolle nach Serien-Aus - Ex-„Rosenheim-Cops“-Star (53) ist jetzt Oma",
+        "Nvidia-Boss gibt unter Eid zu - KI-Chips landeten trotz US-Verbot in China!",
+        "Influencerin Anna Osicki (29) - „Vor der Amputation gab’s die Bein-Abschiedsparty“"
       ],
       "urls": [
-        "https://www.bild.de/sport/fussball/die-lage-der-liga-neuer-affaere-gefaehrlicher-als-musiala-drama-6b0b0e74d6d8a1d6fd2ebcf3",
-        "https://www.bild.de/news/wetter/winter-wetter-kippt-blitzeis-wo-der-advent-ins-rutschen-kommt-6b0aaac17df78695bac96996",
-        "https://www.bild.de/sport/fussball/hsv-rssing-lelesiit-so-holte-der-nerv-norweger-das-kimmich-rot-raus-6b0b10c49ffaaa49e9c87752",
-        "https://www.bild.de/sport/regionalsport/eiskunst-star-minerva-hase-raeumt-ab-tokio-sieg-und-berlin-krone-6b0b1b009ffaaa49e9c87829"
+        "https://www.bild.de/regional/berlin/brueder-25-32-erschossen-familienvater-44-lebenslange-haft-fuer-blutrache-6b103153afcf6e398431d076",
+        "https://www.bild.de/unterhaltung/stars-und-leute/marisa-burger-ist-erstmals-oma-und-verlaesst-die-rosenheim-cops-6b102c67afcf6e398431cfda",
+        "https://www.bild.de/politik/ausland-und-internationales/nvidia-boss-gibt-unter-eid-zu-ki-chips-landeten-trotz-us-verbot-in-china-6b10250e901e76113b464d64",
+        "https://www.bild.de/leben-wissen/medizin/anna-29-die-amputation-fuehlte-sich-wie-ein-neuanfang-an-6a9a7e90b3e0470a1975b46e"
       ],
-      "dominant_emotion": "excitement",
+      "dominant_emotion": "surprise",
       "top_emotions": [
         {
-          "emotion": "excitement",
-          "count": 4
-        },
-        {
-          "emotion": "confusion",
-          "count": 3
-        },
-        {
           "emotion": "surprise",
-          "count": 3
+          "count": 2
+        },
+        {
+          "emotion": "desire",
+          "count": 2
+        },
+        {
+          "emotion": "curiosity",
+          "count": 2
         }
       ]
     },
@@ -140,23 +140,23 @@
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 57,
+      "article_count": 61,
       "sample_titles": [
-        "Niedersachsen: Ministerpräsident Olaf Lies attackiert VW im Tarifstreit",
-        "FC Bayern München nach dem 0:0 beim HSV: Abgelenkt vom Musiala-Fall hat man fast vergessen - Die Bayern sind in Not",
-        "Myanmar: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
-        "Antisemitismus in Deutschland: Neuer Judenhass aus allen Richtungen - SPIEGEL TV"
+        "Pentagon: USA werfen China Test von neuer Waffe im Weltraum vor",
+        "Nvidia stellt Computer für Rechenzentren im Weltraum vor",
+        "Spotify Wrapped: Deutsche streamten 2026 Linkin Park und alte Hits",
+        "Ford-Aus in Köln: Jürgen Milski von Big Brother über seine Liebe zur Marke"
       ],
       "urls": [
-        "https://www.spiegel.de/wirtschaft/unternehmen/niedersachsen-ministerpraesident-olaf-lies-attackiert-vw-im-tarifstreit-a-375a7cc4-7263-474c-bfab-fe73106ba850#ref=rss",
-        "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-nach-dem-0-0-beim-hsv-abgelenkt-vom-musiala-fall-hat-man-fast-vergessen-die-bayern-sind-in-not-a-bee9aebf-c62b-472d-8509-5f1b88297f4f#ref=rss",
-        "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de#ref=rss",
-        "https://www.spiegel.de/panorama/antisemitismus-in-deutschland-neuer-judenhass-aus-allen-richtungen-spiegel-tv-a-a6072720-e36f-4c48-ba3b-e62510f9310a#ref=rss"
+        "https://www.spiegel.de/ausland/pentagon-usa-werfen-china-test-von-neuer-waffe-im-weltraum-vor-a-466fe3e3-086f-4045-b288-cbd019ebf1f7#ref=rss",
+        "https://www.spiegel.de/netzwelt/gadgets/nvidia-stellt-computer-fuer-orbitale-rechenzentren-vor-a-d639c0cd-67d3-44fa-8c5f-831e3b6db6b8#ref=rss",
+        "https://www.spiegel.de/kultur/musik/spotify-wrapped-deutsche-streamten-2026-linkin-park-und-alte-hits-a-d2d53233-0ab5-49fe-9746-858b7106d868#ref=rss",
+        "https://www.spiegel.de/kultur/ford-aus-in-koeln-juergen-milski-von-big-brother-ueber-seine-liebe-zur-marke-a-ba9e79ae-e1b2-42c6-8117-9b02b633c5e8#ref=rss"
       ],
-      "dominant_emotion": "admiration",
+      "dominant_emotion": "sadness",
       "top_emotions": [
         {
-          "emotion": "admiration",
+          "emotion": "sadness",
           "count": 3
         },
         {
@@ -164,7 +164,7 @@
           "count": 2
         },
         {
-          "emotion": "sadness",
+          "emotion": "curiosity",
           "count": 2
         }
       ]
@@ -173,32 +173,32 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 56,
+      "article_count": 58,
       "sample_titles": [
-        "„Es war auf jeden Fall sehr, sehr dumm. Normal ist es gar nicht so meine Art“",
-        "Selenskyj weitet Militärzensur aus – Berichte über Schäden an kritischer Infrastruktur betroffen",
-        "„Stimmt was nicht in dem Verein“, sagt Matthäus über die Bayern",
-        "Deutsche Skispringer erleben das nächste Debakel"
+        "„Das zeigt die Ruchlosigkeit, mit der Putin vorgeht“ – Wadephul verurteilt Angriff auf Kiew",
+        "Amazons plötzliche Attacke auf alle",
+        "Gladbach verpflichtet Sohn von Sportarzt-Legende Müller-Wohlfahrt",
+        "Gericht kippt Grünen-Satzung – Bundesvorstand droht Zwangsgeld"
       ],
       "urls": [
-        "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b0b27fcd6d8a1d6fd2ebf75/joshua-kimmich-es-war-auf-jeden-fall-sehr-sehr-dumm-normal-ist-es-gar-nicht-so-meine-art.html",
-        "https://www.welt.de/politik/ausland/article6b0b1b7dd6d8a1d6fd2ebe3a/ukraine-krieg-selenskyj-weitet-militaerzensur-aus-berichte-ueber-schaeden-an-kritischer-infrastruktur-betroffen.html",
-        "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b0b130f9ffaaa49e9c87773/kimmich-sieht-rot-stimmt-was-nicht-in-dem-verein-sagt-matthaeus-ueber-die-bayern.html",
-        "https://www.welt.de/sport/wintersport/article6b0b1152d6d8a1d6fd2ebd2d/so-noch-nie-erlebt-deutsche-skispringer-erleben-das-naechste-debakel.html"
+        "https://www.welt.de/politik/ausland/video6b106eeb406e8c051a3bdbd9/das-zeigt-die-ruchlosigkeit-mit-der-putin-vorgeht-johann-wadephul-verurteilt-angriff-auf-kiew.html",
+        "https://www.welt.de/wirtschaft/plus6b101651406e8c051a3bd127/kuenstliche-intelligenz-amazons-ploetzliche-attacke-auf-alle.html",
+        "https://www.welt.de/sport/fussball/bundesliga/article6b104f1b406e8c051a3bd977/bundesliga-gladbach-verpflichtet-sohn-von-sportarzt-legende-mueller-wohlfahrt.html",
+        "https://www.welt.de/politik/deutschland/article6b103d86406e8c051a3bd75a/urteil-in-berlin-gericht-kippt-gruenen-satzung-bundesvorstand-droht-zwangsgeld.html"
       ],
-      "dominant_emotion": "admiration",
+      "dominant_emotion": "surprise",
       "top_emotions": [
         {
-          "emotion": "admiration",
-          "count": 2
-        },
-        {
-          "emotion": "curiosity",
-          "count": 2
+          "emotion": "surprise",
+          "count": 3
         },
         {
           "emotion": "sadness",
-          "count": 1
+          "count": 3
+        },
+        {
+          "emotion": "admiration",
+          "count": 2
         }
       ]
     },
@@ -206,32 +206,65 @@
       "source_id": "stern",
       "source": "Stern",
       "bias": "left-liberal",
-      "article_count": 55,
+      "article_count": 46,
       "sample_titles": [
-        "Autokonzern in der Krise: Lies attackiert VW im Tarifstreit: „Keine Art des Umgangs“",
-        "Dobrindt sieht angesichts von Spionage und Sabotage „Schattenfront“ in Deutschland",
-        "Notfälle: Kind bei Brand in Isenbüttel gestorben - Eltern verletzt",
-        "Mercedes dominiert Quali: Formel 1 in Katar: Russell rast zur Pole Position"
+        "Ukraine-Krieg: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
+        "Risiken durch KI: NSA schlägt Alarm: Schnell zu neuer Verschlüsselung wechseln",
+        "Unfall: Lkw-Gespann umgekippt - Sperrung auf A72",
+        "Innenministerkonferenz: IMK berät über hybride Bedrohungen und Gewalt auf Bestellung"
       ],
       "urls": [
-        "https://www.stern.de/wirtschaft/news/autokonzern-in-der-krise--lies-attackiert-vw-im-tarifstreit---keine-art-des-umgangs--38623466.html",
-        "https://www.stern.de/news/dobrindt-sieht-angesichts-von-spionage-und-sabotage--schattenfront--in-deutschland-38623514.html",
-        "https://www.stern.de/gesellschaft/regional/niedersachsen-bremen/notfaelle--kind-bei-brand-in-isenbuettel-gestorben---eltern-verletzt-38622706.html",
-        "https://www.stern.de/sport/mercedes-dominiert-quali--formel-1-in-katar--russell-rast-zur-pole-position-38622862.html"
+        "https://www.stern.de/politik/ausland/ukraine-krieg--russische-drohne-stuerzt-vor-deutscher-botschaft-in-kiew-ab-38642636.html",
+        "https://www.stern.de/digital/risiken-durch-ki--nsa-schlaegt-alarm--schnell-zu-neuer-verschluesselung-wechseln-38643534.html",
+        "https://www.stern.de/gesellschaft/regional/sachsen/unfall--lkw-gespann-umgekippt---sperrung-auf-a72-38643494.html",
+        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/innenministerkonferenz--imk-beraet-ueber-hybride-bedrohungen-und-gewalt-auf-bestellung-38643490.html"
       ],
-      "dominant_emotion": "excitement",
+      "dominant_emotion": "optimism",
       "top_emotions": [
         {
-          "emotion": "excitement",
-          "count": 4
+          "emotion": "optimism",
+          "count": 3
         },
         {
-          "emotion": "sadness",
+          "emotion": "disapproval",
           "count": 2
+        },
+        {
+          "emotion": "annoyance",
+          "count": 2
+        }
+      ]
+    },
+    "zdf": {
+      "source_id": "zdf",
+      "source": "ZDF heute",
+      "bias": "neutral",
+      "article_count": 45,
+      "sample_titles": [
+        "KI-Waffen: Wer hat die Kontrolle?",
+        "Bundeswehr erkennt KI-Risiko - und will eigene Lösung",
+        "Kiew: Deutsche Botschaft bei russischem Angriff beschädigt",
+        "Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab"
+      ],
+      "urls": [
+        "https://www.zdf.de/video/reportagen/die-spur-224/ki-waffen-bundeswehr-100",
+        "https://www.zdfheute.de/politik/deutschland/bundeswehr-kuenstliche-intelligenz-kriegsfuehrung-unabhaengigkeit-100.html",
+        "https://www.zdfheute.de/video/drohnenabsturz-deutsche-botschaft-ukraine-video-100.html",
+        "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"
+      ],
+      "dominant_emotion": "approval",
+      "top_emotions": [
+        {
+          "emotion": "approval",
+          "count": 1
         },
         {
           "emotion": "optimism",
-          "count": 2
+          "count": 1
+        },
+        {
+          "emotion": "confusion",
+          "count": 1
         }
       ]
     },
@@ -239,32 +272,32 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 38,
+      "article_count": 42,
       "sample_titles": [
-        "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
-        "Neuwahl: Weniger Wachstum und steigendes Defizit? – Was ein Rechtsruck in Spanien bedeuten würde",
-        "Künstliche Intelligenz: OpenAI reicht im Streit um KI-Technologie Gegenklage gegen Apple ein",
-        "Wall Street: US-Börsen schließen im Plus – Nvidia-Aktie sackt zwischenzeitlich ab"
+        "Ukraine: Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+        "+++ Ukraine-Krieg +++: Bundesregierung plant offenbar Milliarden-Paket für Weltraumwaffen",
+        "Industrie: Europas Technologie-Konzerne kündigen KI-Großprojekte an",
+        "Wall Street: US-Börsen notieren uneinheitlich – Tech-Aktien verlieren"
       ],
       "urls": [
-        "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
-        "https://www.handelsblatt.com/politik/international/neuwahl-was-ein-rechtsruck-fuer-spaniens-wachstumsmodell-bedeuten-wuerde/100270892.html",
-        "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-reicht-im-streit-um-ki-technologie-gegenklage-gegen-apple-ein/100273392.html",
-        "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-anthropic-wieder-ueber-ausgabepreis/100273324.html"
+        "https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html",
+        "https://www.handelsblatt.com/politik/international/ukraine-bundesregierung-plant-wohl-milliarden-paket-fuer-weltraumwaffen/27982126.html",
+        "https://www.handelsblatt.com/unternehmen/industrie/industrie-europas-technologie-konzerne-kuendigen-ki-grossprojekte-an/100274507.html",
+        "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-notieren-uneinheitlich-tech-aktien-verlieren/100274452.html"
       ],
-      "dominant_emotion": "fear",
+      "dominant_emotion": "optimism",
       "top_emotions": [
-        {
-          "emotion": "fear",
-          "count": 3
-        },
         {
           "emotion": "optimism",
           "count": 2
         },
         {
-          "emotion": "admiration",
+          "emotion": "confusion",
           "count": 2
+        },
+        {
+          "emotion": "admiration",
+          "count": 1
         }
       ]
     },
@@ -274,29 +307,29 @@
       "bias": "conservative-liberal",
       "article_count": 34,
       "sample_titles": [
-        "Sushi ohne Lachs? In Japan löst der Rückgang des beliebten Fischs eine Sinnkrise aus",
-        "Anselm Kiefer in St. Moritz, wie sieht Männlichkeit heute aus und die fragile Welt der Mona Hatoum: Die Kunsttipps der NZZ am Sonntag",
-        "Eliezer Yudkowsky und Nate Soares über die existenziellen Risiken künstlicher Intelligenz",
-        "OPINION - Peak Vernetzung – oder warum KI-Agenten die neuen Coronaviren sind"
+        "US-Aussenminister Rubio warnt vor «Metastasierung» des Krieges – polnische Abschüsse über der Ukraine erachtet er aber als unbedenklich",
+        "Das Zentrum von Kiew brennt: Russische Drohnen schlagen nahe dem Diplomatenviertel und dem Opernhaus ein",
+        "Drohbriefe und eine gescheiterte Entführung: Wie aus einem «gmögigen» Mechaniker der bewaffnete «King Kurt» wurde",
+        "VIDEO - Feststoffbatterien versprechen 1000 Kilometer Reichweite im E-Auto: Aus China kommt jetzt eine Technologie, die fast alle Eigenschaften erfüllt"
       ],
       "urls": [
-        "https://www.nzz.ch/international/sushi-ohne-lachs-in-japan-loest-der-rueckgang-des-beliebten-fischs-eine-sinnkrise-aus-ld.10075512",
-        "https://www.nzz.ch/feuilleton/kunstseite-vom-29112026-ld.10075616",
-        "https://www.nzz.ch/feuilleton/eliezer-yudkowsky-und-nate-soares-ueber-die-existenziellen-risiken-kuenstlicher-intelligenz-ld.10075802",
-        "https://www.nzz.ch/meinung/peak-vernetzung-oder-warum-ki-agenten-die-neuen-coronaviren-sind-ld.10075824"
+        "https://www.nzz.ch/international/us-aussenminister-rubio-warnt-vor-metastasierung-des-krieges-polnische-abschuesse-ueber-der-ukraine-erachtet-er-aber-als-unbedenklich-ld.10080717",
+        "https://www.nzz.ch/fotografie/das-zentrum-von-kiew-brennt-russische-drohnen-schlagen-nahe-dem-diplomatenviertel-und-dem-opernhaus-ein-ld.10081354",
+        "https://www.nzz.ch/zuerich/drohbriefe-und-eine-gescheiterte-entfuehrung-wie-aus-einem-gmoegigen-mechaniker-der-bewaffnete-king-kurt-wurde-ld.10079866",
+        "https://www.nzz.ch/shorts/feststoffbatterien-versprechen-1000-kilometer-reichweite-im-e-auto-aus-china-kommt-jetzt-eine-technologie-die-fast-alle-eigenschaften-erfuellt-ld.10081047"
       ],
       "dominant_emotion": "curiosity",
       "top_emotions": [
         {
           "emotion": "curiosity",
+          "count": 5
+        },
+        {
+          "emotion": "disapproval",
           "count": 2
         },
         {
-          "emotion": "realization",
-          "count": 2
-        },
-        {
-          "emotion": "joy",
+          "emotion": "sadness",
           "count": 1
         }
       ]
@@ -305,18 +338,18 @@
       "source_id": "sz",
       "source": "Süddeutsche Zeitung",
       "bias": "left-liberal",
-      "article_count": 33,
+      "article_count": 32,
       "sample_titles": [
-        "Autoindustrie: Niedersachsens Ministerpräsident attackiert VW im Tarifstreit",
-        "Krieg in der Ukraine: Selenskij weitet Zensur aus: Keine Berichte über Schäden an kritischer Infrastruktur",
-        "Skispringen 2026/27: Vierschanzentournee, WM und Weltcup: Alle Termine der neuen Saison",
-        "FC Bayern beim HSV: Kimmich fliegt und der Hamburger Plan geht auf"
+        "Neues Spa in Olching: Wellness-Kathedrale ohne Kinder",
+        "Ukraine-Krieg: Russische Drohne stürzt nahe deutscher Botschaft in Kiew ab",
+        "Medien: Früher war er die Stimme der BBC. Heute will ihn niemand mehr hören",
+        "Gesunde Ernährung: Weihnachtsbäckerei im Doppeldecker"
       ],
       "urls": [
-        "https://www.sueddeutsche.de/wirtschaft/tarifstreit-ig-metall-wolfsburg-niedersachsen-sparen-golf-li.3587789",
-        "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kritik-selenskij-zensur-kiew-klitschko-verletzte-li.3585810",
-        "https://www.sueddeutsche.de/sport/skispringen-weltcup-saison-26-27-kalender-termine-springen-li.3557190",
-        "https://www.sueddeutsche.de/sport/fc-bayern-hsv-bundesliga-laimer-li.3587675"
+        "https://www.sueddeutsche.de/muenchen/fuerstenfeldbruck/vabali-spa-muenchen-olching-wellness-kinderverbot-2027-li.3572524",
+        "https://www.sueddeutsche.de/politik/kiew-deutsche-botschaft-einschlag-drohne-li.3589933",
+        "https://www.sueddeutsche.de/medien/huw-edwards-moderator-bbc-kinderpornografie-doku-li.3589669",
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/graefelfing-backbus-grundschule-li.3589085"
       ],
       "dominant_emotion": "sadness",
       "top_emotions": [
@@ -325,44 +358,11 @@
           "count": 2
         },
         {
-          "emotion": "optimism",
-          "count": 1
-        },
-        {
-          "emotion": "anger",
-          "count": 1
-        }
-      ]
-    },
-    "zdf": {
-      "source_id": "zdf",
-      "source": "ZDF heute",
-      "bias": "neutral",
-      "article_count": 31,
-      "sample_titles": [
-        "Skispringer erleben auch in Ruka ein Debakel",
-        "Kimmich-Rot nach Haareziehen: Bayern nur Remis gegen den HSV",
-        "\"a-ha\"-Sänger Morten Harket: Neues Album trotz Parkinson",
-        "Eiskunstlauf: Hase und Volodin triumphieren in Tokio"
-      ],
-      "urls": [
-        "https://www.zdfheute.de/sport/wintersport/skispringen-ruka-dsv-team-debakel-mitter-100.html",
-        "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-hamburger-sv-fc-bayern-muenchen-26-27-tore-ergebnis-kimmich-rot-100.html",
-        "https://www.3sat.de/kultur/kulturzeit/morten-harket-im-interview-100.html",
-        "https://www.zdfheute.de/sport/wintersport/eiskunstlauf-grand-prix-tokio-hase-volodin-gold-100.html"
-      ],
-      "dominant_emotion": "approval",
-      "top_emotions": [
-        {
-          "emotion": "approval",
-          "count": 1
-        },
-        {
           "emotion": "admiration",
-          "count": 1
+          "count": 2
         },
         {
-          "emotion": "love",
+          "emotion": "excitement",
           "count": 1
         }
       ]
@@ -371,31 +371,31 @@
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 29,
+      "article_count": 25,
       "sample_titles": [
-        "Künstliche Intelligenz: Die gefährliche Abhängigkeit von den USA",
-        "Filmemacher über Kino als Safe Space: „Ich wollte meine Seele nicht verkaufen“",
-        "Rechtsstreit mit Apple: OpenAI reicht Gegenklage ein",
-        "Neue Pop-Alben: Von Skifliegern und Zukunftsschocks"
+        "Verbot von KI für Nacktbilder: Jetzt sind die Männer dran",
+        "Siedlergewalt im Westjordanland: Keine schöne Bescherung",
+        "Senegal schockiert nach Flüchtlingsdrama: Auf dem Weg nach Europa verhungert und verdurstet",
+        "Fehleranfällige Förderbedarf-Diagnosen: Lernlücke, lebenslang"
       ],
       "urls": [
-        "https://taz.de/Kuenstliche-Intelligenz/!6227845/",
-        "https://taz.de/Er-arbeitet-im-Programmkino-Abaton-und-dreht-Low-Budget-Filme-Ich-wollte-meine-Seele-nicht-verkaufen/!6223557/",
-        "https://taz.de/Rechtsstreit-mit-Apple/!6234025/",
-        "https://taz.de/Neue-Pop-Alben/!6233456/"
+        "https://taz.de/Verbot-von-KI-fuer-Nacktbilder/!6235141/",
+        "https://taz.de/Siedlergewalt-im-Westjordanland/!6235150/",
+        "https://taz.de/Senegal-schockiert-nach-Fluechtlingsdrama/!6235155/",
+        "https://taz.de/Fehleranfaellige-Foerderbedarf-Diagnosen/!6227912/"
       ],
-      "dominant_emotion": "curiosity",
+      "dominant_emotion": "fear",
       "top_emotions": [
         {
-          "emotion": "curiosity",
-          "count": 4
+          "emotion": "fear",
+          "count": 3
         },
         {
-          "emotion": "disgust",
+          "emotion": "anger",
           "count": 2
         },
         {
-          "emotion": "annoyance",
+          "emotion": "admiration",
           "count": 2
         }
       ]
@@ -404,31 +404,31 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 25,
+      "article_count": 21,
       "sample_titles": [
-        "Parlamentswahl in Spanien: Kommt die extreme Rechte in Spanien an die Macht?",
-        "Notfälle: Kind bei Brand in Isenbüttel gestorben - Eltern verletzt",
-        "Bundesliga, 11. Spieltag – Samstag: FC Bayern nach Rot für Kimmich nur remis beim HSV – Schalke geht unter",
-        "Künstliche Intelligenz: Möglich, dass sich hier eine Sensation anbahnt"
+        "Kim Jong Un in China: Nordkoreas Machthaber Kim verlässt China nach Staatsbesuch",
+        "OpenAI Dots: Diese KI will Ihnen Aufgaben abnehmen, jetzt wirklich",
+        "KI: Etwa 40 Prozent der Deutschen nutzen generative künstliche Intelligenz",
+        "DFB-Pokal, Achtelfinale: Bayern und Kiel gewinnen hoch, Darmstadt wirft Gladbach aus dem Pokal"
       ],
       "urls": [
-        "https://www.zeit.de/politik/2026-11/parlamentswahl-spanien-rechtsextreme-vox-nachrichtenpodcast",
-        "https://www.zeit.de/news/2026-11/28/fuenfjaehriges-kind-stirbt-bei-wohnhausbrand-in-niedersachsen",
-        "https://www.zeit.de/sport/2026-11/bundesliga-hamburg-muenchen-koeln-elversberg-berlin-schalke-mainz-paderborn",
-        "https://www.zeit.de/wissenschaft/2026-11/kuenstliche-intelligenz-komplexitaetstheorie-verschluesselung-hacker"
+        "https://www.zeit.de/politik/ausland/2026-12/kim-jong-un-china-xi-jinping-nordkorea-beziehungen",
+        "https://www.zeit.de/digital/mobil/2026-12/openai-dots-ki-agent-alltag-aufgaben",
+        "https://www.zeit.de/digital/2026-12/generative-kuenstliche-intelligenz-ki-nutzung-deutschland-gxe",
+        "https://www.zeit.de/sport/2026-12/dfb-pokal-vfb-stuttgart-dynamo-dresden-stimmungsboykott-fankultur"
       ],
-      "dominant_emotion": "admiration",
+      "dominant_emotion": "amusement",
       "top_emotions": [
         {
-          "emotion": "admiration",
+          "emotion": "amusement",
           "count": 2
         },
         {
-          "emotion": "confusion",
-          "count": 2
+          "emotion": "anger",
+          "count": 1
         },
         {
-          "emotion": "curiosity",
+          "emotion": "excitement",
           "count": 1
         }
       ]
@@ -437,31 +437,27 @@
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 19,
+      "article_count": 12,
       "sample_titles": [
-        "Stellt sich die Kirche über das Bundesverfassungsgericht?",
-        "Ryanair-Chef fordert Ende der Flugsteuer – und erwartet Lufthansa-Ruf nach Staatshilfe",
-        "Wie Deutschlands Niedergang unter Merkel 2005 beinahe verhindert worden wäre",
-        "Bundestag beschließt Haushalt des Grauens"
+        "Warum unsere Kinder nicht mehr lernen können – Schulsystem „reinste Katastrophe“",
+        "Auf Drohnen-Hersteller angesetzt: Zwei Anklagen im Spionage-Krieg",
+        "Chatkontrolle: 629 Wissenschaftler aus 34 Ländern warnen vor Massenüberwachung",
+        "Über die mutwillig zerstörte Zukunft Deutschlands"
       ],
       "urls": [
-        "https://www.tichyseinblick.de/kolumnen/vorwort-zum-sonntag/kirche-afd-bundesverfassungsgericht/",
-        "https://www.tichyseinblick.de/wirtschaft/mobilitaet/ryanair-chef-luftverkehrsteuer-abschaffen/",
-        "https://www.tichyseinblick.de/gastbeitrag/merkel-schroeder-2005-stoiber-radmann/",
-        "https://www.tichyseinblick.de/daili-es-sentials/bundestag-beschliesst-haushalt-des-grauens/"
+        "https://www.tichyseinblick.de/video/interview/romy-oswald-lerncoach-schulsystem-katastrophe/",
+        "https://www.tichyseinblick.de/daili-es-sentials/anklagen-im-spionage-krieg/",
+        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/chatkontrolle-offener-brief-eu-wissenschaftler-aus-34-laendern-warnen/",
+        "https://www.tichyseinblick.de/kolumnen/stephans-spitzen/der-mutwillig-zerstoerte-traum-von-deutschlands-zukunft/"
       ],
-      "dominant_emotion": "optimism",
+      "dominant_emotion": "curiosity",
       "top_emotions": [
         {
-          "emotion": "optimism",
-          "count": 1
-        },
-        {
           "emotion": "curiosity",
-          "count": 1
+          "count": 2
         },
         {
-          "emotion": "admiration",
+          "emotion": "excitement",
           "count": 1
         }
       ]
@@ -470,51 +466,18 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 17,
-      "sample_titles": [
-        "Was die jüngsten Militäroperationen der Ukraine für den Kriegsverlauf bedeuten",
-        "Europa hat noch ein Wort mitzureden",
-        "Berliner Kitas schaffen Fleisch und Fisch ab",
-        "„Das ist ein Bruch“ – CDU-Politiker kritisiert Parteifreund Schulze scharf"
-      ],
-      "urls": [
-        "https://jungefreiheit.de/ausland/was-die-juengsten-militaeroperationen-der-ukraine-fuer-den-kriegsverlauf-bedeuten.html",
-        "https://jungefreiheit.de/meinung/europa-hat-noch-ein-wort-mitzureden.html",
-        "https://jungefreiheit.de/deutschland/berliner-kitas-schaffen-fleisch-und-fisch-ab.html",
-        "https://jungefreiheit.de/deutschland/das-ist-ein-bruch-cdu-politiker-kritisiert-parteifreund-schulze-scharf.html"
-      ],
-      "dominant_emotion": "annoyance",
-      "top_emotions": [
-        {
-          "emotion": "annoyance",
-          "count": 2
-        },
-        {
-          "emotion": "confusion",
-          "count": 1
-        },
-        {
-          "emotion": "amusement",
-          "count": 1
-        }
-      ]
-    },
-    "achgut": {
-      "source_id": "achgut",
-      "source": "Achse des Guten",
-      "bias": "far-right",
       "article_count": 6,
       "sample_titles": [
-        "Irre Aufholjagd: Kippt Frankreich bei den Präsidentschaftswahlen nach links?",
-        "V-Mann mit Unterzucker",
-        "Naza: Nachträglich bin ich schockiert",
-        "Wer hat die Schule eigentlich kaputt gemacht?"
+        "„De-Risking“: Bundesregierung fehlt Überblick über indirekte China-Importe",
+        "SPD erklärt Musk zum Feindbild und fordert mehr Staatseigentum",
+        "Vermummte Schläger greifen Le-Pen-Jugend an",
+        "„Patriotische Welle“ – Trump, Weidel und Kickl feiern Spaniens Rechtsruck"
       ],
       "urls": [
-        "https://www.achgut.com/artikel/irre_aufholjagd_kippt_frankreich_bei_den_praesidentschaftswahlen_nach_links",
-        "https://www.achgut.com/artikel/v_mann_mit_unterzucker",
-        "https://www.achgut.com/artikel/naza_nachtraeglich_bin_ich_schockiert",
-        "https://www.achgut.com/artikel/wer_hat_die_schule_eigentlich_kaputt_gemacht"
+        "https://jungefreiheit.de/wirtschaft/de-risking-bundesregierung-fehlt-ueberblick-ueber-indirekte-china-importe.html",
+        "https://jungefreiheit.de/deutschland/spd-erklaert-musk-zum-feindbild-und-fordert-mehr-staatseigentum.html",
+        "https://jungefreiheit.de/ausland/vermummte-schlaeger-greifen-le-pen-jugend-an.html",
+        "https://jungefreiheit.de/ausland/patriotische-welle-trump-weidel-und-kickl-feiern-spaniens-rechtsruck.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -528,18 +491,36 @@
       "source_id": "dw",
       "source": "Deutsche Welle",
       "bias": "neutral",
-      "article_count": 5,
+      "article_count": 6,
       "sample_titles": [
-        "Pentagon beschwichtigt nach Bericht über Cyberangriff auf US-Luftwaffe",
-        "Mutmaßlicher Hackerangriff auf deutschen Softwarekonzern SAP",
-        "Save the Children: Kampf gegen Kinderehen verstärken",
-        "Chinesische Rakete startet mit Premiere zur Raumstation Tiangong"
+        "KI-Nutzung in Deutschland immer stärker verbreitet",
+        "Nordkoreas Machthaber Kim zu Staatsbesuch in China",
+        "Kanada meldet mutmaßlich KI-gestützte Cyberangriffe",
+        "Israelische Siedler attackieren Kirchen im Westjordanland"
       ],
       "urls": [
-        "https://www.dw.com/de/pentagon-beschwichtigt-nach-bericht-über-cyberangriff-auf-us-luftwaffe/a-80083610?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/mutmaßlicher-hackerangriff-auf-deutschen-softwarekonzern-sap/a-80072576?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/save-the-children-kampf-gegen-kinderehen-verstärken/a-80075792?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/chinesische-rakete-startet-mit-premiere-zur-raumstation-tiangong/a-80043558?maca=de-rss-de-news-1089-xml-mrss"
+        "https://www.dw.com/de/ki-nutzung-in-deutschland-immer-stärker-verbreitet/a-80116168?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/kanada-meldet-mutmaßlich-ki-gestützte-cyberangriffe/a-80103193?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-news-1089-xml-mrss"
+      ],
+      "dominant_emotion": "neutral",
+      "top_emotions": []
+    },
+    "achgut": {
+      "source_id": "achgut",
+      "source": "Achse des Guten",
+      "bias": "far-right",
+      "article_count": 3,
+      "sample_titles": [
+        "Erdoğan und die Mutter der Meinungsfreiheit",
+        "Die Unbeherrschbarkeit der digital beherrschten Welt",
+        "FDP: Brandmauern aufweichen nach Großmutters Rezept"
+      ],
+      "urls": [
+        "https://www.achgut.com/artikel/erdoan_und_die_mutter_der_meinungsfreiheit",
+        "https://www.achgut.com/artikel/Die_unbeherrschbarkeit_der_digital_beherrschten_welt",
+        "https://www.achgut.com/artikel/fdp_brandmauern_aufweichen_nach_grossmutters_rezept"
       ],
       "dominant_emotion": "neutral",
       "top_emotions": []
@@ -550,34 +531,34 @@
       "bias": "conservative-liberal",
       "article_count": 1,
       "sample_titles": [
-        "Cybersicherheit in Deutschland - „Mit solchen Angriffen müssen wir künftig vermehrt rechnen“"
+        "Wolfgang Kubicki über Frank-Walter Steinmeier - Präsident der verpassten Chancen"
       ],
       "urls": [
-        "https://www.cicero.de/innenpolitik/mit-solchen-angriffen-mussen-wir-rechnen"
+        "https://www.cicero.de/innenpolitik/frank-walter-steinmeier-im-portrat-prasident-der-verpassten-chancen"
       ],
       "dominant_emotion": "neutral",
       "top_emotions": []
     }
   },
   "bias_distribution": {
-    "populist-mixed": 81,
-    "right-conservative": 150,
-    "conservative-liberal": 142,
-    "left-liberal": 170,
-    "neutral": 148,
-    "far-right": 42,
-    "economic-liberal": 38,
-    "left": 29
+    "populist-mixed": 85,
+    "right-conservative": 157,
+    "economic-liberal": 42,
+    "conservative-liberal": 154,
+    "left": 25,
+    "left-liberal": 160,
+    "neutral": 156,
+    "far-right": 21
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im deutschen Mediendiskurs besteht trotz unterschiedlicher politischer Ausrichtung Einigkeit darüber, dass der Ausbau von Breitband‑ und 5G‑Netzen als zentrales Wachstums‑ und Wettbewerbsfeld für Deutschland gilt und ein stärkeres staatliches Engagement gefordert wird. Gleichzeitig wird in nahezu allen Lagern betont, dass die EU‑KI‑Verordnung Innovation nicht ersticken, aber klare Vorgaben zum Datenschutz und zur Vermeidung von Abhängigkeiten von US‑ bzw. chinesischen Anbietern enthalten muss. Ein drittes gemeinsames Motiv ist die Forderung nach einer umfassenden digitalen Bildungsoffensive, um Fachkräfte für Automatisierung und KI‑Anwendungen zu sichern und gesellschaftliche Akzeptanz zu stärken.",
-      "controversial_points": "Der Diskurs spaltet zwischen Befürwortern schneller KI‑Entwicklung und Forderungen nach strenger Regulierung durch den EU AI Act."
+      "shared_perspectives": "Im deutschen Mediendiskurs wird trotz unterschiedlicher politischer Ausrichtung ein breiter Konsens darüber beobachtet, dass Deutschland und Europa ihre digitale Infrastruktur – insbesondere den flächendeckenden Breitbandausbau und die Cloud‑Kapazitäten – beschleunigen müssen, um international wettbewerbsfähig zu bleiben. Gleichzeitig besteht ein einheitliches Bekenntnis, dass der Schutz personenbezogener Daten und die Gewährleistung von Cybersicherheit zentrale Voraussetzungen für den breiten Einsatz von Künstlicher Intelligenz sind, weshalb die Umsetzung des EU‑AI‑Acts als notwendiger regulatorischer Rahmen gilt. Darüber hinaus betonen fast alle Medien die Notwendigkeit, gezielte Förderprogramme für KI‑Forschung und digitale Bildung zu etablieren, um den strukturellen Wandel am Arbeitsmarkt abzufedern und Fachkräfteengpässe zu vermeiden.",
+      "controversial_points": "Der EU‑AI‑Act spaltet liberale Wirtschaftskreise und sozial‑demokratische Datenschützer. Bundesbehörden fordern schnellen Breitbandausbau, während Bürgerverbände vor Überwachung warnen. Unternehmen betonen KI‑Wettbewerbsvorteile, Gewerkschaften betonen Arbeitsplatzverlust durch Automatisierung. Bildungsministerien pushen digitale Curricula, Elternverbände kritisieren fehlende Medienkompetenz und ethische Leitlinien."
     },
     "en": {
-      "shared_perspectives": "Synthesis not available.",
-      "controversial_points": "German media clash over state control versus market freedom in AI regulation. Data protection advocates demand strict rules, while industry pushes rapid innovation. Labor unions fear job loss from automation, employers stress competitiveness. EU AI Act sparks tension between European sovereignty and reliance on US tech giants. Digital education debates pit traditional curricula against calls for early coding and AI literacy."
+      "shared_perspectives": "German media across the spectrum agree that the strategic vulnerability created by foreign‑origin AI hardware and software – exemplified by the Nvidia chip scandal and concerns over Chinese supply chains – demands a coordinated national response to secure supply, protect data and preserve sovereignty. At the same time there is a broad consensus that rapid AI deployment must be paired with robust regulatory frameworks, such as the EU AI Act, and substantial public investment in digital infrastructure and skills training to harness economic benefits while mitigating employment and societal risks. These points appear in right‑leaning, liberal and left‑leaning outlets alike, indicating a shared narrative that Germany’s future competitiveness hinges on controlled, well‑funded digital transformation.",
+      "controversial_points": "German media clash over state regulation versus industry speed in AI development. Data protection advocates demand strict rules while businesses push for flexible data use. Labor unions fear job loss from automation, conservatives cite competitiveness and growth. EU AI Act sparks tension between national sovereignty and European harmonisation. Digital infrastructure debate pits rural broadband needs against urban tech hub investments."
     }
   },
-  "cached_at": "2026-11-29T13:20:12.794960"
+  "cached_at": "2026-12-03T03:58:08.700707"
 }
