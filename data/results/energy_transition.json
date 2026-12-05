@@ -1,58 +1,25 @@
 {
   "topic_id": "energy_transition",
   "topic_label": "Energiewende",
-  "article_count": 645,
-  "candidate_count": 645,
+  "article_count": 667,
+  "candidate_count": 667,
   "outlets": {
-    "faz": {
-      "source_id": "faz",
-      "source": "FAZ",
-      "bias": "conservative-liberal",
-      "article_count": 82,
-      "sample_titles": [
-        "SChneller mit deregulierung: USA erleichtern den Bau von Energieprojekten",
-        "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie",
-        "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie",
-        "Auf hoher See: Bundesregierung will Rückgabe von Windprojekten erleichtern"
-      ],
-      "urls": [
-        "https://www.faz.net/aktuell/wirtschaft/us-kongress-beschleunigt-genehmigungen-fuer-energieprojekte-201737622.html",
-        "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html",
-        "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/erfolg-fuer-die-chemieindustrie-eu-parlament-fuer-mehr-kostenlose-co2-rechte-201733664.html",
-        "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesregierung-will-rueckgabe-von-windprojekten-erleichtern-201738019.html"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 11
-        },
-        {
-          "emotion": "curiosity",
-          "count": 4
-        },
-        {
-          "emotion": "realization",
-          "count": 3
-        }
-      ]
-    },
     "tagesschau": {
       "source_id": "tagesschau",
       "source": "Tagesschau (ARD)",
       "bias": "neutral",
-      "article_count": 75,
+      "article_count": 84,
       "sample_titles": [
-        "Ohne Heizung und Warmwasser - Sofias Stromnetz vor Kollaps",
-        "Bau der Wasserstoffleitung nach Dillingen schreitet voran",
-        "TransnetBW ruft zum Stromsparen auf - drohender Blackout ist nicht der Grund",
-        "Koalitionsvertreter einigen sich bei Energiepolitik"
+        "Komplizierter Transport in Plettenberg: Der Kampf mit dem Windradflügel",
+        "Windpark Nohfelden geht offiziell in Betrieb",
+        "Vom Kernkraftwerk zu Ultranet: \"Sie haben uns damals ausgelacht\"",
+        "Energiewende-Projekt in NRW: Meerbusch wird zum Verkehrsknoten für Strom"
       ],
       "urls": [
-        "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
-        "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/wasserstoffleitung_dillingen_stahl_creos_bauarbeiten_zeitplan_100.html",
-        "https://www.swr.de/swraktuell/baden-wuerttemberg/teure-energie-transnet-bw-strom-sparen-100.html",
-        "https://www.tagesschau.de/eilmeldung/energiepolitik-einigung-100.html"
+        "https://www1.wdr.de/nrw/sauerland-siegerland/maerkischer-kreis/windpark-windrad-fluegel-transport-unfall-100.html",
+        "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/saarland_eroeffnung_windpark_nohfelden_zallenberg_100.html",
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/karlsruhe/von-kernkraft-zu-ultranet-converter-geschichte-von-energiestandort-philippsburg-100.html",
+        "https://www1.wdr.de/nrw/niederrhein/rhein-kreis-neuss/meerbusch-osterath-strom-konverter-betrieb-100.html"
       ],
       "dominant_emotion": "curiosity",
       "top_emotions": [
@@ -65,8 +32,74 @@
           "count": 5
         },
         {
-          "emotion": "approval",
+          "emotion": "desire",
           "count": 4
+        }
+      ]
+    },
+    "faz": {
+      "source_id": "faz",
+      "source": "FAZ",
+      "bias": "conservative-liberal",
+      "article_count": 83,
+      "sample_titles": [
+        "Reiches Entwurf ist zurück: Kompromiss zum Ökostrom spaltet Unionsfraktion",
+        "Energiewende: Dunkelflaute treibt Strompreis auf höchsten Wert seit Jahren",
+        "SChneller mit deregulierung: USA erleichtern den Bau von Energieprojekten",
+        "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie"
+      ],
+      "urls": [
+        "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/eeg-kompromiss-spaltet-die-unionsfraktion-201742699.html",
+        "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/dunkelflaute-treibt-strompreis-auf-hoechsten-wert-seit-jahren-accg-201740433.html",
+        "https://www.faz.net/aktuell/wirtschaft/us-kongress-beschleunigt-genehmigungen-fuer-energieprojekte-201737622.html",
+        "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 10
+        },
+        {
+          "emotion": "curiosity",
+          "count": 4
+        },
+        {
+          "emotion": "realization",
+          "count": 3
+        }
+      ]
+    },
+    "tichys": {
+      "source_id": "tichys",
+      "source": "Tichys Einblick",
+      "bias": "far-right",
+      "article_count": 66,
+      "sample_titles": [
+        "Strompreise explodieren, Destatis meldet Rekorde: Die Schönwetterbilanz der Energiewende",
+        "Deutsche Umwelthilfe zwingt baden-württembergische Landesregierung zu mehr Klimapolitik",
+        "Mehr Windräder bauen in Süddeutschland: „Südquote“",
+        "Dramatische Dunkelflaute: Der teuerste Stromtag des Jahres"
+      ],
+      "urls": [
+        "https://www.tichyseinblick.de/daili-es-sentials/strompreise-explodieren-destatis-meldet-rekorde-erneuerbare/",
+        "https://www.tichyseinblick.de/wirtschaft/deutsche-umwelthilfe-zwingt-baden-wuerttembergische-landesregierung-zu-mehr-klimapolitik/",
+        "https://www.tichyseinblick.de/kolumnen/lichtblicke-kolumnen/mehr-windraeder-bauen-in-sueddeutschland-suedquote/",
+        "https://www.tichyseinblick.de/kolumnen/lichtblicke-kolumnen/dramatische-lage-strommarkt/"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 4
+        },
+        {
+          "emotion": "curiosity",
+          "count": 3
+        },
+        {
+          "emotion": "disgust",
+          "count": 1
         }
       ]
     },
@@ -74,24 +107,24 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 65,
+      "article_count": 66,
       "sample_titles": [
-        "Gasversorgung: Deutschland drohen in diesem Winter „unglaublich hohe Gaspreise“",
-        "Dax aktuell: Dax eröffnet den Dezember im Plus – Windkraft-Aktien gefragt",
-        "Handelsblatt-Adventskalender: Wie entwickelt sich der Ausbau erneuerbarer Energien in Deutschland 2027?",
-        "Energie: Einigung der Koalition bei Ökostrom und Netzpaket rückt näher – Solar-Förderung soll bleiben"
+        "Energie: Allein Biomasse verteuert Energiepaket laut Ministerium um 14 Milliarden Euro",
+        "Chemieindustrie: Strategiepapier zur Rettung: IG BCE fordert Schutzzölle und staatliche Absicherung von Anlagen",
+        "EEG-Reform: 20 Milliarden Euro Mehrkosten: Union zweifelt am Kompromiss",
+        "Energieversorgung: Wettlauf um Osteuropas Gasmarkt – Wer ersetzt den Lieferanten Russland?"
       ],
       "urls": [
-        "https://www.handelsblatt.com/politik/deutschland/gasversorgung-unglaublich-hohe-gaspreise-koennten-zu-einem-problem-werden/100273997.html",
-        "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-den-dezember-im-plus-windkraft-aktien-gefragt/100273989.html",
-        "https://www.handelsblatt.com/was-bringt-2027-fuer-deutschland-und-die-wirtschaft/100090976.html",
-        "https://www.handelsblatt.com/politik/deutschland/energie-einigung-der-koalition-bei-oekostrom-und-netzpaket-rueckt-naeher/100273843.html"
+        "https://www.handelsblatt.com/politik/deutschland/energie-biomasse-verteuert-energiepaket-laut-ministerium-um-14-milliarden/100275108.html",
+        "https://www.handelsblatt.com/unternehmen/industrie/chemie-ig-bce-fordert-staatliche-absicherung-von-anlagen/100274064.html",
+        "https://www.handelsblatt.com/politik/deutschland/eeg-reform-neues-energiepaket-laut-regierung-20-milliarden-euro-teurer/100274876.html",
+        "https://www.handelsblatt.com/politik/international/energieversorgung-wettlauf-um-osteuropas-gasmarkt-wer-ersetzt-russland/100272152.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
         {
           "emotion": "optimism",
-          "count": 10
+          "count": 14
         },
         {
           "emotion": "desire",
@@ -109,22 +142,22 @@
       "bias": "right-conservative",
       "article_count": 61,
       "sample_titles": [
+        "Wieder mehr Strom aus Kohle: Ökostrom-Anteil klettert im dritten Quartal auf Höchstwert",
+        "Energie ohne Wind und Sonne: Dunkelflaute treibt Börsenstrompreis auf historisches Hoch",
         "Kälte trifft auf leere Speicher : Deutschland überbietet Nachbarländer beim Gaseinkauf",
-        "Für Übergangszeit bis 2032: Koalition will Einspeisevergütung auf maximal sieben Cent kürzen",
-        "Extreme Preise bei Extremwinter: Ein Gaspreis-Schock rückt näher",
-        "Einigung beim EEG: Koalition sichert Solarstrom-Vergütung und drosselt Windkraftleistung"
+        "Für Übergangszeit bis 2032: Koalition will Einspeisevergütung auf maximal sieben Cent kürzen"
       ],
       "urls": [
+        "https://www.n-tv.de/wirtschaft/Oekostrom-Anteil-klettert-im-dritten-Quartal-auf-Hoechstwert-id31610047.html",
+        "https://www.n-tv.de/wirtschaft/Dunkelflaute-treibt-Boersenstrompreis-auf-historisches-Hoch-id31605800.html",
         "https://www.n-tv.de/wirtschaft/Deutschland-ueberbietet-Nachbarlaender-beim-Gaseinkauf-id31603866.html",
-        "https://www.n-tv.de/wirtschaft/Union-und-SPD-einigen-sich-bei-Einspeiseverguetung-fuer-Solaranlagen-Foerderung-sinkt-leicht-id31599397.html",
-        "https://www.n-tv.de/wirtschaft/Ein-Gaspreis-Schock-rueckt-naeher-id31593521.html",
-        "https://www.n-tv.de/politik/Koalition-sichert-Solarstrom-Verguetung-und-drosselt-Windkraftleistung-id31595386.html"
+        "https://www.n-tv.de/wirtschaft/Union-und-SPD-einigen-sich-bei-Einspeiseverguetung-fuer-Solaranlagen-Foerderung-sinkt-leicht-id31599397.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
         {
           "emotion": "optimism",
-          "count": 6
+          "count": 7
         },
         {
           "emotion": "disapproval",
@@ -136,61 +169,28 @@
         }
       ]
     },
-    "tichys": {
-      "source_id": "tichys",
-      "source": "Tichys Einblick",
-      "bias": "far-right",
-      "article_count": 59,
-      "sample_titles": [
-        "Merkel-Poller, Messer, Terror-Alarm: Weihnachtsmärkte werden zu  Festungen – TE-Wecker am 2. Dezember 2026",
-        "6.000 Milliarden für nichts: Der gescheiterte Klimagipfel ist ein Grund zum Jubeln",
-        "Gasspeicher sind nur noch zu 52,99 Prozent gefüllt",
-        "Schuldenkanzler Merz: 210 Milliarden auf Pump – Niederlage für Staatsstiftung – TE-Wecker am 25. November 2026"
-      ],
-      "urls": [
-        "https://www.tichyseinblick.de/podcast/wecker-am-2-dezember-2026/",
-        "https://www.tichyseinblick.de/video/kommentar/gescheiterter-klimagipfel-jubel/",
-        "https://www.tichyseinblick.de/daili-es-sentials/gasspeicher-nur-noch-zu-5299-prozent-gefuellt/",
-        "https://www.tichyseinblick.de/podcast/wecker-am-25-november-2026/"
-      ],
-      "dominant_emotion": "curiosity",
-      "top_emotions": [
-        {
-          "emotion": "curiosity",
-          "count": 3
-        },
-        {
-          "emotion": "optimism",
-          "count": 2
-        },
-        {
-          "emotion": "disgust",
-          "count": 1
-        }
-      ]
-    },
     "stern": {
       "source_id": "stern",
       "source": "Stern",
       "bias": "left-liberal",
       "article_count": 49,
       "sample_titles": [
+        "Energie: Leag will mit Sungrow weiteren Großspeicher in Boxberg bauen",
+        "Schifffahrt: Kein verschärftes Klimaschutz-Regelwerk für die Schifffahrt",
         "Windkraft: Kretschmer will starres Windkraftziel zu Fall bringen",
-        "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom",
-        "Insel Usedom: 300.000 Euro Schaden bei Brand von Kulturscheune",
-        "Karte Energiekosten: Die Stromsteuer sinkt, doch Ihre Rechnung wird trotzdem steigen"
+        "Energiewende: Denkfabrik fordert weniger Mehrwertsteuer auf Strom"
       ],
       "urls": [
+        "https://www.stern.de/gesellschaft/regional/berlin-brandenburg/energie--leag-will-mit-sungrow-weiteren-grossspeicher-in-boxberg-bauen-38654710.html",
+        "https://www.stern.de/wirtschaft/news/schifffahrt--kein-verschaerftes-klimaschutz-regelwerk-fuer-die-schifffahrt-38654260.html",
         "https://www.stern.de/gesellschaft/regional/sachsen/windkraft--kretschmer-will-starres-windkraftziel-zu-fall-bringen-38636476.html",
-        "https://www.stern.de/wirtschaft/news/energiewende--denkfabrik-fordert-weniger-mehrwertsteuer-auf-strom-38627494.html",
-        "https://www.stern.de/gesellschaft/regional/mecklenburg-vorpommern/insel-usedom--300-000-euro-schaden-bei-brand-von-kulturscheune-38623474.html",
-        "https://www.stern.de/wirtschaft/strom--und-gaspreise--hoehere-tarife-fressen-entlastung-auf-38583688.html"
+        "https://www.stern.de/wirtschaft/news/energiewende--denkfabrik-fordert-weniger-mehrwertsteuer-auf-strom-38627494.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
         {
           "emotion": "optimism",
-          "count": 6
+          "count": 5
         },
         {
           "emotion": "curiosity",
@@ -206,18 +206,18 @@
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 48,
+      "article_count": 46,
       "sample_titles": [
-        "Erneuerbare und Stromnetzausbau: Energiegesetze sollen unter Dach und Fach sein",
-        "Einigung bei Energiegesetzen: Förderung von kleinen Solaranlagen bleibt noch für 5 Jahre",
-        "Klimakonferenz ohne Beschluss: Luft nach oben beim Klimaschutz in Deutschland",
-        "Windkraft für die Energiewende: Das Riesenwindrad soll Nachfolger bekommen"
+        "Streit um EEG und Netzpaket: Katherina Reiche hat angeblich mit Rücktritt gedroht",
+        "Ausschreibung für neue Gaskraftwerke: Mit dem Kesselwagen in die Energiewende",
+        "Zeitdruck bei EEG-Reform: Branche fürchtet Verschiebung der Energiegesetzes",
+        "Erneuerbare und Stromnetzausbau: Energiegesetze sollen unter Dach und Fach sein"
       ],
       "urls": [
-        "https://taz.de/Erneuerbare-und-Stromnetzausbau/!6234796/",
-        "https://taz.de/Einigung-bei-Energiegesetzen/!6234728/",
-        "https://taz.de/Klimakonferenz-ohne-Beschluss/!6232706/",
-        "https://taz.de/Windkraft-fuer-die-Energiewende/!6234067/"
+        "https://taz.de/Streit-um-EEG-und-Netzpaket/!6236156/",
+        "https://taz.de/Ausschreibung-fuer-neue-Gaskraftwerke/!6235657/",
+        "https://taz.de/Zeitdruck-bei-EEG-Reform/!6235809/",
+        "https://taz.de/Erneuerbare-und-Stromnetzausbau/!6234796/"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -230,8 +230,8 @@
           "count": 3
         },
         {
-          "emotion": "confusion",
-          "count": 2
+          "emotion": "disapproval",
+          "count": 1
         }
       ]
     },
@@ -239,18 +239,18 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 35,
+      "article_count": 37,
       "sample_titles": [
-        "„Es bleibt nicht mehr die Zeit“ – 112 Forscher fordern die Verbrenner-Wende",
-        "So sichert sich die Lobby ihre Subventionen",
-        "Koalition erzielt Einigung bei Ökostrom-Förderung und Netzpaket",
-        "Taiwans Bevölkerung will zurück zur Atomkraft – Regierung zum Handeln aufgefordert"
+        "„Wir haben mit erneuerbaren Energien echte Marktführerschaft hervorgebracht“",
+        "Deutschland im Dunkelflauten-Modus – so sieht die neue Strompreis-Realität aus",
+        "Klage der Umwelthilfe erfolgreich – Gericht verurteilt Baden-Württemberg zu mehr Klimaschutz",
+        "Iran verstärkt seine Angriffe auf Handelsschiffe"
       ],
       "urls": [
-        "https://www.welt.de/wirtschaft/article6b0e9302886684c1f15ecad2/offener-brief-es-bleibt-nicht-mehr-die-zeit-112-forscher-fordern-die-verbrenner-wende.html",
-        "https://www.welt.de/debatte/plus6b0ec03039eb86163fa2d2a5/kompromiss-beim-eeg-oh-tow-pl-so-sichert-sich-die-lobby-ihre-subventionen.html",
-        "https://www.welt.de/wirtschaft/article6b0d938af34ccb2b1eb4d442/energiepolitik-koalition-erzielt-einigung-bei-oekostrom-foerderung-und-netzpaket.html",
-        "https://www.welt.de/politik/ausland/article6b0b12a97df78695bac970ce/taiwan-bevoelkerung-will-laut-referendum-zurueck-zur-atomkraft.html"
+        "https://www.welt.de/politik/deutschland/video6b129551ddca4313c1252e93/gruene-und-wirtschaft-wir-haben-mit-erneuerbaren-energien-echte-marktfuehrerschaft-hervorgebracht.html",
+        "https://www.welt.de/wirtschaft/plus6b117603d08af517bfabbf36/deutschland-im-dunkelflauten-modus-so-sieht-die-neue-strompreis-realitaet-aus.html",
+        "https://www.welt.de/wissenschaft/article6b11796eda8687562b84fec6/baden-wuerttemberg-gericht-verurteilt-land-zu-mehr-klimaschutz-zielabweichung-erheblich.html",
+        "https://www.welt.de/videos/video6b11012c901e76113b465a23/strasse-von-hormus-iran-verstaerkt-seine-angriffe-auf-handelsschiffe.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -259,11 +259,11 @@
           "count": 5
         },
         {
-          "emotion": "fear",
+          "emotion": "disgust",
           "count": 1
         },
         {
-          "emotion": "admiration",
+          "emotion": "fear",
           "count": 1
         }
       ]
@@ -272,31 +272,31 @@
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 33,
+      "article_count": 37,
       "sample_titles": [
-        "Energie: So wollen CDU/CSU und SPD das deutsche Stromsystem umbauen",
-        "Thanksgiving: Sturm legt Ostküste lahm – Parade in New York verschoben",
-        "Stromsteuer-Senkung: Warum die Regierung hoffen muss, dass Strom teuer bleibt",
-        "Klimapolitik: Neun Fakten, die für den Kampf gegen die Erderwärmung sprechen"
+        "Ultranet : Erste Nord-Süd-Stromautobahn geht in Betrieb",
+        "Einspeisevergütung: Was der Förder-Erhalt für private Photovoltaik bedeutet",
+        "Baden-Württemberg: Gericht verpflichtet Landesregierung zu mehr Klimaschutz",
+        "Strompreise: Fast ein Euro pro Kilowattstunde – Strom so teuer wie fast noch nie"
       ],
       "urls": [
-        "https://www.spiegel.de/wirtschaft/soziales/energie-so-wollen-cdu-csu-und-spd-das-deutsche-stromsystem-umgebauen-a-690f1210-6557-4728-a246-6687b46f0abb#ref=rss",
-        "https://www.spiegel.de/ausland/thanksgiving-sturm-legt-ostkueste-lahm-parade-in-new-york-verschoben-a-91358455-f9be-4968-b156-81516d60641d#ref=rss",
-        "https://www.spiegel.de/politik/deutschland/stromsteuer-senkung-warum-die-regierung-hoffen-muss-dass-strom-teuer-bleibt-a-75b63cf8-482b-4c8e-8e5e-4bdb7fcc0c4b#ref=rss",
-        "https://www.spiegel.de/politik/klimapolitik-neun-fakten-die-fuer-den-kampf-gegen-die-erderwaermung-sprechen-a-3980c19c-dc59-409a-98e4-99b618c9d751#ref=rss"
+        "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss",
+        "https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1#ref=rss",
+        "https://www.spiegel.de/wissenschaft/baden-wuerttemberg-gericht-verpflichtet-landesregierung-zu-mehr-klimaschutz-a-d88cb380-1b21-44e4-a3ca-7594ec414cb3#ref=rss",
+        "https://www.spiegel.de/wirtschaft/service/strompreise-fast-ein-euro-pro-kilowattstunde-strom-so-teuer-wie-fast-noch-nie-a-b09beb3d-7f8e-40a2-a8ec-609def0b220e#ref=rss"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
         {
           "emotion": "optimism",
-          "count": 5
+          "count": 6
         },
         {
-          "emotion": "sadness",
-          "count": 1
+          "emotion": "fear",
+          "count": 2
         },
         {
-          "emotion": "annoyance",
+          "emotion": "excitement",
           "count": 1
         }
       ]
@@ -307,16 +307,16 @@
       "bias": "far-right",
       "article_count": 24,
       "sample_titles": [
+        "Hubertz und Hubig, Hammer und Hohl",
         "Woher kommt der Strom? 47. Analysewoche 2026 – Dunkelflaute, Erneuerbaren Frei-Tag",
         "Die Maulheldin am Samstag – Das Ende ist nah!",
-        "Die Kernkraft-Revolution, die auf sich warten lässt",
-        "Woher kommt der Strom? 46. Analysewoche 2026 – Energiewendescheitern im Medien-Mainstream angekommen"
+        "Die Kernkraft-Revolution, die auf sich warten lässt"
       ],
       "urls": [
+        "https://www.achgut.com/artikel/spd_ministerinnen_gegen_komfort_und_schnickschnack",
         "https://www.achgut.com/artikel/woher_kommt_der_strom_47_analysewoche_2026_dunkelflaute_erneuerbaren_frei_tag",
         "https://www.achgut.com/artikel/die_maulheldin_am_samstag_das_ende_ist_nah",
-        "https://www.achgut.com/artikel/die_kernkraft_revolution_die_au_sich_warten_laesst",
-        "https://www.achgut.com/artikel/woher_kommt_der_strom_46_analysewoche_2026"
+        "https://www.achgut.com/artikel/die_kernkraft_revolution_die_au_sich_warten_laesst"
       ],
       "dominant_emotion": "admiration",
       "top_emotions": [
@@ -340,25 +340,25 @@
       "bias": "neutral",
       "article_count": 23,
       "sample_titles": [
+        "Droht ein neuer Energiepreis-Schock?",
         "Werden Energiekosten für die Industrie zum Standort-Killer?",
         "Koalition bei Ökostrom-Förderung und Netzpaket einig",
-        "Tag des offenen Heizungskellers",
-        "Trump, Putin und Xi wollen Dialog über atomare Risiken"
+        "Tag des offenen Heizungskellers"
       ],
       "urls": [
+        "https://www.zdfheute.de/video/mirko-drotschmann-explained-energiepreise-100.html",
         "https://www.zdfheute.de/wirtschaft/energie-energiekosten-strompreise-gas-industrie-investition-deutschland-100.html",
         "https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html",
-        "https://www.zdfheute.de/video/heute-nachrichten/aktionstag-offener-heizungskeller-video-100.html",
-        "https://www.zdfheute.de/politik/ausland/xi-trump-putin-friedenserklaerung-100.html"
+        "https://www.zdfheute.de/video/heute-nachrichten/aktionstag-offener-heizungskeller-video-100.html"
       ],
-      "dominant_emotion": "optimism",
+      "dominant_emotion": "curiosity",
       "top_emotions": [
         {
-          "emotion": "optimism",
-          "count": 2
+          "emotion": "curiosity",
+          "count": 3
         },
         {
-          "emotion": "curiosity",
+          "emotion": "optimism",
           "count": 2
         },
         {
@@ -373,16 +373,16 @@
       "bias": "conservative-liberal",
       "article_count": 22,
       "sample_titles": [
+        "KOMMENTAR - Ein seltener Sieg der Vernunft: Washington erleichtert den Ausbau der Energienetze",
         "Taiwans Hauptstadt Taipeh bleibt in konservativer Hand – zur Freude Pekings",
         "PODCAST «NZZ WEEKEND» - «Eine Beziehung ist wie ein Kernkraftwerk. Wenn sie funktioniert, liefert sie Energie, wenn nicht, droht Zerstörung», sagt Matthias Neuenschwander",
-        "Nach dem Eklat an der COP31 in Antalya: Es braucht weniger und kleinere Klimakonferenzen",
-        "Lieben die Deutschen ihre Demokratie? Niemand weiss es. Denn verteidigen sollen sie andere"
+        "Nach dem Eklat an der COP31 in Antalya: Es braucht weniger und kleinere Klimakonferenzen"
       ],
       "urls": [
+        "https://www.nzz.ch/meinung/ein-seltener-sieg-der-vernunft-washington-erleichtert-den-ausbau-der-energienetze-ld.10080958",
         "https://www.nzz.ch/international/taiwans-hauptstadt-taipeh-bleibt-in-konservativer-hand-zur-freude-pekings-ld.10077154",
         "https://www.nzz.ch/podcast/eine-beziehung-ist-wie-ein-kernkraftwerk-wenn-sie-funktioniert-liefert-sie-energie-wenn-nicht-droht-zerstoerung-sagt-matthias-neuenschwander-ld.10074279",
-        "https://www.nzz.ch/pro/nach-eklat-an-der-cop31-in-antalya-es-braucht-weniger-und-kleinere-klimakonferenzen-ld.10073611",
-        "https://www.nzz.ch/meinung/lieben-die-deutschen-ihre-demokratie-niemand-weiss-es-denn-verteidigen-sollen-sie-andere-ld.10065316"
+        "https://www.nzz.ch/pro/nach-eklat-an-der-cop31-in-antalya-es-braucht-weniger-und-kleinere-klimakonferenzen-ld.10073611"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -404,7 +404,7 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 19,
+      "article_count": 18,
       "sample_titles": [
         "Vom Winde verweht",
         "Josef Erhard: „Das ist die ultimative Katastrophe“",
@@ -429,6 +429,39 @@
         },
         {
           "emotion": "disapproval",
+          "count": 1
+        }
+      ]
+    },
+    "sz": {
+      "source_id": "sz",
+      "source": "Süddeutsche Zeitung",
+      "bias": "left-liberal",
+      "article_count": 16,
+      "sample_titles": [
+        "Baden-Württemberg: Ausgerechnet eine grün geführte Landesregierung wird zu mehr Klimaschutz verdonnert",
+        "Bundespolitik: Umweltminister Schneider zu COP31: „Die Welt braucht diese Abschlusserklärung nicht“",
+        "Erneuerbare Energie: Pullach startet Bohrungen für zweites Erdwärme-Heizwerk",
+        "Vortrag in Freising: Ist eine naturverträgliche Energiewende möglich?"
+      ],
+      "urls": [
+        "https://www.sueddeutsche.de/meinung/klimaschutz-sofortprogramm-baden-wuerttemberg-deutsche-umwelthilfe-urteil-kommentar-li.3590765",
+        "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schneider-cop31-wuest-soeder-kalte-progression-li.3580621",
+        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-tiefengeothermie-fernwaerme-muenchen-li.3582468",
+        "https://www.sueddeutsche.de/muenchen/freising/freising-energiewende-klimaschutz-naturschutz-vortrag-li.3583180"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 3
+        },
+        {
+          "emotion": "disapproval",
+          "count": 2
+        },
+        {
+          "emotion": "amusement",
           "count": 1
         }
       ]
@@ -466,39 +499,6 @@
         }
       ]
     },
-    "sz": {
-      "source_id": "sz",
-      "source": "Süddeutsche Zeitung",
-      "bias": "left-liberal",
-      "article_count": 16,
-      "sample_titles": [
-        "Bundespolitik: Umweltminister Schneider zu COP31: „Die Welt braucht diese Abschlusserklärung nicht“",
-        "Erneuerbare Energie: Pullach startet Bohrungen für zweites Erdwärme-Heizwerk",
-        "Vortrag in Freising: Ist eine naturverträgliche Energiewende möglich?",
-        "Solarpark-Boom in Bayern: Zerstört die Energiewende die Landschaft?"
-      ],
-      "urls": [
-        "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schneider-cop31-wuest-soeder-kalte-progression-li.3580621",
-        "https://www.sueddeutsche.de/muenchen/landkreismuenchen/pullach-tiefengeothermie-fernwaerme-muenchen-li.3582468",
-        "https://www.sueddeutsche.de/muenchen/freising/freising-energiewende-klimaschutz-naturschutz-vortrag-li.3583180",
-        "https://www.sueddeutsche.de/bayern/solarparks-bayern-energiewende-landschaftsschutz-photovoltaik-li.3564688"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 3
-        },
-        {
-          "emotion": "disapproval",
-          "count": 1
-        },
-        {
-          "emotion": "amusement",
-          "count": 1
-        }
-      ]
-    },
     "zeit": {
       "source_id": "zeit",
       "source": "Zeit Online",
@@ -524,6 +524,26 @@
         }
       ]
     },
+    "dw": {
+      "source_id": "dw",
+      "source": "Deutsche Welle",
+      "bias": "neutral",
+      "article_count": 5,
+      "sample_titles": [
+        "Neue Stromtrasse: \"Ultranet\" in Deutschland in Betrieb",
+        "Iran blockiert Inspektion von Atomanlagen - IAEA besorgt",
+        "Ukraine: AKW Saporischschja wieder vom Strom abgetrennt",
+        "Klimaziel: Deutschland muss Billionen investieren"
+      ],
+      "urls": [
+        "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/iran-blockiert-inspektion-von-atomanlagen-iaea-besorgt/a-79938196?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/ukraine-akw-saporischschja-wieder-vom-strom-abgetrennt/a-79890404?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/klimaziel-deutschland-muss-billionen-investieren/a-79641448?maca=de-rss-de-news-1089-xml-mrss"
+      ],
+      "dominant_emotion": "neutral",
+      "top_emotions": []
+    },
     "cicero": {
       "source_id": "cicero",
       "source": "Cicero",
@@ -548,47 +568,27 @@
           "count": 1
         }
       ]
-    },
-    "dw": {
-      "source_id": "dw",
-      "source": "Deutsche Welle",
-      "bias": "neutral",
-      "article_count": 4,
-      "sample_titles": [
-        "Iran blockiert Inspektion von Atomanlagen - IAEA besorgt",
-        "Ukraine: AKW Saporischschja wieder vom Strom abgetrennt",
-        "Klimaziel: Deutschland muss Billionen investieren",
-        "Klimaziel kostet Deutschland laut Studie Billionen"
-      ],
-      "urls": [
-        "https://www.dw.com/de/iran-blockiert-inspektion-von-atomanlagen-iaea-besorgt/a-79938196?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/ukraine-akw-saporischschja-wieder-vom-strom-abgetrennt/a-79890404?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/klimaziel-deutschland-muss-billionen-investieren/a-79641448?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/klimaziel-kostet-deutschland-laut-studie-billionen/a-79641448?maca=de-rss-de-news-1089-xml-mrss"
-      ],
-      "dominant_emotion": "neutral",
-      "top_emotions": []
     }
   },
   "bias_distribution": {
-    "right-conservative": 96,
-    "conservative-liberal": 108,
-    "neutral": 102,
-    "left-liberal": 108,
-    "far-right": 102,
-    "economic-liberal": 65,
-    "left": 48,
+    "far-right": 108,
+    "left": 46,
+    "left-liberal": 112,
+    "neutral": 112,
+    "economic-liberal": 66,
+    "right-conservative": 98,
+    "conservative-liberal": 109,
     "populist-mixed": 16
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Alle Lager betonen, dass die aktuelle Energiepreisentwicklung und die Gefahr von Versorgungsengpässen den politischen Handlungsdruck erhöhen, wobei sowohl konservative als auch linke Medien die Notwendigkeit einer beschleunigten Netz‑ und Speicherinfrastruktur hervorheben. Gleichzeitig gibt es einen breiten Konsens darüber, dass die Förderung kleiner Solaranlagen bzw. ein stabiler Einspeisevergütungsrahmen erhalten bleiben muss, um den Ausbau erneuerbarer Energien zu sichern. Schließlich wird in nahezu allen Berichten die Herausforderung betont, den Atomausstieg und den Kohleausstieg mit einer zuverlässigen Ersatzenergie zu verbinden, wobei die Diskussion um Wasserstoff und flexible Gaskraftwerke als mögliche Brückentechnologien geführt wird.",
-      "controversial_points": "Der Streit um die Kostenverteilung zwischen Verbrauchern, Industrie und Staat dominiert die Berichterstattung. Konservative Medien fordern schnelle Marktliberalisierung, während linke Stimmen den Ausbau staatlicher Subventionen für Erneuerbare betonen. Die Frage nach dem Atomausstieg versus Kernkraft‑Revitalisierung spaltet die Parteien und erzeugt ein geopolitisches Spannungsfeld. Netzengpässe und Versorgungssicherheit werden von Wirtschaftspublikationen als Risiko für Wettbewerbsfähigkeit dargestellt, während Umweltjournalisten die Klimaziele priorisieren."
+      "shared_perspectives": "Alle Medien betonen, dass die stark steigenden Strompreise den politischen Druck erhöhen und ein verlässlicher Preis als zentrales Problem der Energiewende gilt. Gleichzeitig wird in nahezu allen Berichten die Notwendigkeit eines schnellen Netzausbaus, etwa durch die neue Ultranet Stromautobahn, als unverzichtbar für die Integration von Wind‑ und Solarenergie hervorgehoben. Darüber hinaus besteht ein breiter Konsens, dass die bisherigen Maßnahmen nicht ausreichen, um die deutschen Klimaziele zu erreichen, weshalb weitere politische Schritte gefordert werden.",
+      "controversial_points": "Der Streit um die Kosten der Energiewende spaltet Medien zwischen Befürwortern hoher Investitionen und Kritik an steigenden Strompreisen. Atomkraft wird als notwendige Grundlast von konservativen Stimmen verteidigt, während linke Medien den sofortigen Ausstieg fordern. Der Ausbau von Wind- und Solarenergie kollidiert mit regionalen Akzeptanzproblemen und Debatten über Flächennutzung."
     },
     "en": {
-      "shared_perspectives": "Across the spectrum German outlets agree that the immediate priority is to safeguard energy supply and curb soaring electricity and gas prices, which is reflected in calls for strategic reserves, temporary subsidies and price‑caps. There is a broad consensus that the expansion of renewables, especially solar and wind, must continue and be underpinned by a reformed EEG and accelerated grid investment, even though the pace and financing details differ. All sides also acknowledge that the coal and nuclear phase‑out will require transitional back‑up capacity such as flexible gas or reserve plants and that a hydrogen infrastructure is essential for the long‑term decarbonisation strategy.",
-      "controversial_points": "The debate pits market liberalization against state‑driven subsidies for renewables. The coal phase‑out collides with concerns over industrial competitiveness and energy prices. Nuclear power revival clashes with anti‑nuclear safety narratives and climate urgency. Regional grid expansion conflicts with local opposition and property rights claims."
+      "shared_perspectives": "Across the spectrum German outlets uniformly stress that soaring electricity prices have become a pressing political problem that must be tackled through concrete policy adjustments. They also converge on the assessment that expanding transmission infrastructure and storage capacity is essential to integrate the growing share of wind and solar, with the Ultranet project repeatedly cited as a concrete example. Finally, despite divergent views on the role of nuclear or coal, all report a shared perception that Germany’s energy security depends on a balanced mix and on mitigating supply gaps during dark‑doldrums.",
+      "controversial_points": "The core conflict pits market‑driven liberalism against state‑led climate intervention. Renewable expansion clashes with concerns over grid capacity and reliability. Nuclear phase‑out versus energy security creates a divide between safety advocates and supply‑risk proponents. Regional equity disputes pit southern wind ambitions against northern opposition and local resistance groups."
     }
   },
-  "cached_at": "2026-12-03T03:50:10.453085"
+  "cached_at": "2026-12-05T13:19:26.779253"
 }

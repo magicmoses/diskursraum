@@ -4,22 +4,55 @@
   "article_count": 800,
   "candidate_count": 800,
   "outlets": {
+    "welt": {
+      "source_id": "welt",
+      "source": "Die Welt",
+      "bias": "right-conservative",
+      "article_count": 113,
+      "sample_titles": [
+        "US-Kampfjet nahe Straße von Hormus abgestürzt – Pilot gerettet",
+        "„Wir fordern Russland auf, ernsthaft in Verhandlungen einzutreten“, schreiben Nato und EU",
+        "„Kein Staat dieser Welt macht seine Kriegstüchtigkeit vom Willen der Bevölkerung abhängig“",
+        "„Brisantes Angriffsverhalten“ – Breuer bezeichnet aktuelle Kriegsphase als „gefährlichste Zeit“"
+      ],
+      "urls": [
+        "https://www.welt.de/politik/ausland/article6b135ddd5dd56e60f2c8de68/persischer-golf-us-kampfjet-nahe-strasse-von-hormus-abgestuerzt-pilot-gerettet.html",
+        "https://www.welt.de/politik/ausland/article6b138526d08af517bfabea24/ukraine-krieg-wir-fordern-russland-auf-ernsthaft-in-verhandlungen-einzutreten-schreiben-nato-und-eu.html",
+        "https://www.welt.de/politik/deutschland/article6b11a71fda8687562b850437/ole-nymoen-bei-amann-unframed-kein-staat-dieser-welt-macht-seine-kriegstuechtigkeit-vom-willen-der-bevoelkerung-abhaengig.html",
+        "https://www.welt.de/politik/article6b12e0975dd56e60f2c8d6b2/russische-aggression-brisantes-angriffsverhalten-breuer-bezeichnet-aktuelle-kriegsphase-als-gefaehrlichste-zeit.html"
+      ],
+      "dominant_emotion": "admiration",
+      "top_emotions": [
+        {
+          "emotion": "admiration",
+          "count": 3
+        },
+        {
+          "emotion": "amusement",
+          "count": 2
+        },
+        {
+          "emotion": "realization",
+          "count": 2
+        }
+      ]
+    },
     "faz": {
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 116,
+      "article_count": 104,
       "sample_titles": [
-        "Ministertreffen: Soll die NATO russische Raketen schon über der Ukraine abschießen?",
-        "Russische Angriffe: Die NATO darf nicht zum Papiertiger werden",
-        "F.A.Z. Frühdenker: Gilt der Spritpreisdeckel auch an der Autobahn?",
-        "Liveblog Ukrainekrieg: Rubio warnt vor „wachsender“ Gefahr einer Ausweitung des Ukrainekriegs"
+        "NATO-Osten: Blaues Steilfeuer vor Rudnikai",
+        "Liveblog Nahost: F-16 nahe Straße von Hormus abgestürzt – Drohnenboot rettet Piloten",
+        "Beitrag im Staats-TV: China schickt die Militärroboter los",
+        "USA unter Trump: Supreme Court ermöglicht Hinrichtung von Fort-Hood-Attentäter"
       ],
       "urls": [
-        "https://www.faz.net/aktuell/politik/ukraine/nato-streit-soll-die-allianz-russische-raketen-ueber-der-ukraine-abschiessen-201736902.html",
-        "https://www.faz.net/aktuell/politik/ausland/kommentar-die-nato-darf-nicht-zum-papiertiger-werden-201738044.html",
-        "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/kommt-der-spritpreisdeckel-auch-fuer-die-autobahn-faz-fruehdenker-201735668.html",
-        "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-rubio-warnt-vor-wachsender-gefahr-einer-ausweitung-faz-110683325.html"
+        "https://www.faz.net/aktuell/wie-deutsche-soldaten-in-litauen-den-abwehrkampf-ueben-201737885.html",
+        "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-f-16-nahe-strasse-von-hormus-abgestuerzt-drohnenboot-rettet-piloten-faz-200583539.html",
+        "https://www.faz.net/aktuell/wirtschaft/unternehmen/china-schickt-die-militaerroboter-los-201745207.html",
+        "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-supreme-court-ermoeglicht-hinrichtung-von-fort-hood-attentaeter-faz-19444916.html"
       ],
       "dominant_emotion": "disapproval",
       "top_emotions": [
@@ -28,7 +61,7 @@
           "count": 3
         },
         {
-          "emotion": "optimism",
+          "emotion": "annoyance",
           "count": 2
         },
         {
@@ -37,65 +70,65 @@
         }
       ]
     },
-    "welt": {
-      "source_id": "welt",
-      "source": "Die Welt",
-      "bias": "right-conservative",
-      "article_count": 105,
-      "sample_titles": [
-        "„Die Nato ist stärker als Russland“",
-        "„Das zeigt die Ruchlosigkeit, mit der Putin vorgeht“ – Wadephul verurteilt Angriff auf Kiew",
-        "„Wo kein Aufenthaltsrecht ist, wird auch der Aufenthalt wieder beendet“",
-        "„Dann vielleicht auch aufhören, tatsächlich in die Verteidigung zu investieren“"
-      ],
-      "urls": [
-        "https://www.welt.de/politik/deutschland/video6b106e82406e8c051a3bdbd1/nato-und-russland-in-der-ostsee-marcel-kolb-warnt-vor-hybriden-angriffen.html",
-        "https://www.welt.de/politik/ausland/video6b106eeb406e8c051a3bdbd9/das-zeigt-die-ruchlosigkeit-mit-der-putin-vorgeht-johann-wadephul-verurteilt-angriff-auf-kiew.html",
-        "https://www.welt.de/politik/deutschland/video6b10531c901e76113b465340/schnellere-abschiebungen-obdachloser-eu-buerger-hamburgs-innensenator-andy-grote-fordert-bei-der-innenministerkonferenz-neue-regelungen.html",
-        "https://www.welt.de/mediathek/talk/meinungsfreiheit/video6b103fc3406e8c051a3bd7a5/ganze-folge-meinungsfreiheit-nena-brockhaus-mit-csu-ministerin-michaela-kaniber-apollo-news-chef-max-mannhart-und-welt-journalist-nikolaus-doll.html"
-      ],
-      "dominant_emotion": "realization",
-      "top_emotions": [
-        {
-          "emotion": "realization",
-          "count": 3
-        },
-        {
-          "emotion": "amusement",
-          "count": 2
-        },
-        {
-          "emotion": "anger",
-          "count": 2
-        }
-      ]
-    },
     "ntv": {
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 98,
+      "article_count": 97,
       "sample_titles": [
-        "Noch mehr Geld für Ukraine-Krieg: Putins Haushalt lässt nur einen Schluss zu",
-        "Drohne nahe deutscher Botschaft: Für die Abwehr zählt jede Nanosekunde",
-        "\"Wie eine Krebs-Metastase\": Ausweitung des Ukraine-Krieges alarmiert US-Außenminister Rubio",
-        "Milliardenpaket für Bundeswehr: Deutschland plant offenbar Offensivwaffen für den Weltraum"
+        "Kiew attackiert: Tote und Verletzte bei neuen russischen Angriffen",
+        "Historisches Todesurteil: Supreme Court lehnt Aufschub für Fort-Hood-Attentäter ab",
+        "Technologischer Wettlauf: Die Ukraine findet Mittel gegen Jet-Drohnen - dann reagiert Russland",
+        "Monatelange Operation \"Wal\": Militärblogger: Ukraine erringt \"größten Erfolg in jüngster Zeit\" an der Front"
       ],
       "urls": [
-        "https://www.n-tv.de/politik/Putins-Haushalt-laesst-nur-einen-Schluss-zu-id31601613.html",
-        "https://www.n-tv.de/politik/Fuer-die-Abwehr-zaehlt-jede-Nanosekunde-id31603862.html",
-        "https://www.n-tv.de/politik/Ausweitung-des-Ukraine-Krieges-alarmiert-US-Aussenminister-Rubio-id31603561.html",
-        "https://www.n-tv.de/politik/Deutschland-plant-offenbar-Offensivwaffen-fuer-den-Weltraum-id31604310.html"
+        "https://www.n-tv.de/politik/Russland-attackiert-erneut-Kiew-Tote-und-Verletzte-id31612937.html",
+        "https://www.n-tv.de/politik/Supreme-Court-lehnt-Aufschub-fuer-Fort-Hood-Attentaeter-ab-id31612600.html",
+        "https://www.n-tv.de/politik/Die-Ukraine-findet-Mittel-gegen-Jet-Drohnen-dann-reagiert-Russland-id31611562.html",
+        "https://www.n-tv.de/politik/Militaerblogger-Ukraine-erringt-groessten-Erfolg-in-juengster-Zeit-an-der-Front-id31610784.html"
       ],
-      "dominant_emotion": "annoyance",
+      "dominant_emotion": "optimism",
       "top_emotions": [
         {
-          "emotion": "annoyance",
-          "count": 2
+          "emotion": "optimism",
+          "count": 3
         },
         {
           "emotion": "approval",
+          "count": 3
+        },
+        {
+          "emotion": "curiosity",
           "count": 2
+        }
+      ]
+    },
+    "tagesschau": {
+      "source_id": "tagesschau",
+      "source": "Tagesschau (ARD)",
+      "bias": "neutral",
+      "article_count": 67,
+      "sample_titles": [
+        "Hasan darf durch US-Militär hingerichtet werden",
+        "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+        "Nach Einbruch bei Rüstungsfirma: Amnesty kritisiert lange U-Haft von \"Ulm 5\"",
+        "Ukraine-Hilfe in Langgöns macht trotz Logistik-Problems weiter - dank Gartencenter"
+      ],
+      "urls": [
+        "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+        "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/ulm5-elbit-prozess-amnesty-pk-100.html",
+        "https://www.hessenschau.de/gesellschaft/ukraine-hilfe-in-langgoens-macht-trotz-logistik-problems-weiter---dank-gartencenter-v1,ukraine-hilfe-langgoens-neues-konzept-fuer-weihnachts-transport-100.html"
+      ],
+      "dominant_emotion": "approval",
+      "top_emotions": [
+        {
+          "emotion": "approval",
+          "count": 6
+        },
+        {
+          "emotion": "fear",
+          "count": 5
         },
         {
           "emotion": "excitement",
@@ -107,25 +140,21 @@
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 71,
+      "article_count": 64,
       "sample_titles": [
-        "Nato-Außenministertreffen: Allianz ringt um Antwort auf Russlands Provokationen",
-        "Ukraine: Drohnenangriff nahe Deutscher Botschaft in Kyjiw – SPIEGEL-Reporter zufällig in der Nähe",
-        "News des Tages: Nato-Außenministertreffen zur Ukraine, Spritpreisdeckel, die größte Wildtierbrücke der Welt in Kalifornien",
-        "Pentagon: USA werfen China Test von neuer Waffe im Weltraum vor"
+        "Innere Sicherheit: Innenminister ringen um Umgang mit möglicher AfD-Regierung in Sachsen-Anhalt",
+        "Ukraine-Krieg. Russland meldet vier Tote nach Angriff auf Region Cherson",
+        "Ukraine: Boris Pistorius warnt Wladimir Putin nach Drohnenangriff auf Kyjiw auf Russisch",
+        "Ukraine-Russland-Krieg: Boris Pistorius sieht in Drohnenvorfall in Kyjiw »Potenzial für Eskalation«"
       ],
       "urls": [
-        "https://www.spiegel.de/politik/deutschland/nato-aussenministertreffen-allianz-ringt-um-antwort-auf-russlands-provokationen-a-efa176c8-a4dd-453a-a0b3-733bfc47d72d#ref=rss",
-        "https://www.spiegel.de/ausland/ukraine-drohnenangriff-nahe-deutscher-botschaft-in-kyjiw-spiegel-reporter-zufaellig-in-der-naehe-a-7f0b3132-3298-496d-8a36-fc5b115efe02#ref=rss",
-        "https://www.spiegel.de/politik/deutschland/news-des-tages-nato-aussenministertreffen-zur-ukraine-spritpreisdeckel-die-groesste-wildtierbruecke-der-welt-in-kalifornien-a-c560a2f9-6915-4c0f-aa2f-1d0e3890d51b#ref=rss",
-        "https://www.spiegel.de/ausland/pentagon-usa-werfen-china-test-von-neuer-waffe-im-weltraum-vor-a-466fe3e3-086f-4045-b288-cbd019ebf1f7#ref=rss"
+        "https://www.spiegel.de/politik/innere-sicherheit-innenminister-ringen-um-umgang-mit-moeglicher-afd-regierung-in-sachsen-anhalt-a-162794c4-a73a-4f58-aaf7-26650942e6a1#ref=rss",
+        "https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss",
+        "https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss",
+        "https://www.spiegel.de/politik/deutschland/ukraine-russland-krieg-boris-pistorius-sieht-in-drohnenvorfall-in-kyjiw-potenzial-fuer-eskalation-a-1e8fd55f-3c59-4a6e-b80d-a4e14d3cfd29#ref=rss"
       ],
-      "dominant_emotion": "annoyance",
+      "dominant_emotion": "anger",
       "top_emotions": [
-        {
-          "emotion": "annoyance",
-          "count": 2
-        },
         {
           "emotion": "anger",
           "count": 1
@@ -133,71 +162,9 @@
         {
           "emotion": "surprise",
           "count": 1
-        }
-      ]
-    },
-    "tagesschau": {
-      "source_id": "tagesschau",
-      "source": "Tagesschau (ARD)",
-      "bias": "neutral",
-      "article_count": 67,
-      "sample_titles": [
-        "Wachsende Sorge über eine Ausweitung des Krieges",
-        "Kommandeur der Saarlandbrigade mit Senegal-Übung zufrieden",
-        "\"Ein ganz großer Grund ist Angst\": Warum Jugendliche den Kriegsdienst verweigern",
-        "Entschlossen gegenüber Russland"
-      ],
-      "urls": [
-        "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html",
-        "https://www.sr.de/sr/home/nachrichten/politik_wirtschaft/saarlandbrigade_bilanz_einsatz_senegal_afrika_100.html",
-        "https://www.swr.de/swraktuell/baden-wuerttemberg/freiwilligen-wehrdienst-verweigern-100.html",
-        "https://www.tagesschau.de/ausland/europa/nato-aussenminister-106.html"
-      ],
-      "dominant_emotion": "approval",
-      "top_emotions": [
-        {
-          "emotion": "approval",
-          "count": 6
         },
         {
-          "emotion": "fear",
-          "count": 4
-        },
-        {
-          "emotion": "optimism",
-          "count": 3
-        }
-      ]
-    },
-    "handelsblatt": {
-      "source_id": "handelsblatt",
-      "source": "Handelsblatt",
-      "bias": "economic-liberal",
-      "article_count": 48,
-      "sample_titles": [
-        "+++ Ukraine-Krieg +++: Bundesregierung plant offenbar Milliarden-Paket für Weltraumwaffen",
-        "Verteidigung: Ankaras jahrelanges Warten könnte enden: Türkei soll F-35-Kampfjets erhalten – unter einer Bedingung",
-        "+++ Ukraine-Krieg +++: Russische Drohne stürzt vor deutscher Botschaft in Kiew ab",
-        "Nato: US-Außenminister Rubio warnt Russland vor Ausweitung des Ukraine-Kriegs"
-      ],
-      "urls": [
-        "https://www.handelsblatt.com/politik/international/ukraine-bundesregierung-plant-wohl-milliarden-paket-fuer-weltraumwaffen/27982126.html",
-        "https://www.handelsblatt.com/politik/international/verteidigung-tuerkei-soll-f-35-kampfjets-erhalten-unter-einer-bedingung/100274341.html",
-        "https://www.handelsblatt.com/politik/international/wadephul-beschwoert-einheit-von-nato-und-osze-gegenueber-putin/27982126.html",
-        "https://www.handelsblatt.com/politik/international/ukrainekrieg-us-aussenminister-rubio-warnt-russland-vor-eskalation/100274139.html"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 1
-        },
-        {
-          "emotion": "disapproval",
-          "count": 1
-        },
-        {
-          "emotion": "admiration",
+          "emotion": "sadness",
           "count": 1
         }
       ]
@@ -206,18 +173,18 @@
       "source_id": "bild",
       "source": "BILD",
       "bias": "populist-mixed",
-      "article_count": 46,
+      "article_count": 51,
       "sample_titles": [
-        "Zum ersten Mal in Deutschland - Drohnen-Schutz für den Weihnachtsmarkt Stuttgart",
-        "Mit Schützenpanzern durch den Schnee - Russen-Vorstoß endet im Drohnenhagel",
-        "Steuerung per Hirnimplantat - Russen setzen Tauben als Foto-Drohnen ein",
-        "Schweden und Finnen üben zusammen - Neue Nato-Einheit trainiert in Lappland"
+        "Straße von Hormus - Drohnenboot rettet US-Piloten nach F-16-Absturz",
+        "Geschmacklos-Plakat vor Kantersieg - Gwinn-Gala nach Panzer-Wirbel",
+        "Neue Russen-Angriffe auf Kiew - Klitschko befürchtet Kinder unter Trümmern",
+        "Erschießungskommando für Terroristen - US-Militär will Massenmörder im Rollstuhl erschießen"
       ],
       "urls": [
-        "https://www.bild.de/regional/stuttgart/drohnen-schutz-fuer-den-weihnachtsmarkt-stuttgart-6b101a13406e8c051a3bd1b8",
-        "https://www.bild.de/news/ukraine-russischer-panzerangriff-durch-minen-und-drohnen-gestoppt-6b0fcc912b2d12c57f5d34b6",
-        "https://www.bild.de/leben-wissen/digital/russische-taubendrohnen-flugsteuerung-per-hirnimplantat-6b0e8da7741a4ef947854e88",
-        "https://www.bild.de/politik/ausland-und-internationales/schweden-und-finnenueben-zusammen-neue-nato-einheit-trainiert-in-lappland-6b0f2a03086c1ea2d3f3c99c"
+        "https://www.bild.de/news/ausland/strasse-von-hormus-drohnenboot-rettet-us-piloten-nach-f-16-absturz-6b13537ed08af517bfabe8e3",
+        "https://www.bild.de/sport/fussball/dfb-frauen-besiegen-peru-gala-von-giulia-gwinn-nach-panzer-skandal-6b1331cc5dd56e60f2c8dd28",
+        "https://www.bild.de/politik/ausland-und-internationales/neue-russen-angriffe-auf-kiew-klitschko-befuerchtet-kinder-unter-truemmern-6b1322edd08af517bfabe6d4",
+        "https://www.bild.de/politik/ausland-und-internationales/nidal-hasan-militaer-will-massenmoerder-im-rollstuhl-erschiessen-6b12f7b161487da8bfac6a27"
       ],
       "dominant_emotion": "approval",
       "top_emotions": [
@@ -226,11 +193,102 @@
           "count": 3
         },
         {
-          "emotion": "realization",
-          "count": 1
+          "emotion": "fear",
+          "count": 2
         },
         {
+          "emotion": "realization",
+          "count": 1
+        }
+      ]
+    },
+    "stern": {
+      "source_id": "stern",
+      "source": "Stern",
+      "bias": "left-liberal",
+      "article_count": 47,
+      "sample_titles": [
+        "Ukraine-Krieg: Kiew: Tote und Verletzte bei neuen russischen Angriffen",
+        "Todesstrafe: Supreme Court weist Stopp von Militärhinrichtung in USA ab",
+        "IMK in Hamburg: Innenminister einigen sich zu Drohnenabwehr und Schutzräumen",
+        "Silvesterfeiern: Senatorin enttäuscht: keine Einigung für Böllerverbote"
+      ],
+      "urls": [
+        "https://www.stern.de/politik/ausland/ukraine-krieg--kiew--tote-und-verletzte-bei-neuen-russischen-angriffen-38655162.html",
+        "https://www.stern.de/politik/ausland/todesstrafe--supreme-court-weist-stopp-von-militaerhinrichtung-in-usa-ab-38654696.html",
+        "https://www.stern.de/politik/deutschland/imk-in-hamburg--innenminister-einigen-sich-zu-drohnenabwehr-und-schutzraeumen-38652654.html",
+        "https://www.stern.de/gesellschaft/regional/berlin-brandenburg/silvesterfeiern--senatorin-enttaeuscht--keine-einigung-fuer-boellerverbote-38652616.html"
+      ],
+      "dominant_emotion": "grief",
+      "top_emotions": [
+        {
+          "emotion": "grief",
+          "count": 2
+        },
+        {
+          "emotion": "fear",
+          "count": 2
+        },
+        {
+          "emotion": "approval",
+          "count": 2
+        }
+      ]
+    },
+    "handelsblatt": {
+      "source_id": "handelsblatt",
+      "source": "Handelsblatt",
+      "bias": "economic-liberal",
+      "article_count": 46,
+      "sample_titles": [
+        "Ukraine-Krieg: Nato, EU und Ukraine drängen Moskau auf einen Termin für Friedensgespräche",
+        "Dax aktuell: Dax schließt im Plus – Rüstungsaktie größter Gewinner",
+        "+++ USA unter Trump +++: Supreme Court lehnt Einspruch gegen Militärhinrichtung ab",
+        "Jensen Huang: „Ich will, dass die Wahrheit herauskommt“: Trump rückt von Nvidia-Chef ab"
+      ],
+      "urls": [
+        "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-eu-und-ukraine-draengen-moskau-auf-einen-termin-fuer-friedensgespraeche/100275257.html",
+        "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-ruestungsaktie-groesster-gewinner/100275023.html",
+        "https://www.handelsblatt.com/politik/international/usa-supreme-court-lehnt-einspruch-gegen-militaerhinrichtung-ab/29669594.html",
+        "https://www.handelsblatt.com/politik/international/nvidia-trump-signalisiert-grenzen-fuer-unterstuetzung-von-huang/100274941.html"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 1
+        }
+      ]
+    },
+    "zdf": {
+      "source_id": "zdf",
+      "source": "ZDF heute",
+      "bias": "neutral",
+      "article_count": 45,
+      "sample_titles": [
+        "Wie ukrainische Unternehmen ihre Betriebe selbst schützen",
+        "Trauer in Kiew nach Raketeneinschlägen",
+        "Estlands Außenminister: \"Ostsee dicht\" bei Angriff Russlands",
+        "\"Glauben Sie etwa, dass Elvis noch lebt?\""
+      ],
+      "urls": [
+        "https://www.zdfheute.de/politik/ausland/flugabwehr-drohnen-unternehmen-ukraine-krieg-russland-100.html",
+        "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html",
+        "https://www.zdfheute.de/politik/ausland/estland-aussenminister-ostsee-russland-100.html",
+        "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html"
+      ],
+      "dominant_emotion": "curiosity",
+      "top_emotions": [
+        {
           "emotion": "curiosity",
+          "count": 3
+        },
+        {
+          "emotion": "approval",
+          "count": 2
+        },
+        {
+          "emotion": "amusement",
           "count": 1
         }
       ]
@@ -239,18 +297,18 @@
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 44,
+      "article_count": 38,
       "sample_titles": [
-        "Treffen der Nato-Außenminister: Rubio warnt vor Ausweitung des Ukrainekriegs",
-        "Rüstungsexporte an Israel: Deutschland liefert weiter Waffen",
-        "+++ Nachrichten im Ukrainekrieg +++: USA warnen vor Übergreifen des Krieges auf Nato-Staaten",
-        "Verteidigungsetat im Bundeshaushalt: Wenn der Geldabfluss verstopft ist"
+        "Unfall in Atomanlage in Russland: Das Rätsel um das Feuer im Nuklearkomplex",
+        "Russland und die deutsche Aufrüstung: Schafe, Monster und Mäuse",
+        "Zeitenwende an Bremer Hochschulen: Forschung auch für kriegerische Zwecke",
+        "Aufrüstung im Orbit: Bundesregierung zielt auf den Weltraum"
       ],
       "urls": [
-        "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/",
-        "https://taz.de/Ruestungsexporte-an-Israel/!6235079/",
-        "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6235078/",
-        "https://taz.de/Verteidigungsetat-im-Bundeshaushalt/!6234741/"
+        "https://taz.de/Unfall-in-Atomanlage-in-Russland/!6236205/",
+        "https://taz.de/Russland-und-die-deutsche-Aufruestung/!6235650/",
+        "https://taz.de/Zeitenwende-an-Bremer-Hochschulen/!6235642/",
+        "https://taz.de/Aufruestung-im-Orbit/!6235620/"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -263,73 +321,7 @@
           "count": 2
         },
         {
-          "emotion": "approval",
-          "count": 2
-        }
-      ]
-    },
-    "zdf": {
-      "source_id": "zdf",
-      "source": "ZDF heute",
-      "bias": "neutral",
-      "article_count": 44,
-      "sample_titles": [
-        "KI-Waffen: Wer hat die Kontrolle?",
-        "Bundeswehr erkennt KI-Risiko - und will eigene Lösung",
-        "USA warnen eindringlich vor Eskalation des Ukraine-Kriegs",
-        "So geht es den deutschen Soldaten an der Nato-Ostflanke"
-      ],
-      "urls": [
-        "https://www.zdf.de/video/reportagen/die-spur-224/ki-waffen-bundeswehr-100",
-        "https://www.zdfheute.de/politik/deutschland/bundeswehr-kuenstliche-intelligenz-kriegsfuehrung-unabhaengigkeit-100.html",
-        "https://www.zdfheute.de/politik/ausland/usa-warnung-ausweitung-ukraine-krieg-russland-100.html",
-        "https://www.zdfheute.de/politik/pistorius-reise-litauen-brigade-100.html"
-      ],
-      "dominant_emotion": "approval",
-      "top_emotions": [
-        {
-          "emotion": "approval",
-          "count": 2
-        },
-        {
           "emotion": "curiosity",
-          "count": 2
-        },
-        {
-          "emotion": "excitement",
-          "count": 1
-        }
-      ]
-    },
-    "stern": {
-      "source_id": "stern",
-      "source": "Stern",
-      "bias": "left-liberal",
-      "article_count": 42,
-      "sample_titles": [
-        "Innenministerkonferenz: IMK berät über hybride Bedrohungen und Gewalt auf Bestellung",
-        "Marschflugkörper in Polen: Wadephul: Skepsis zu Abschuss russischer Drohnen in Ukraine",
-        "Ukraine-Krieg: Ukraine und Russland melden Tote und Verletzte",
-        "Freizügigkeit: Grote will Rückführung obdachloser EU-Bürger erleichtern"
-      ],
-      "urls": [
-        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/innenministerkonferenz--imk-beraet-ueber-hybride-bedrohungen-und-gewalt-auf-bestellung-38643490.html",
-        "https://www.stern.de/politik/ausland/marschflugkoerper-in-polen--wadephul--skepsis-zu-abschuss-russischer-drohnen-in-ukraine-38638838.html",
-        "https://www.stern.de/politik/ausland/ukraine-krieg--ukraine-und-russland-melden-tote-und-verletzte-38639944.html",
-        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/freizuegigkeit--grote-will-rueckfuehrung-obdachloser-eu-buerger-erleichtern-38638738.html"
-      ],
-      "dominant_emotion": "fear",
-      "top_emotions": [
-        {
-          "emotion": "fear",
-          "count": 2
-        },
-        {
-          "emotion": "approval",
-          "count": 2
-        },
-        {
-          "emotion": "optimism",
           "count": 1
         }
       ]
@@ -338,64 +330,31 @@
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 33,
+      "article_count": 31,
       "sample_titles": [
-        "US-Aussenminister Rubio warnt vor «Metastasierung» des Krieges – polnische Abschüsse über der Ukraine erachtet er aber als unbedenklich",
-        "Das Zentrum von Kiew brennt: Russische Drohnen schlagen nahe dem Diplomatenviertel und dem Opernhaus ein",
-        "Soll die Nato russische Flugkörper schon über der Ukraine abschiessen? Polen erhält für diesen Vorschlag kaum Gehör",
-        "Katja Christ ist neu höchste Schweizerin, Werner Salzmann präsidiert den Ständerat"
+        "Die Familie hinter Elbit floh vor den Nazis aus Deutschland. Jetzt sagt der israelische Rüstungskonzern eine Investition in Sachsen-Anhalt ab",
+        "Jensen Huang wurde von republikanischen und demokratischen Senatoren gleichermassen ins Kreuzverhör genommen – das steht in einer langen Tradition",
+        "«Ich habe Nvidias Rolle in der Weltpolitik nicht klar begriffen»: Jensen Huang verteidigt sich im harten Verhör im Senat",
+        "DER ANDERE BLICK - Die Alternative wäre teurer und riskanter: Warum die deutsche Ukraine-Hilfe rational ist"
       ],
       "urls": [
-        "https://www.nzz.ch/international/us-aussenminister-rubio-warnt-vor-metastasierung-des-krieges-polnische-abschuesse-ueber-der-ukraine-erachtet-er-aber-als-unbedenklich-ld.10080717",
-        "https://www.nzz.ch/fotografie/das-zentrum-von-kiew-brennt-russische-drohnen-schlagen-nahe-dem-diplomatenviertel-und-dem-opernhaus-ein-ld.10081354",
-        "https://www.nzz.ch/international/nato-und-russland-polen-fuer-abschuesse-im-luftraum-der-ukraine-ld.10080846",
-        "https://www.nzz.ch/schweiz/katja-christ-ist-neu-hoechste-schweizerin-werner-salzmann-praesidiert-den-staenderat-ld.10078708"
+        "https://www.nzz.ch/pro/elbit-absage-in-sachsen-anhalt-welche-rolle-spielt-der-afd-wahlsieg-ld.10081278",
+        "https://www.nzz.ch/feuilleton/jensen-huang-wurde-von-republikanischen-und-demokratischen-senatoren-ins-kreuzverhoer-genommen-das-steht-in-einer-langen-tradition-ld.10083327",
+        "https://www.nzz.ch/international/nvidia-ceo-jensen-huang-harte-befragung-zu-chip-exporten-in-den-senat-ld.10081065",
+        "https://www.nzz.ch/der-andere-blick/die-alternative-waere-teurer-und-riskanter-warum-die-deutsche-ukraine-hilfe-rational-ist-ld.10081868"
       ],
       "dominant_emotion": "curiosity",
       "top_emotions": [
         {
           "emotion": "curiosity",
-          "count": 2
+          "count": 3
         },
         {
-          "emotion": "disapproval",
+          "emotion": "amusement",
           "count": 1
         },
         {
-          "emotion": "approval",
-          "count": 1
-        }
-      ]
-    },
-    "sz": {
-      "source_id": "sz",
-      "source": "Süddeutsche Zeitung",
-      "bias": "left-liberal",
-      "article_count": 23,
-      "sample_titles": [
-        "Bundeswehr: Blenden, verfolgen, ausspionieren: Deutschland vor Milliarden-Offensive im Weltall",
-        "Nato-Treffen in Brüssel: Auch Zurückhaltung hat ihren Wert",
-        "USA: Gericht stoppt Militärhinrichtung in Texas vorerst",
-        "Rüstung: US-Kampfjets kommen auch vom Niederrhein"
-      ],
-      "urls": [
-        "https://www.sueddeutsche.de/politik/bundeswehr-weltraumwaffen-spionagesatelliten-blendlaser-dlr-li.3589891",
-        "https://www.sueddeutsche.de/meinung/polen-russland-ukraine-nato-kommentar-li.3589615",
-        "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-drogen-schmuggelboote-hinrichtung-militaer-li.3588754",
-        "https://www.sueddeutsche.de/wirtschaft/f-35-weeze-rheinmetall-pistorius-papperger-li.3586892"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 1
-        },
-        {
-          "emotion": "desire",
-          "count": 1
-        },
-        {
-          "emotion": "pride",
+          "emotion": "annoyance",
           "count": 1
         }
       ]
@@ -404,21 +363,25 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 22,
+      "article_count": 29,
       "sample_titles": [
-        "Treffen der Nato-Außenminister: US-Außenminister warnt vor Ausweitung des Ukrainekriegs",
-        "Luftabwehr in Litauen: Russland sieht in deutscher Luftabwehr in Litauen eine Provokation",
-        "Marschflugkörper in Polen: Wadephul: Skepsis zu Abschuss russischer Drohnen in Ukraine",
-        "Bundeswehr: Tausenden droht Bußgeld wegen nicht beantworteter Wehrdienstfragebögen"
+        "Krieg in der Ukraine: Europäer und Nato drängen Russland zu »unverzüglichen« Verhandlungen",
+        "Fort-Hood-Attentat: Militärhinrichtung in den USA soll weiterhin stattfinden",
+        "Todesstrafe: Supreme Court weist Stopp von Militärhinrichtung in USA ab",
+        "Innenministerkonferenz: Innenminister beschließen Konzept für mehr Bevölkerungsschutz"
       ],
       "urls": [
-        "https://www.zeit.de/politik/ausland/2026-12/nato-aussenminister-treffen-bruessel-ukraine-russland",
-        "https://www.zeit.de/politik/ausland/2026-12/luftabwehr-litauen-deutschland-russland",
-        "https://www.zeit.de/news/2026-12/02/nato-sucht-antworten-auf-russische-angriffe",
-        "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-fragebogen-wehrdienst-bussgeld-antwortpflicht"
+        "https://www.zeit.de/politik/ausland/2026-12/nato-eu-e5-staaten-gemeinsame-erklaerung-ukraine-russland-krieg-frieden",
+        "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-fort-hood-militaer",
+        "https://www.zeit.de/news/2026-12/04/supreme-court-weist-stopp-von-militaerhinrichtung-in-usa-ab",
+        "https://www.zeit.de/politik/deutschland/2026-12/drohnenabwehr-innenministerkonferenz-imk-hamburg-russland-sabotage-gxe"
       ],
-      "dominant_emotion": "optimism",
+      "dominant_emotion": "amusement",
       "top_emotions": [
+        {
+          "emotion": "amusement",
+          "count": 1
+        },
         {
           "emotion": "optimism",
           "count": 1
@@ -426,9 +389,38 @@
         {
           "emotion": "fear",
           "count": 1
+        }
+      ]
+    },
+    "sz": {
+      "source_id": "sz",
+      "source": "Süddeutsche Zeitung",
+      "bias": "left-liberal",
+      "article_count": 26,
+      "sample_titles": [
+        "Krieg in Nahost: US-Kampfjet nahe Straße von Hormus abgestürzt, Pilot gerettet",
+        "Innenminister Dobrindt: „Wir sind nicht im Krieg, aber durch Deutschland verläuft eine Schattenfront“",
+        "Krieg in der Ukraine: Deutschland liefert Ukraine weitere Flugabwehrraketen",
+        "Debatte: Gospodin Präsident!"
+      ],
+      "urls": [
+        "https://www.sueddeutsche.de/politik/liveblog-nahost-iran-news-israel-gaza-absturz-li.3591188",
+        "https://www.sueddeutsche.de/politik/innenminister-hybride-angriffe-drohnenabwehr-schutzraeume-spionage-li.3590774",
+        "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-kiew-drohnen-flugabwehr-iris-li.3585810",
+        "https://www.sueddeutsche.de/kultur/boris-pistorius-russisch-wladimir-putin-li.3590624"
+      ],
+      "dominant_emotion": "fear",
+      "top_emotions": [
+        {
+          "emotion": "fear",
+          "count": 2
         },
         {
-          "emotion": "approval",
+          "emotion": "admiration",
+          "count": 1
+        },
+        {
+          "emotion": "optimism",
           "count": 1
         }
       ]
@@ -437,18 +429,18 @@
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 15,
+      "article_count": 17,
       "sample_titles": [
-        "Auf Drohnen-Hersteller angesetzt: Zwei Anklagen im Spionage-Krieg",
-        "Merkel und Merz: Schuld am wirtschaftlichen und kulturellen Abwärts",
-        "SPD: Im Sonderbus nach Magdeburg zur Verteidigung ihrer Macht",
-        "20 Jahre Planung für 1,2 Kilometer Straßenbahn – und noch immer kein Baubeginn"
+        "EU und Nato fordern von Moskau „unverzügliche“ Verhandlungen",
+        "Messe Defense Tech 2026: Israels Lebensversicherung ist sein Erfindergeist",
+        "Front-Atmosphäre: Drohnen-Schutz für Weihnachtsmarkt",
+        "Die Regierung demonstriert gegen das Volk"
       ],
       "urls": [
-        "https://www.tichyseinblick.de/daili-es-sentials/anklagen-im-spionage-krieg/",
-        "https://www.tichyseinblick.de/daili-es-sentials/merz-merkel/",
-        "https://www.tichyseinblick.de/meinungen/spd-sonderbus-magdeburg-verteidigung-macht/",
-        "https://www.tichyseinblick.de/daili-es-sentials/20-jahre-planung-fuer-12-kilometer-strassenbahn-und-noch-immer-kein-baubeginn/"
+        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/unverzuegliche-verhandlungen/",
+        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/israel-messe-defense-tech-2026/",
+        "https://www.tichyseinblick.de/daili-es-sentials/front-atmosphaere-drohnen-schutz-fuer-weihnachtsmarkt/",
+        "https://www.tichyseinblick.de/meinungen/die-regierung-demonstriert-gegen-das-volk/"
       ],
       "dominant_emotion": "realization",
       "top_emotions": [
@@ -459,49 +451,25 @@
         {
           "emotion": "pride",
           "count": 1
-        },
-        {
-          "emotion": "disgust",
-          "count": 1
         }
       ]
-    },
-    "dw": {
-      "source_id": "dw",
-      "source": "Deutsche Welle",
-      "bias": "neutral",
-      "article_count": 12,
-      "sample_titles": [
-        "USA warnen vor Übergreifen des Ukraine-Krieges auf NATO-Staaten",
-        "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-        "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-        "Pentagon beschwichtigt nach Bericht über Cyberangriff auf US-Luftwaffe"
-      ],
-      "urls": [
-        "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/pentagon-beschwichtigt-nach-bericht-über-cyberangriff-auf-us-luftwaffe/a-80083610?maca=de-rss-de-news-1089-xml-mrss"
-      ],
-      "dominant_emotion": "neutral",
-      "top_emotions": []
     },
     "junge_freiheit": {
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 11,
+      "article_count": 12,
       "sample_titles": [
+        "Was bedeutet die ukrainische Militäraktion für Libyen?",
         "Jetzt müssen sich Weihnachtsmärkte auch noch auf Terror-Drohnen vorbereiten",
         "Was die jüngsten Militäroperationen der Ukraine für den Kriegsverlauf bedeuten",
-        "Nur fliegen ist nicht genug",
-        "Nach Migrantenrekord auf El Hierro: Regionalregierung fordert Militärhilfe"
+        "Nur fliegen ist nicht genug"
       ],
       "urls": [
+        "https://jungefreiheit.de/ausland/was-bedeutet-die-ukrainische-militaeraktion-fuer-libyen.html",
         "https://jungefreiheit.de/deutschland/jetzt-muessen-sich-weihnachtsmaerkte-auch-noch-auf-terror-drohnen-vorbereiten.html",
         "https://jungefreiheit.de/ausland/was-die-juengsten-militaeroperationen-der-ukraine-fuer-den-kriegsverlauf-bedeuten.html",
-        "https://jungefreiheit.de/deutschland/nur-fliegen-ist-nicht-genug.html",
-        "https://jungefreiheit.de/ausland/nach-migrantenrekord-auf-el-hierro-regionalregierung-fordert-militaerhilfe.html"
+        "https://jungefreiheit.de/deutschland/nur-fliegen-ist-nicht-genug.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -514,25 +482,43 @@
           "count": 2
         },
         {
-          "emotion": "optimism",
+          "emotion": "admiration",
           "count": 1
         }
       ]
+    },
+    "dw": {
+      "source_id": "dw",
+      "source": "Deutsche Welle",
+      "bias": "neutral",
+      "article_count": 11,
+      "sample_titles": [
+        "News kompakt: Neuer Druck auf Trump im Fall Epstein",
+        "Deutschland plant Milliarden für Weltraumwaffen",
+        "Drohnenangriff auf Kyjiw: Berlin bestellt Botschafter ein",
+        "USA warnen vor Übergreifen des Ukraine-Krieges auf NATO-Staaten"
+      ],
+      "urls": [
+        "https://www.dw.com/de/news-kompakt-neuer-druck-auf-trump-im-fall-epstein/a-80125258?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/deutschland-plant-milliarden-für-weltraumwaffen/a-80125948?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-news-1089-xml-mrss"
+      ],
+      "dominant_emotion": "neutral",
+      "top_emotions": []
     },
     "achgut": {
       "source_id": "achgut",
       "source": "Achse des Guten",
       "bias": "far-right",
-      "article_count": 3,
+      "article_count": 2,
       "sample_titles": [
         "Frieden geschaffen ohne Waffen",
-        "Putins Sieg ohne Friedensvertrag",
-        "Erdogans neue Kolonie in Afrika"
+        "Putins Sieg ohne Friedensvertrag"
       ],
       "urls": [
         "https://www.achgut.com/artikel/frieden_geschaffen_ohne_waffen",
-        "https://www.achgut.com/artikel/putins_sieg_ohne_friedensvertrag",
-        "https://www.achgut.com/artikel/erdogans_neue_kolonie_in_afrika"
+        "https://www.achgut.com/artikel/putins_sieg_ohne_friedensvertrag"
       ],
       "dominant_emotion": "gratitude",
       "top_emotions": [
@@ -544,24 +530,24 @@
     }
   },
   "bias_distribution": {
-    "populist-mixed": 46,
-    "right-conservative": 203,
-    "economic-liberal": 48,
-    "conservative-liberal": 149,
-    "left": 44,
-    "left-liberal": 158,
+    "far-right": 31,
+    "right-conservative": 210,
+    "economic-liberal": 46,
+    "conservative-liberal": 135,
+    "left-liberal": 166,
     "neutral": 123,
-    "far-right": 29
+    "populist-mixed": 51,
+    "left": 38
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Trotz unterschiedlicher politischer Ausrichtung betonen fast alle deutschen Medien die Dringlichkeit, die russische Aggression als zentrale Sicherheitsbedrohung zu begreifen und die NATO‑Verpflichtungen, insbesondere das Zwei‑Prozent‑Ziel, konsequent zu erfüllen; gleichzeitig wird ein breiter Konsens über die Notwendigkeit einer umfassenden Modernisierung der Bundeswehr deutlich, wobei der Fokus auf Cyber‑ und Weltraum‑ sowie Drohnentechnologien liegt; darüber hinaus wird in nahezu allen Berichten die wachsende Bedeutung hybrider Bedrohungen hervorgehoben und die Forderung nach stärkerer zivilo‑militärischer Zusammenarbeit zur Abwehr solcher Gefahren formuliert.",
-      "controversial_points": "Die Debatte spaltet zwischen Befür"
+      "shared_perspectives": "Im deutschen Mediendiskurs wird über alle politischen Lager hinweg betont, dass die aktuelle sicherheitspolitische Lage – vor allem durch den russischen Angriff auf die Ukraine – einen beschleunigten Ausbau der Bundeswehr und die Erfüllung des NATO‑Zwei‑Prozent‑Ziels erforderlich macht, wobei die Notwendigkeit von Modernisierungen in den Bereichen Luft‑ und Raumfahrt, Cyberabwehr und digitale Vernetzung hervorgehoben wird. Gleichzeitig besteht ein breiter Konsens darüber, dass die Bündnisverteidigung nach Artikel 5 der NATO als zentrale Garantie für die europäische Sicherheit angesehen wird und dass Deutschland seine Verpflichtungen gegenüber dem Bündnis stärker wahrnehmen muss. Diese beiden Themen verbinden die Berichterstattung von rechts‑ bis links‑orientierten Medien, obwohl die jeweiligen Bewertungen der politischen Führung und der finanziellen Prioritäten stark variieren.",
+      "controversial_points": ""
     },
     "en": {
-      "shared_perspectives": "German media across the spectrum agree that the Russian war in Ukraine has turned defence policy into an urgent priority, prompting a broad consensus that Germany must accelerate modernisation – especially in drones, cyber‑capabilities and space – and raise its defence budget to meet the NATO 2 percent target. At the same time there is a shared view that NATO’s collective response, including the possibility of pre‑emptive measures against Russian missiles, is essential for German security, while civilian protection against hybrid threats such as weaponised drones is repeatedly framed as a domestic priority.",
-      "controversial_points": "A core conflict pits nationalist‑populist calls for rapid militarisation against liberal demands for civilian oversight and budget restraint. The debate over the 2 % NATO target divides parties that prioritize alliance solidarity from those fearing fiscal burden. Conscription proposals expose a clash between security‑focused conservatives demanding manpower and progressive groups emphasizing individual rights and social equity. Arms‑export coverage reveals tension between economic‑liberal arguments for market access and leftist concerns about complicity in foreign conflicts."
+      "shared_perspectives": "Across the political spectrum German media stress that meeting NATO’s 2 percent spending target and accelerating Bundeswehr modernization—particularly in cyber and space domains—are essential for national security. They uniformly present Russian military aggression as the primary driver of Germany’s defence agenda and call for a coordinated diplomatic‑military response within the alliance. At the same time there is a shared demand for streamlined procurement and tighter export controls to keep the defence industry viable while addressing ethical concerns.",
+      "controversial_points": "German media split between security imperatives and civil‑liberty concerns over expanding Bundeswehr powers. Debates pit NATO 2 % spending demands against domestic budget priorities for health and education. Conscription proposals clash with liberal arguments for a professional, gender‑balanced volunteer force. Arms export coverage reveals tension between economic interests and ethical opposition to supplying conflict zones. Cyber‑defence initiatives confront privacy advocates who fear state surveillance expansion."
     }
   },
-  "cached_at": "2026-12-03T04:06:11.683592"
+  "cached_at": "2026-12-05T13:35:18.061860"
 }
