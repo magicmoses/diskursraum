@@ -4,58 +4,29 @@
   "article_count": 800,
   "candidate_count": 800,
   "outlets": {
-    "welt": {
-      "source_id": "welt",
-      "source": "Die Welt",
-      "bias": "right-conservative",
-      "article_count": 112,
-      "sample_titles": [
-        "Erschießungskommando des US-Militärs richtet Attentäter hin",
-        "US-Militär hat offensichtlich eigenen Kampfjet abgeschossen",
-        "Kein Aufschub – Fort-Hood-Attentäter wird auf Militärstützpunkt hingerichtet",
-        "„Wir fordern Russland auf, ernsthaft in Verhandlungen einzutreten“, schreiben Nato und EU"
-      ],
-      "urls": [
-        "https://www.welt.de/vermischtes/kriminalitaet/article6b146638964cbb56c02f70e7/nach-65-jahren-wieder-erschiessungskommando-des-us-militaers-richtet-attentaeter-hin.html",
-        "https://www.welt.de/politik/ausland/article6b149d92d08af517bfabff90/iran-krieg-us-militaer-hat-offensichtlich-eigenen-kampfjet-abgeschossen.html",
-        "https://www.welt.de/vermischtes/kriminalitaet/article6b13db14979da0a9446edefd/nidal-hasan-kein-aufschub-fort-hood-attentaeter-wird-auf-militaerstuetzpunkt-hingerichtet.html",
-        "https://www.welt.de/politik/ausland/article6b138526d08af517bfabea24/ukraine-krieg-wir-fordern-russland-auf-ernsthaft-in-verhandlungen-einzutreten-schreiben-nato-und-eu.html"
-      ],
-      "dominant_emotion": "admiration",
-      "top_emotions": [
-        {
-          "emotion": "admiration",
-          "count": 3
-        },
-        {
-          "emotion": "amusement",
-          "count": 2
-        },
-        {
-          "emotion": "realization",
-          "count": 2
-        }
-      ]
-    },
     "faz": {
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 104,
+      "article_count": 113,
       "sample_titles": [
-        "das geopolitik-briefing der f.a.z.: Wie das All zum Kriegsschauplatz wird",
-        "Nidal Hasan: Erschießungskommando richtet Fort-Hood-Attentäter hin",
-        "Moskaus Eskalation: Wir könnten, wenn wir wollten",
-        "Aufrüstung: Wo Merz Führung zeigt"
+        "USA unter Trump: New Yorker Bürgermeister stellt Pläne für Reichensteuer vor",
+        "Verletzungen des Luftraums: Warum Polen russische Drohnen schon über der Ukraine abfangen will",
+        "Bundeswehr: Immer mehr Kriegsdienstverweigerer in Deutschland",
+        "Regierung Babiš: Gedenkstättenleiter wegen Kritik an Minister entlassen"
       ],
       "urls": [
-        "https://www.faz.net/podcasts/nico-lange/weltraum-als-kriegsschauplatz-nico-lange-ueber-den-ruestungswettlauf-im-all-201746131.html",
-        "https://www.faz.net/aktuell/politik/ausland/fort-hood-attentaeter-hingerichtet-201747974.html",
-        "https://www.faz.net/aktuell/politik/ukraine/die-loesung-fuer-den-umgang-mit-russlands-provokationen-strategische-ambiguitaet-201741146.html",
-        "https://www.faz.net/aktuell/politik/ukraine/ukrainepolitik-merz-zeigt-fuehrung-sollte-sich-aber-nicht-ueber-die-buerger-erheben-201715699.html"
+        "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-new-yorker-buergermeister-stellt-plaene-fuer-reichensteuer-vor-faz-19444916.html",
+        "https://www.faz.net/aktuell/politik/ukraine/ukraine-krieg-warum-polen-russische-drohnen-schon-ueber-der-ukraine-abfangen-will-201755267.html",
+        "https://www.faz.net/aktuell/politik/inland/immer-mehr-kriegsdienstverweigerer-in-deutschland-accg-201757840.html",
+        "https://www.faz.net/aktuell/politik/ausland/leiter-von-gedenkstaette-lidice-wegen-kritik-an-minister-in-prag-entlassen-201755325.html"
       ],
-      "dominant_emotion": "curiosity",
+      "dominant_emotion": "annoyance",
       "top_emotions": [
+        {
+          "emotion": "annoyance",
+          "count": 3
+        },
         {
           "emotion": "curiosity",
           "count": 3
@@ -63,10 +34,6 @@
         {
           "emotion": "disapproval",
           "count": 3
-        },
-        {
-          "emotion": "desire",
-          "count": 2
         }
       ]
     },
@@ -74,31 +41,64 @@
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 101,
+      "article_count": 106,
       "sample_titles": [
-        "\"Absolutes Minimum\": Hegseth fordert 1,5-Billionen-Budget für US-Militär",
-        "Gorbatschow räumte \"Mythos\" ein: Warum Russland bei der Nato-Osterweiterung nicht betrogen wurde",
-        "Erstmals seit 65 Jahren: US-Militär richtet Fort-Hood-Attentäter in Texas hin",
-        "Nach horrenden Verlusten: Einst geleerte russische Panzerlager füllen sich wieder"
+        "Kritik an Zerstörungen in Gaza: US-Kongress offenbar gegen engere Militär-Verzahnung mit Israel",
+        "Widerspruchslösung im Bundestag: Warum Deutschland bei der Organspende vor einer Zeitenwende steht",
+        "Auch CDU-Politiker dabei: Diese Männer holt Siegmund in sein Kabinett",
+        "Keine Präsidentschaftsbewerbung: Prominente linke US-Abgeordnete Ocasio-Cortez will Senatorin werden"
       ],
       "urls": [
-        "https://www.n-tv.de/politik/Hegseth-fordert-1-5-Billionen-Budget-fuer-US-Militaer-id31614737.html",
-        "https://www.n-tv.de/politik/Nato-Osterweiterung-Warum-Russland-nicht-betrogen-wurde-id31609929.html",
-        "https://www.n-tv.de/panorama/US-Militaer-richtet-Fort-Hood-Attentaeter-in-Texas-hin-id31614434.html",
-        "https://www.n-tv.de/politik/Einst-geleerte-russische-Panzerlager-fuellen-sich-wieder-id31613605.html"
+        "https://www.n-tv.de/politik/US-Kongress-offenbar-gegen-engere-Militaer-Verzahnung-mit-Israel-id31625818.html",
+        "https://www.n-tv.de/panorama/Warum-Deutschland-bei-der-Organspende-vor-einer-Zeitenwende-steht-id31012072.html",
+        "https://www.n-tv.de/politik/Diese-Maenner-holt-Siegmund-in-sein-Kabinett-id31624015.html",
+        "https://www.n-tv.de/politik/Prominente-linke-US-Abgeordnete-Ocasio-Cortez-will-Senatorin-werden-id31623633.html"
       ],
-      "dominant_emotion": "optimism",
+      "dominant_emotion": "annoyance",
       "top_emotions": [
         {
-          "emotion": "optimism",
-          "count": 3
+          "emotion": "annoyance",
+          "count": 4
         },
         {
           "emotion": "approval",
-          "count": 3
+          "count": 4
         },
         {
-          "emotion": "curiosity",
+          "emotion": "disapproval",
+          "count": 3
+        }
+      ]
+    },
+    "welt": {
+      "source_id": "welt",
+      "source": "Die Welt",
+      "bias": "right-conservative",
+      "article_count": 102,
+      "sample_titles": [
+        "„Das ist der Köder“ – 392.000 Menschen laut Medwedew für Fronteinsatz verpflichtet",
+        "Nvidia-Chips für China – US-Justiz fahndet nach mutmaßlichem Drahtzieher",
+        "„AfD versucht seit Wochen, die Situation zu chaotisieren“",
+        "„Dieses Jahr war für die ukrainischen Streitkräfte an der Front ein erfolgreiches Jahr“"
+      ],
+      "urls": [
+        "https://www.welt.de/politik/ausland/video6b18f9dfe6b55518a303c5ff/ukrainekrieg-das-ist-der-koeder-392-000-menschen-laut-medwedew-fuer-fronteinsatz-verpflichtet.html",
+        "https://www.welt.de/vermischtes/kriminalitaet/article6b1855722bda5d4898831597/schmuggelnetzwerk-nvidia-chips-fuer-china-us-justiz-fahndet-nach-mutmasslichem-drahtzieher.html",
+        "https://www.welt.de/videos/video6b17b04e52c1d70cd415d180/sachsen-anhalt-afd-versucht-seit-wochen-die-situation-zu-chaotisieren.html",
+        "https://www.welt.de/politik/ausland/video6b17a6ca4074003d55e3e244/ukraine-krieg-dieses-jahr-war-fuer-die-ukrainischen-streitkraefte-an-der-front-ein-erfolgreiches-jahr.html"
+      ],
+      "dominant_emotion": "disapproval",
+      "top_emotions": [
+        {
+          "emotion": "disapproval",
+          "count": 2
+        },
+        {
+          "emotion": "admiration",
+          "count": 2
+        },
+        {
+          "emotion": "amusement",
           "count": 2
         }
       ]
@@ -107,18 +107,18 @@
       "source_id": "tagesschau",
       "source": "Tagesschau (ARD)",
       "bias": "neutral",
-      "article_count": 65,
+      "article_count": 67,
       "sample_titles": [
-        "Polens neues Selbstbewusstsein in der NATO",
-        "Hasan darf durch US-Militär hingerichtet werden",
-        "\"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-        "Nach Einbruch bei Rüstungsfirma: Amnesty kritisiert lange U-Haft von \"Ulm 5\""
+        "Friedman nach AfD-Wahlerfolg: \"Die alte Bundesrepublik Deutschland ist nicht mehr\"",
+        "Farb-Attacke in Kassel: Polizei vermutet Aktion von Rüstungsgegnern",
+        "Der rechtspopulistische Umbau Tschechiens",
+        "Gelöbnis in Ahlen: \"Zur Bundeswehr zu gehen, war immer mein Traum\""
       ],
       "urls": [
-        "https://www.tagesschau.de/ausland/europa/polen-verteidigung-ukraine-nato-100.html",
-        "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-        "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-        "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/ulm5-elbit-prozess-amnesty-pk-100.html"
+        "https://www.hessenschau.de/politik/friedman-nach-afd-wahlerfolg-die-alte-bundesrepublik-deutschland-ist-nicht-mehr-v1,friedman-130.html",
+        "https://www.hessenschau.de/gesellschaft/farb-attacke-in-kassel-polizei-vermutet-aktion-von-ruestungsgegnern-v1,ruestung-stadthalle-kassel-100.html",
+        "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+        "https://www1.wdr.de/nrw/muensterland/kreis-warendorf/ahlen-bundeswehr-rekruten-100.html"
       ],
       "dominant_emotion": "approval",
       "top_emotions": [
@@ -128,7 +128,7 @@
         },
         {
           "emotion": "fear",
-          "count": 5
+          "count": 4
         },
         {
           "emotion": "excitement",
@@ -140,64 +140,31 @@
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 64,
+      "article_count": 58,
       "sample_titles": [
-        "Ukraine: EU verurteilt russische Angriffe als mögliche Kriegsverbrechen",
-        "Innere Sicherheit: Innenminister ringen um Umgang mit möglicher AfD-Regierung in Sachsen-Anhalt",
-        "Ukraine-Krieg. Russland meldet vier Tote nach Angriff auf Region Cherson",
-        "Ukraine: Boris Pistorius warnt Wladimir Putin nach Drohnenangriff auf Kyjiw auf Russisch"
+        "Pakistan: Militär bombardiert afghanisches Grenzgebiet",
+        "Geldanlage: Das sind die fünf Aktien-Enttäuschungen des Jahres",
+        "Gastfreundschaft in Griechenland: »Einer legte einen Haufen Geld auf den Tisch«",
+        "Iran: Krieg kostet US-Haushalte im Schnitt 2340 Dollar"
       ],
       "urls": [
-        "https://www.spiegel.de/ausland/ukraine-eu-verurteilt-russische-angriffe-als-moegliche-kriegsverbrechen-a-18d18d7e-4a9e-4613-a510-a89a8b0e8499#ref=rss",
-        "https://www.spiegel.de/politik/innere-sicherheit-innenminister-ringen-um-umgang-mit-moeglicher-afd-regierung-in-sachsen-anhalt-a-162794c4-a73a-4f58-aaf7-26650942e6a1#ref=rss",
-        "https://www.spiegel.de/ausland/ukraine-krieg-russland-meldet-vier-tote-nach-angriff-auf-region-cherson-a-177d047f-5db1-49ea-9afe-be98bec8b1ed#ref=rss",
-        "https://www.spiegel.de/ausland/ukraine-boris-pistorius-warnt-wladimir-putin-nach-drohnenangriff-auf-kyjiw-auf-russisch-a-9529edce-8f88-4a48-b491-5dc3dce54b00#ref=rss"
+        "https://www.spiegel.de/ausland/pakistan-militaer-bombardiert-afghanisches-grenzgebiet-a-96061539-02f5-4212-a863-edd61abda8d4#ref=rss",
+        "https://www.spiegel.de/wirtschaft/service/geldanlage-das-sind-die-fuenf-aktien-enttaeuschungen-des-jahres-a-8869c524-e954-4928-92e8-c9239587fd1e#ref=rss",
+        "https://www.spiegel.de/panorama/gastfreundschaft-in-griechenland-einer-legte-einen-haufen-geld-auf-den-tisch-a-d904fb36-91cb-453f-ba92-c9b7bb953dd3#ref=rss",
+        "https://www.spiegel.de/ausland/iran-krieg-kostet-us-haushalte-im-schnitt-2340-dollar-a-f3db2aa3-6888-453b-889e-e1f551f7845e#ref=rss"
       ],
-      "dominant_emotion": "anger",
+      "dominant_emotion": "optimism",
       "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 1
+        },
         {
           "emotion": "anger",
           "count": 1
         },
         {
           "emotion": "surprise",
-          "count": 1
-        },
-        {
-          "emotion": "sadness",
-          "count": 1
-        }
-      ]
-    },
-    "bild": {
-      "source_id": "bild",
-      "source": "BILD",
-      "bias": "populist-mixed",
-      "article_count": 50,
-      "sample_titles": [
-        "17 Jahre nach Blutbad - Nidal Hasan stirbt durch Erschießungskommando",
-        "Sie stürmt aufs Podest - Munitions-Panne und Jubel bei deutscher Biathletin",
-        "Straße von Hormus - Drohnenboot rettet US-Piloten nach F-16-Absturz",
-        "Geschmacklos-Plakat vor Kantersieg - Gwinn-Gala nach Panzer-Wirbel"
-      ],
-      "urls": [
-        "https://www.bild.de/politik/ausland-und-internationales/17-jahre-nach-blutbad-nidal-hasan-stirbt-durch-erschiessungskommando-6b142841d08af517bfabf632",
-        "https://www.bild.de/sport/mehr-sport/deutsche-biathletin-hettich-walz-stuermt-aufs-podest-starkes-rennen-in-der-verfolgung-6b13f15dd08af517bfabf01c",
-        "https://www.bild.de/news/ausland/strasse-von-hormus-drohnenboot-rettet-us-piloten-nach-f-16-absturz-6b13537ed08af517bfabe8e3",
-        "https://www.bild.de/sport/fussball/dfb-frauen-besiegen-peru-gala-von-giulia-gwinn-nach-panzer-skandal-6b1331cc5dd56e60f2c8dd28"
-      ],
-      "dominant_emotion": "approval",
-      "top_emotions": [
-        {
-          "emotion": "approval",
-          "count": 3
-        },
-        {
-          "emotion": "fear",
-          "count": 2
-        },
-        {
-          "emotion": "realization",
           "count": 1
         }
       ]
@@ -206,18 +173,18 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 46,
+      "article_count": 54,
       "sample_titles": [
-        "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
-        "+++ USA unter Trump +++: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-        "Ukraine-Krieg: Nato, EU und Ukraine drängen Moskau auf einen Termin für Friedensgespräche",
-        "Dax aktuell: Dax schließt im Plus – Rüstungsaktie größter Gewinner"
+        "Kommentar: Der Dammbruch ist da – was nun für Deutschland auf dem Spiel steht",
+        "Beyond the obvious: Verteidigung – Deutschlands schwerer Fehler, über den keiner spricht",
+        "+++ Geschäftszahlen +++: Thyssenkrupp legt operativ zu – Dividende soll gleich bleiben",
+        "+++ Ukraine-Krieg +++: Hegseth bereitet laut Bericht Stopp der Ukraine-Hilfen vor"
       ],
       "urls": [
-        "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
-        "https://www.handelsblatt.com/politik/international/usa-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen/29669594.html",
-        "https://www.handelsblatt.com/politik/international/ukraine-krieg-nato-eu-und-ukraine-draengen-moskau-auf-einen-termin-fuer-friedensgespraeche/100275257.html",
-        "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-im-plus-ruestungsaktie-groesster-gewinner/100275023.html"
+        "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-dammbruch-ist-da-was-nun-fuer-deutschland-auf-dem-spiel-steht/100275357.html",
+        "https://www.handelsblatt.com/meinung/wirtschaftsforum/verteidigung-deutschlands-schwerer-fehler-ueber-den-keiner-spricht/100275051.html",
+        "https://www.handelsblatt.com/unternehmen/industrie/quartalszahlen-thyssenkrupp-legt-operativ-zu-dividende-soll-gleich-bleiben/24098412.html",
+        "https://www.handelsblatt.com/politik/international/ukraine-hegseth-bereitet-laut-bericht-stopp-der-ukraine-hilfen-vor/27982126.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -227,88 +194,22 @@
         }
       ]
     },
-    "stern": {
-      "source_id": "stern",
-      "source": "Stern",
-      "bias": "left-liberal",
-      "article_count": 45,
-      "sample_titles": [
-        "Todesstrafe: US-Militär richtet erstmals seit 65 Jahren wieder Mann hin",
-        "US-Militär: Fort-Hood-Attentäter von Erschießungskommando hingerichtet",
-        "Todesstrafe: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-        "Ukraine-Krieg: Kiew: Tote und Verletzte bei neuen russischen Angriffen"
-      ],
-      "urls": [
-        "https://www.stern.de/politik/ausland/todesstrafe--us-militaer-richtet-erstmals-seit-65-jahren-wieder-mann-hin-38654912.html",
-        "https://www.stern.de/politik/ausland/fort-hood-attentaeter-von-erschiessungskommando-hingerichtet-38657280.html",
-        "https://www.stern.de/politik/ausland/todesstrafe--erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen-38654912.html",
-        "https://www.stern.de/politik/ausland/ukraine-krieg--kiew--tote-und-verletzte-bei-neuen-russischen-angriffen-38655162.html"
-      ],
-      "dominant_emotion": "grief",
-      "top_emotions": [
-        {
-          "emotion": "grief",
-          "count": 2
-        },
-        {
-          "emotion": "fear",
-          "count": 2
-        },
-        {
-          "emotion": "disappointment",
-          "count": 1
-        }
-      ]
-    },
-    "zdf": {
-      "source_id": "zdf",
-      "source": "ZDF heute",
-      "bias": "neutral",
-      "article_count": 44,
-      "sample_titles": [
-        "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-        "Wie ukrainische Unternehmen ihre Betriebe selbst schützen",
-        "Trauer in Kiew nach Raketeneinschlägen",
-        "Estlands Außenminister: \"Ostsee dicht\" bei Angriff Russlands"
-      ],
-      "urls": [
-        "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html",
-        "https://www.zdfheute.de/politik/ausland/flugabwehr-drohnen-unternehmen-ukraine-krieg-russland-100.html",
-        "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html",
-        "https://www.zdfheute.de/politik/ausland/estland-aussenminister-ostsee-russland-100.html"
-      ],
-      "dominant_emotion": "curiosity",
-      "top_emotions": [
-        {
-          "emotion": "curiosity",
-          "count": 3
-        },
-        {
-          "emotion": "approval",
-          "count": 2
-        },
-        {
-          "emotion": "amusement",
-          "count": 1
-        }
-      ]
-    },
     "taz": {
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 38,
+      "article_count": 46,
       "sample_titles": [
-        "Tipps für die Bundesregierung: Nerven behalten und klare Kante zeigen",
-        "Unfall in Atomanlage in Russland: Das Rätsel um das Feuer im Nuklearkomplex",
-        "Russland und die deutsche Aufrüstung: Schafe, Monster und Mäuse",
-        "Zeitenwende an Bremer Hochschulen: Forschung auch für kriegerische Zwecke"
+        "Prominente linke US-Abgeordnete: AOC will für den US-Senat kandidieren",
+        "Haushaltsstreit in den USA: Washington vor Regierungsstillstand",
+        "Chinas Aufrüstung: Schneller, billiger, massenhafter",
+        "Bundeswehr und Drohnenkrieg: Neue Heeresflugabwehr für die kämpfende Truppe"
       ],
       "urls": [
-        "https://taz.de/Tipps-fuer-die-Bundesregierung/!6231870/",
-        "https://taz.de/Unfall-in-Atomanlage-in-Russland/!6236205/",
-        "https://taz.de/Russland-und-die-deutsche-Aufruestung/!6235650/",
-        "https://taz.de/Zeitenwende-an-Bremer-Hochschulen/!6235642/"
+        "https://taz.de/Prominente-linke-US-Abgeordnete/!6237224/",
+        "https://taz.de/Haushaltsstreit-in-den-USA/!6237011/",
+        "https://taz.de/Chinas-Aufruestung/!6236753/",
+        "https://taz.de/Neue-Heeresflugabwehr-fuer-die-kaempfende-Truppe/!6236842/"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -317,11 +218,110 @@
           "count": 4
         },
         {
-          "emotion": "fear",
+          "emotion": "anger",
           "count": 2
         },
         {
+          "emotion": "approval",
+          "count": 2
+        }
+      ]
+    },
+    "stern": {
+      "source_id": "stern",
+      "source": "Stern",
+      "bias": "left-liberal",
+      "article_count": 44,
+      "sample_titles": [
+        "Neuer Sipri-Bericht: Geschäft mit dem Krieg boomt – Rekordumsätze für Hersteller",
+        "Regierungsbildung in Israel: Machtwechsel in Israel: Eisenkot meldet Regierungsbildung",
+        "Machtwechsel: Eisenkot will Israel mit Minderheitsregierung regieren",
+        "Eisenkot will Israel mit Minderheitsregierung führen"
+      ],
+      "urls": [
+        "https://www.stern.de/politik/ausland/neuer-sipri-bericht--geschaeft-mit-dem-krieg-boomt---rekordumsaetze-fuer-hersteller-38660404.html",
+        "https://www.stern.de/politik/ausland/regierungsbildung-in-israel--machtwechsel-in-israel--eisenkot-meldet-regierungsbildung-38660204.html",
+        "https://www.stern.de/politik/ausland/eisenkot-will-israel-mit-minderheitsregierung-regieren-38660210.html",
+        "https://www.stern.de/news/--eisenkot-will-israel-mit-minderheitsregierung-fuehren-38660208.html"
+      ],
+      "dominant_emotion": "disappointment",
+      "top_emotions": [
+        {
+          "emotion": "disappointment",
+          "count": 2
+        },
+        {
+          "emotion": "grief",
+          "count": 2
+        },
+        {
+          "emotion": "fear",
+          "count": 1
+        }
+      ]
+    },
+    "bild": {
+      "source_id": "bild",
+      "source": "BILD",
+      "bias": "populist-mixed",
+      "article_count": 43,
+      "sample_titles": [
+        "Haushaltsstreit in den USA - Trump droht, US-Soldaten aus Europa abzuziehen",
+        "Bericht über Geheimplan gegen Putin - BND plant Ukraine-Einsatz mit Bundeswehr-Soldaten",
+        "BILD an der Nato-Ostflanke - Dieser Panzerkommandant hat Millionen Fans",
+        "BILD Lagezentrum - Höllen-Highway bedroht Putins Krim-Nachschub"
+      ],
+      "urls": [
+        "https://www.bild.de/politik/ausland-und-internationales/haushaltsstreit-in-den-usa-trump-droht-us-soldaten-aus-europa-abzuziehen-6b1775945f60270cb3822454",
+        "https://www.bild.de/politik/inland/geheimplan-gegen-putin-bnd-bereitet-ukraine-einsatz-vor-6b166e2878b8fe1a6fcb211c",
+        "https://www.bild.de/politik/ausland-und-internationales/bild-an-der-nato-ostflanke-dieser-panzerkommandant-hat-millionen-fans-6b12ea2c66480c799eaa5213",
+        "https://www.bild.de/politik/ukraine-im-drohnenkrieg-so-kaempfen-soldaten-durch-die-todeszone-6b16c18a045d4ed36ee9365d"
+      ],
+      "dominant_emotion": "approval",
+      "top_emotions": [
+        {
+          "emotion": "approval",
+          "count": 3
+        },
+        {
+          "emotion": "fear",
+          "count": 1
+        },
+        {
+          "emotion": "realization",
+          "count": 1
+        }
+      ]
+    },
+    "zdf": {
+      "source_id": "zdf",
+      "source": "ZDF heute",
+      "bias": "neutral",
+      "article_count": 39,
+      "sample_titles": [
+        "Rüstung boomt - kann die Wirtschaft aber nicht retten",
+        "Die Welt im Aufrüstungsrausch: Rekord bei Umsätzen",
+        "Kameradrohne kracht auf Riesenslalom-Piste",
+        "Israel: Militärchef der Hamas in Gaza getötet"
+      ],
+      "urls": [
+        "https://www.zdfheute.de/wirtschaft/ruestungsindustrie-deutschland-aufruestung-umsatz-wirtschaft-100.html",
+        "https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html",
+        "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/ski-alpin-drohne-riesenslalom-beaver-creek-100",
+        "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html"
+      ],
+      "dominant_emotion": "curiosity",
+      "top_emotions": [
+        {
           "emotion": "curiosity",
+          "count": 2
+        },
+        {
+          "emotion": "approval",
+          "count": 2
+        },
+        {
+          "emotion": "admiration",
           "count": 1
         }
       ]
@@ -330,27 +330,60 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 33,
+      "article_count": 32,
       "sample_titles": [
-        "Hinrichtung in den USA: Die Todesschützen meldeten sich freiwillig",
-        "Todesstrafe: Erste Militärhinrichtung in den USA seit 65 Jahren vollstreckt",
-        "Kriminalität: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-        "Kriminalität: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen"
+        "Ukrainekrieg: Nato geht von rund 700.000 getöteten russischen Soldaten aus",
+        "Straße von Hormus: US-Militär bestätigt eigenen Fehler bei Absturz von F-16-Kampfjet",
+        "Rüstungskonzerne: Umsätze in der Rüstungsindustrie steigen weltweit auf Rekordhoch",
+        "Hinrichtung in den USA: Die Todesschützen meldeten sich freiwillig"
       ],
       "urls": [
-        "https://www.zeit.de/politik/2026-12/erschiessung-hegseth-trump-usa",
-        "https://www.zeit.de/politik/ausland/2026-12/erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollstreckt",
-        "https://www.zeit.de/news/2026-12/05/erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen",
-        "https://www.zeit.de/news/2026-12/05/erstmals-seit-65-jahren-militaerhinrichtung-in-usa-steht-an"
+        "https://www.zeit.de/politik/ausland/2026-12/russland-ukrainekrieg-mark-rutte-verluste-soldaten-rekrutierung",
+        "https://www.zeit.de/politik/ausland/2026-12/militaer-fehler-zielerfassung-f-16-absturz-usa-iran-strasse-von-hormus",
+        "https://www.zeit.de/politik/2026-12/ruestungskonzerne-sipri-lockheed-martin-rostec-rheinmetall-gxe",
+        "https://www.zeit.de/politik/2026-12/erschiessung-hegseth-trump-usa"
       ],
-      "dominant_emotion": "amusement",
+      "dominant_emotion": "disapproval",
       "top_emotions": [
+        {
+          "emotion": "disapproval",
+          "count": 1
+        },
         {
           "emotion": "amusement",
           "count": 1
         },
         {
           "emotion": "optimism",
+          "count": 1
+        }
+      ]
+    },
+    "sz": {
+      "source_id": "sz",
+      "source": "Süddeutsche Zeitung",
+      "bias": "left-liberal",
+      "article_count": 28,
+      "sample_titles": [
+        "Zerstörte Kertsch-Brücke: Nicht die Brücke ist Russlands Problem, sondern eine Straße im Süden",
+        "Sicherheit auf Weihnachtsmärkten: „Wir lassen uns das nicht kaputt machen“",
+        "USA: US-Haushaltskrach: Trump droht mit Truppenabzug aus Europa",
+        "Schach-WM: Gukesh gewinnt seine erste Partie"
+      ],
+      "urls": [
+        "https://www.sueddeutsche.de/projekte/artikel/politik/russland-ukraine-kertsch-bruecke-krim-russischer-strassen-und-eisenbaubau-ukrainische-drohnenangriffe-e972019/",
+        "https://www.sueddeutsche.de/politik/weihnachtsmaerkte-sicherheit-stuttgart-trier-hagen-li.3591919",
+        "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-us-haushaltsstreit-trump-ukraine-us-truppen-europa-li.3588754",
+        "https://www.sueddeutsche.de/sport/schach-wm-gukesh-sindarov-li.3592555"
+      ],
+      "dominant_emotion": "admiration",
+      "top_emotions": [
+        {
+          "emotion": "admiration",
+          "count": 2
+        },
+        {
+          "emotion": "disapproval",
           "count": 1
         },
         {
@@ -363,18 +396,18 @@
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 30,
+      "article_count": 23,
       "sample_titles": [
-        "Wann macht die KI das Licht aus? An der Front der Schweizer Cyberabwehr",
-        "US-Militär richtet Nidal Hasan per Erschiessungskommando hin",
-        "Die Familie hinter Elbit floh vor den Nazis aus Deutschland. Jetzt sagt der israelische Rüstungskonzern eine Investition in Sachsen-Anhalt ab",
-        "Jensen Huang wurde von republikanischen und demokratischen Senatoren gleichermassen ins Kreuzverhör genommen – das steht in einer langen Tradition"
+        "China präsentiert einen humanoiden Kriegsroboter. Er soll künftig Schwärme von autonomen Kampfmaschinen lenken",
+        "Operation Wal: Die grössten Geländegewinne des Jahres macht die Ukraine weitgehend unbemerkt von der Öffentlichkeit",
+        "China verschärft seine Industriepolitik – das macht europäischen Firmen das Leben schwer",
+        "Wann macht die KI das Licht aus? An der Front der Schweizer Cyberabwehr"
       ],
       "urls": [
-        "https://www.nzz.ch/schweiz/haelt-unser-digitaler-schutzschild-an-der-front-der-schweizer-cyberabwehr-ld.10081907",
-        "https://www.nzz.ch/international/us-militaer-richtet-nidal-hasan-per-erschiessungskommando-hin-ld.10083767",
-        "https://www.nzz.ch/pro/elbit-absage-in-sachsen-anhalt-welche-rolle-spielt-der-afd-wahlsieg-ld.10081278",
-        "https://www.nzz.ch/feuilleton/jensen-huang-wurde-von-republikanischen-und-demokratischen-senatoren-ins-kreuzverhoer-genommen-das-steht-in-einer-langen-tradition-ld.10083327"
+        "https://www.nzz.ch/technologie/china-praesentiert-einen-humanoiden-kriegsroboter-er-soll-kuenftig-schwaerme-von-autonomen-kampfmaschinen-lenken-ld.10085303",
+        "https://www.nzz.ch/international/gelaendegewinne-der-ukraine-operation-wal-rueckt-neuen-frontabschnitt-in-den-fokus-ld.10085288",
+        "https://www.nzz.ch/wirtschaft/china-verschaerft-seine-industriepolitik-das-macht-europaeischen-firmen-das-leben-schwer-ld.10082813",
+        "https://www.nzz.ch/schweiz/haelt-unser-digitaler-schutzschild-an-der-front-der-schweizer-cyberabwehr-ld.10081907"
       ],
       "dominant_emotion": "curiosity",
       "top_emotions": [
@@ -383,44 +416,11 @@
           "count": 2
         },
         {
-          "emotion": "amusement",
+          "emotion": "approval",
           "count": 1
         },
         {
-          "emotion": "annoyance",
-          "count": 1
-        }
-      ]
-    },
-    "sz": {
-      "source_id": "sz",
-      "source": "Süddeutsche Zeitung",
-      "bias": "left-liberal",
-      "article_count": 28,
-      "sample_titles": [
-        "Hinrichtung in den USA: Sie nennen es Gerechtigkeit",
-        "USA: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-        "Krieg in Nahost: US-Kampfjet nahe Straße von Hormus abgestürzt, Pilot gerettet",
-        "Innenminister Dobrindt: „Wir sind nicht im Krieg, aber durch Deutschland verläuft eine Schattenfront“"
-      ],
-      "urls": [
-        "https://www.sueddeutsche.de/politik/usa-hinrichtung-hasan-militaer-li.3590514",
-        "https://www.sueddeutsche.de/politik/usa-news-liveblog-hinrichtung-ice-li.3588754",
-        "https://www.sueddeutsche.de/politik/liveblog-nahost-iran-news-israel-gaza-absturz-li.3591188",
-        "https://www.sueddeutsche.de/politik/innenminister-hybride-angriffe-drohnenabwehr-schutzraeume-spionage-li.3590774"
-      ],
-      "dominant_emotion": "fear",
-      "top_emotions": [
-        {
-          "emotion": "fear",
-          "count": 2
-        },
-        {
-          "emotion": "admiration",
-          "count": 1
-        },
-        {
-          "emotion": "optimism",
+          "emotion": "anger",
           "count": 1
         }
       ]
@@ -429,27 +429,23 @@
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 15,
+      "article_count": 17,
       "sample_titles": [
-        "EU und Nato fordern von Moskau „unverzügliche“ Verhandlungen",
-        "Messe Defense Tech 2026: Israels Lebensversicherung ist sein Erfindergeist",
-        "Front-Atmosphäre: Drohnen-Schutz für Weihnachtsmarkt",
-        "Die Regierung demonstriert gegen das Volk"
+        "„Westeuropa hält bei russischen Luftschlägen nur eine Woche durch“",
+        "Die Ära Milei",
+        "Rüstungsboom – doch die Preise werden kaum hinterfragt",
+        "Salvadorianisches Militär kämpft mit Robodogs gegen haitianische Warlords"
       ],
       "urls": [
-        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/unverzuegliche-verhandlungen/",
-        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/israel-messe-defense-tech-2026/",
-        "https://www.tichyseinblick.de/daili-es-sentials/front-atmosphaere-drohnen-schutz-fuer-weihnachtsmarkt/",
-        "https://www.tichyseinblick.de/meinungen/die-regierung-demonstriert-gegen-das-volk/"
+        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/westeuropa-haelt-bei-russischen-luftschlaegen-nur-eine-woche-durch/",
+        "https://www.tichyseinblick.de/feuilleton/buecher/die-aera-milei/",
+        "https://www.tichyseinblick.de/daili-es-sentials/ruestungsboom/",
+        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/el-salavador-kampf-gegen-warlords/"
       ],
       "dominant_emotion": "realization",
       "top_emotions": [
         {
           "emotion": "realization",
-          "count": 1
-        },
-        {
-          "emotion": "pride",
           "count": 1
         }
       ]
@@ -458,18 +454,18 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 12,
+      "article_count": 13,
       "sample_titles": [
+        "Der Krieg der Zukunft soll ohne Menschen auskommen",
         "Alexander Wendt sammelt die besten Aphorismen",
         "Was bedeutet die ukrainische Militäraktion für Libyen?",
-        "Jetzt müssen sich Weihnachtsmärkte auch noch auf Terror-Drohnen vorbereiten",
-        "Was die jüngsten Militäroperationen der Ukraine für den Kriegsverlauf bedeuten"
+        "Jetzt müssen sich Weihnachtsmärkte auch noch auf Terror-Drohnen vorbereiten"
       ],
       "urls": [
+        "https://jungefreiheit.de/wissen/der-krieg-der-zukunft-soll-ohne-menschen-auskommen.html",
         "https://jungefreiheit.de/kultur/alexander-wendt-sammelt-die-besten-aphorismen.html",
         "https://jungefreiheit.de/ausland/was-bedeutet-die-ukrainische-militaeraktion-fuer-libyen.html",
-        "https://jungefreiheit.de/deutschland/jetzt-muessen-sich-weihnachtsmaerkte-auch-noch-auf-terror-drohnen-vorbereiten.html",
-        "https://jungefreiheit.de/ausland/was-die-juengsten-militaeroperationen-der-ukraine-fuer-den-kriegsverlauf-bedeuten.html"
+        "https://jungefreiheit.de/deutschland/jetzt-muessen-sich-weihnachtsmaerkte-auch-noch-auf-terror-drohnen-vorbereiten.html"
       ],
       "dominant_emotion": "admiration",
       "top_emotions": [
@@ -491,21 +487,26 @@
       "source_id": "dw",
       "source": "Deutsche Welle",
       "bias": "neutral",
-      "article_count": 11,
+      "article_count": 13,
       "sample_titles": [
-        "News kompakt: Neuer Druck auf Trump im Fall Epstein",
-        "Deutschland plant Milliarden für Weltraumwaffen",
-        "Drohnenangriff auf Kyjiw: Berlin bestellt Botschafter ein",
-        "USA warnen vor Übergreifen des Ukraine-Krieges auf NATO-Staaten"
+        "News kompakt: Rüstungskonzerne setzen zunehmend auf KI",
+        "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
+        "Erschießungskommando des US-Militärs richtet Attentäter hin",
+        "News kompakt: Neuer Druck auf Trump im Fall Epstein"
       ],
       "urls": [
-        "https://www.dw.com/de/news-kompakt-neuer-druck-auf-trump-im-fall-epstein/a-80125258?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/deutschland-plant-milliarden-für-weltraumwaffen/a-80125948?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-news-1089-xml-mrss"
+        "https://www.dw.com/de/news-kompakt-rüstungskonzerne-setzen-zunehmend-auf-ki/a-80154734?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/erschießungskommando-des-us-militärs-richtet-attentäter-hin/a-80151701?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/news-kompakt-neuer-druck-auf-trump-im-fall-epstein/a-80125258?maca=de-rss-de-news-1089-xml-mrss"
       ],
-      "dominant_emotion": "neutral",
-      "top_emotions": []
+      "dominant_emotion": "approval",
+      "top_emotions": [
+        {
+          "emotion": "approval",
+          "count": 1
+        }
+      ]
     },
     "achgut": {
       "source_id": "achgut",
@@ -530,24 +531,24 @@
     }
   },
   "bias_distribution": {
-    "right-conservative": 213,
-    "conservative-liberal": 134,
-    "left-liberal": 170,
-    "economic-liberal": 46,
-    "neutral": 120,
-    "populist-mixed": 50,
-    "far-right": 29,
-    "left": 38
+    "far-right": 32,
+    "right-conservative": 208,
+    "conservative-liberal": 136,
+    "left": 46,
+    "left-liberal": 162,
+    "neutral": 119,
+    "economic-liberal": 54,
+    "populist-mixed": 43
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im deutschen Mediendiskurs gibt es trotz unterschiedlicher politischer Ausrichtungen einen klaren Konsens darüber, dass die Bundeswehr nach der Ukraine‑Krieg‑Krise strukturell reformiert und finanziell aufgerüstet werden muss, um das NATO‑Zwei‑Prozent‑Ziel zu erreichen und die Bündnisverteidigung zu gewährleisten; gleichzeitig wird in nahezu allen Berichterstattungen die Notwendigkeit einer verstärkten Cyber‑ und Zivilschutz‑Kapazität betont, weil digitale Angriffe als zentrale Gefährdung der nationalen Sicherheit wahrgenommen werden; zudem wird die Unterstützung für die Ukraine als strategische Verpflichtung Deutschlands innerhalb der NATO einheitlich hervorgehoben, wobei sowohl konservative als auch linke Medien die Gefahr einer Rückkehr zu einer reinen Abschreckungs‑ und Abschwächungs‑Politik kritisieren.",
-      "controversial_points": "Die Debatte um das Zwei‑Prozent‑Ziel spaltet konservative Medien, die höhere Ausgaben fordern, und linke Stimmen, die Priorität auf Sozialausgaben legen. Wehrpflicht‑Rückkehr wird von Sicherheits‑ und Industrie‑Lobbyisten als notwendig gesehen, während Friedens‑ und Bürgerrechtsorganisationen sie als Militarisierung kritisieren. Auslandseinsätze der Bundeswehr lösen Spannungen zwischen Regierungs‑Verteidigungsstrategie und parlamentarischer Kontrolle, weil Transparenz gefordert wird. Rüstungsexporte werden von Wirtschaftspresse als Wachstumschance dargestellt, während linke Medien sie als ethisches Risiko brandmarken."
+      "shared_perspectives": "Im deutschen Mediendiskurs wird über alle politischen Lager hinweg die Notwendigkeit betont, die Bundeswehr strukturell zu modernisieren, insbesondere durch den Ausbau von Drohnen‑ und KI‑gestützten Waffensystemen sowie die Rückkehr eigener Flugabwehreinheiten. Gleichzeitig besteht ein breiter Konsens, dass Deutschland seine NATO‑Verpflichtungen erfüllen muss, was sowohl die Erhöhung der Verteidigungsausgaben auf das Zwei‑Prozent‑Ziel als auch eine intensivere Beteiligung an der kollektiven Verteidigung einschließt. Ein weiteres gemeinsames Thema ist die anhaltende Personaldecke, wobei Medien aller Richtungen auf steigende Zahlen von Wehrdienstverweigerern und den dringenden Bedarf an Rekrutierungsmaßnahmen hinweisen.",
+      "controversial_points": "Der Streit um die Erhöhung der Rüstungsausgaben spiegelt die Kluft zwischen sicherheitsorientierten Parteien und fiskalisch restriktiven Krä"
     },
     "en": {
-      "shared_perspectives": "German media across the spectrum agree that the war in Ukraine has made a rapid overhaul of the Bundeswehr unavoidable, with a clear consensus that defence spending must be raised to meet NATO’s 2 percent target and to fund modernisation of equipment, cyber capabilities and reserve structures. At the same time there is a shared view that Germany’s NATO commitments now demand a more active role in collective security, including participation in forward deployments and a tighter integration of civil‑protective and cyber‑defence measures, even as debates continue over the scope of arms exports. These points form the core of the discourse, transcending the ideological differences of the outlets.",
-      "controversial_points": "The debate pits NATO‑centric spending against calls for a sovereign German defence identity. Conservatives push higher budgets and rapid rearmament while left‑leaning voices demand demilitarisation and export restraint. The conscription controversy reveals a clash between security‑first narratives and civil‑society demands for democratic participation. Cyber‑defence and space ambitions create tension between economic‑liberal profit motives and public‑sector control concerns."
+      "shared_perspectives": "German media across the spectrum agree that the war in Ukraine has forced a decisive shift in Germany’s security policy, prompting a broad call for higher defence spending, accelerated modernisation of the Bundeswehr and a concrete push to meet NATO’s 2 percent target, especially through new air‑defence and drone capabilities. At the same time there is a shared narrative that the existing personnel shortfall and the erosion of voluntary service require either a revival of conscription‑type obligations or other systemic reforms to guarantee a reliable combat force. Finally, all outlets stress that cyber‑defence and civil‑protection measures must be integrated into the overall NATO commitment, presenting them as essential pillars of Germany’s renewed strategic posture.",
+      "controversial_points": "German media split between militarist expansion advocates and pacifist critics over Bundeswehr modernization. Conservatives push NATO 2% target and overseas missions, while leftists demand spending cuts for social programs. Debate over conscription revives tension between civic duty narrative and individual freedom arguments. Arms export coverage pits economic interests against ethical opposition to supplying weapons to conflict zones."
     }
   },
-  "cached_at": "2026-12-06T13:25:20.038108"
+  "cached_at": "2026-12-09T18:19:40.913145"
 }
