@@ -1,31 +1,31 @@
 {
   "topic_id": "energy_transition",
   "topic_label": "Energiewende",
-  "article_count": 699,
-  "candidate_count": 699,
+  "article_count": 704,
+  "candidate_count": 704,
   "outlets": {
     "faz": {
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 93,
+      "article_count": 95,
       "sample_titles": [
+        "Business-Ticker: Hackerangriff auf britische Atomenergiebehörde – Microsoft-Dienste offline",
+        "Wasserstoff und DeepTech: Wacklige Zukunft zwischen Kanada und der EU",
         "Hohe Wurzel: Windpark hat wenig Chancen",
-        "Hohe Wurzel: Kampf um Windpark im Taunus geht in die letzte Runde",
-        "Tabak-Freimenge sinkt: Neue EU-Steuerregeln treffen auch deutsche Raucher",
-        "Seltene Erden: Schätze aus alten High-Tech-Magneten"
+        "Hohe Wurzel: Kampf um Windpark im Taunus geht in die letzte Runde"
       ],
       "urls": [
+        "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-hackerangriff-auf-britische-atomenergiebehoerde-microsoft-dienste-offline-faz-200452404.html",
+        "https://www.faz.net/aktuell/wirtschaft/ist-kanada-eine-gute-startrampe-fuer-deutsche-unternehmer-accg-201733088.html",
         "https://www.faz.net/aktuell/rhein-main/region-und-hessen/windpark-hohe-wurzel-warum-das-projekt-im-taunus-kaum-noch-chancen-hat-accg-201767030.html",
-        "https://www.faz.net/aktuell/rhein-main/region-und-hessen/der-streit-um-den-windpark-hohe-wurzel-geht-in-die-letzte-runde-accg-201767103.html",
-        "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/tabak-freimenge-sinkt-was-deutsche-raucher-jetzt-wissen-muessen-201766077.html",
-        "https://www.faz.net/aktuell/wissen/physik-mehr/magnete-mit-seltenen-erden-neue-recyclingverfahren-accg-201721438.html"
+        "https://www.faz.net/aktuell/rhein-main/region-und-hessen/der-streit-um-den-windpark-hohe-wurzel-geht-in-die-letzte-runde-accg-201767103.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
         {
           "emotion": "optimism",
-          "count": 13
+          "count": 14
         },
         {
           "emotion": "realization",
@@ -41,18 +41,18 @@
       "source_id": "tagesschau",
       "source": "Tagesschau (ARD)",
       "bias": "neutral",
-      "article_count": 88,
+      "article_count": 87,
       "sample_titles": [
+        "Großprojekt für den Kohleausstieg: Neue Gasstation im Kreis Esslingen",
         "Windräder in Berlin: Senat legt sich auf Gatow als Standort fest",
         "Niederlande planen keine neuen AKW an deutscher Grenze",
-        "Neue Regeln für Wind- und Solarstrom beschlossen",
-        "Was sich für private Solaranlagen ändert"
+        "Neue Regeln für Wind- und Solarstrom beschlossen"
       ],
       "urls": [
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/neue-gasstation-bei-aichwald-soll-im-juni-2027-betriebsbereit-sein-100.html",
         "https://www.rbb24.de/politik/beitrag/2026/12/berlin-windkraft-standort-spandau-gatow-rieselfelder.html",
         "https://www.tagesschau.de/ausland/europa/niederlande-akw-deutschland-100.html",
-        "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html",
-        "https://www1.wdr.de/wirtschaft/weniger-foerderung-erneuerbare-energien-auswirkungen-100.html"
+        "https://www.tagesschau.de/wirtschaft/energie/bundestag-beschliesst-reform-oekostromfoerderung-100.html"
       ],
       "dominant_emotion": "curiosity",
       "top_emotions": [
@@ -70,11 +70,44 @@
         }
       ]
     },
+    "handelsblatt": {
+      "source_id": "handelsblatt",
+      "source": "Handelsblatt",
+      "bias": "economic-liberal",
+      "article_count": 71,
+      "sample_titles": [
+        "Klimaneutralität: Energiewende: Wirtschaftsministerium sagt fünf Milliarden Euro für Projekte der Industrie zu",
+        "Sicherheit: Cybervorfall bei britischer Atombehörde UKAEA „unter Kontrolle“",
+        "Klimaneutralität: Wirtschaftsministerium sagt fünf Milliarden für Industrie zu",
+        "Strompreis: Höhere Netzentgelte drohen: Reform schreckt  industriellen Mittelstand auf"
+      ],
+      "urls": [
+        "https://www.handelsblatt.com/politik/deutschland/klimaneutralitaet-wirtschaftsministerium-sagt-fuenf-milliarden-euro-fuer-industrie-zu/100277310.html",
+        "https://www.handelsblatt.com/unternehmen/energie/sicherheit-cybervorfall-bei-britischer-atombehoerde-unter-kontrolle/100277378.html",
+        "https://www.handelsblatt.com/politik/deutschland/klimaneutralitaet-wirtschaftsministerium-sagt-fuenf-milliarden-fuer-industrie-zu/100277310.html",
+        "https://www.handelsblatt.com/politik/deutschland/strompreis-hoehere-entgelte-drohen-reform-schreckt-mittelstand-auf/100276879.html"
+      ],
+      "dominant_emotion": "optimism",
+      "top_emotions": [
+        {
+          "emotion": "optimism",
+          "count": 15
+        },
+        {
+          "emotion": "desire",
+          "count": 2
+        },
+        {
+          "emotion": "excitement",
+          "count": 1
+        }
+      ]
+    },
     "tichys": {
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 71,
+      "article_count": 70,
       "sample_titles": [
         "Unbekannte manipulieren Stromkasten an Gasversorgungsanlage – Kripo ermittelt",
         "EEG-Novelle: Schwarz-Rot verlängert das Milliardengeschäft der Energiewende",
@@ -103,55 +136,22 @@
         }
       ]
     },
-    "handelsblatt": {
-      "source_id": "handelsblatt",
-      "source": "Handelsblatt",
-      "bias": "economic-liberal",
-      "article_count": 69,
-      "sample_titles": [
-        "Strompreis: Höhere Netzentgelte drohen: Reform schreckt  industriellen Mittelstand auf",
-        "Interview mit Carsten Schneider: „Je mehr wir elektrifizieren, desto geringer werden die Kosten“",
-        "Energie: Experten halten Kürzung bei Gasversorgung im Februar für realistisch",
-        "Energiewende: Energiepaket steht – das sind die wichtigsten Änderungen"
-      ],
-      "urls": [
-        "https://www.handelsblatt.com/politik/deutschland/strompreis-hoehere-entgelte-drohen-reform-schreckt-mittelstand-auf/100276879.html",
-        "https://www.handelsblatt.com/politik/deutschland/interview-mit-carsten-schneider-je-mehr-wir-elektrifizieren-desto-geringer-werden-die-kosten/100275991.html",
-        "https://www.handelsblatt.com/unternehmen/energie/energie-experten-halten-kuerzung-bei-gasversorgung-im-februar-fuer-realistisch/100273808.html",
-        "https://www.handelsblatt.com/politik/deutschland/energiewende-energiepaket-steht-das-sind-die-wichtigsten-aenderungen/100276256.html"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 15
-        },
-        {
-          "emotion": "desire",
-          "count": 2
-        },
-        {
-          "emotion": "excitement",
-          "count": 1
-        }
-      ]
-    },
     "ntv": {
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 61,
+      "article_count": 62,
       "sample_titles": [
-        "Süddeutschland im Fokus: Bundestag sichert Solarförderung und beschließt Windkraftausbau",
-        "Widerspruch zu Wahlprogramm: AfD-Minister Meiß soll Subvention kürzen, die er als Unternehmer erhielt",
-        "\"Das ist zynisch\" : Eons Atom-Chef wettert über Habecks Akw-Beichte",
-        "Bei Minusgraden prüfen: Bereit für die Wärmepumpe? So klappt der 50-Grad-Test"
+        "Was tun ohne Wind und Sonne?: \"Strom wird in Dunkelflauten immer teuer sein - das ist nicht entscheidend\"",
+        "Speicher nur zu 45 Prozent voll: Brantner wirft Bundesregierung bei Gasversorgung \"Sorglosigkeit\" vor",
+        "Leistung statt Fläche als Ziel?: Länder drängen den Bund zur Überprüfung der Windkraft-Vorgaben",
+        "Süddeutschland im Fokus: Bundestag sichert Solarförderung und beschließt Windkraftausbau"
       ],
       "urls": [
-        "https://www.n-tv.de/politik/Bundestag-sichert-Solarfoerderung-und-beschliesst-Windkraftausbau-id31632686.html",
-        "https://www.n-tv.de/politik/AfD-Minister-Meiss-soll-Subvention-kuerzen-die-er-als-Unternehmer-erhielt-id31629240.html",
-        "https://www.n-tv.de/politik/Eons-Atom-Chef-wettert-ueber-Habecks-Akw-Beichte-id31620381.html",
-        "https://www.n-tv.de/ratgeber/Bereit-fuer-die-Waermepumpe-So-klappt-der-50-Grad-Test-id31617179.html"
+        "https://www.n-tv.de/wirtschaft/Strom-wird-in-Dunkelflauten-immer-teuer-sein-das-ist-nicht-entscheidend-id31630392.html",
+        "https://www.n-tv.de/wirtschaft/Gruenen-Chefin-Brantner-attackiert-Merz-Regierung-wegen-geringem-Fuellstand-der-Gasspeicher-id31639858.html",
+        "https://www.n-tv.de/politik/Laender-draengen-den-Bund-zur-Ueberpruefung-der-Windkraft-Vorgaben-id31639232.html",
+        "https://www.n-tv.de/politik/Bundestag-sichert-Solarfoerderung-und-beschliesst-Windkraftausbau-id31632686.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -175,22 +175,22 @@
       "bias": "left",
       "article_count": 47,
       "sample_titles": [
+        "Klimapolitik der EU: Keine Einigung bei Reform des Emissionshandels",
         "Von Netzausbau bis Wärmeplanung: Bundestag bringt Energiemarathon zu Ende",
         "Podcast „klima update°“: Was ist aus Reiches Energiewende-Kahlschlag geworden?",
-        "Gasversorgung im Winter: Eine vollständige Entleerung wäre fatal",
-        "Kernkraft in Frankreich: Macron kündigt acht neue Atomreaktoren an"
+        "Gasversorgung im Winter: Eine vollständige Entleerung wäre fatal"
       ],
       "urls": [
+        "https://taz.de/Klimapolitik-der-EU/!6238086/",
         "https://taz.de/Von-Netzausbau-bis-Waermeplanung/!6237915/",
         "https://taz.de/Podcast-klima-updatedeg/!6237949/",
-        "https://taz.de/Gasversorgung-im-Winter/!6237558/",
-        "https://taz.de/Kernkraft-in-Frankreich/!6237112/"
+        "https://taz.de/Gasversorgung-im-Winter/!6237558/"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
         {
           "emotion": "annoyance",
-          "count": 7
+          "count": 8
         },
         {
           "emotion": "optimism",
@@ -239,18 +239,18 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 40,
+      "article_count": 42,
       "sample_titles": [
+        "„Jahrzehntelange verfehlte Energiepolitik“ – Schweden kritisiert Akw-Abriss in Deutschland",
+        "Die Geschichte dieses Atomkraft-Forschers zeigt, was in Deutschland verpasst wurde",
         "Wirtschaft kritisiert schwarz-rote Energiepolitik als zu zaghaft",
-        "Trump stoppt Atom-Deal mit Saudi-Arabien – und macht Annäherung an Israel zur Bedingung",
-        "Der Grüne, der wirtschaftlichen Erfolg bestrafen will",
-        "Macron kündigt acht weitere Atomkraftwerke bis 2050 an"
+        "Trump stoppt Atom-Deal mit Saudi-Arabien – und macht Annäherung an Israel zur Bedingung"
       ],
       "urls": [
+        "https://www.welt.de/politik/ausland/article6b1e6f91d86eb1fbaaa18b76/teurer-strom-im-nachbarland-jahrzehntelange-verfehlte-energiepolitik-schweden-kritisiert-akw-abriss-in-deutschland.html",
+        "https://www.welt.de/wissenschaft/plus6b1a61ac1a299695ab240a05/atomkraft-die-geschichte-von-rainer-moormann-zeigt-was-in-deutschland-verpasst-wurde.html",
         "https://www.welt.de/wirtschaft/article6b1c0b87c7eb3296e00ea94d/nach-wie-vor-fehlt-ein-klarer-kurswechsel-wirtschaft-kritisiert-schwarz-rote-energiepolitik-als-zu-zaghaft.html",
-        "https://www.welt.de/politik/ausland/article6b1cab048324fcf23b741242/abraham-abkommen-trump-stoppt-atom-deal-mit-saudi-arabien-und-macht-annaeherung-an-israel-zur-bedingung.html",
-        "https://www.welt.de/debatte/plus6b18458eb5206dfde86163a4/klaus-mueller-der-gruene-der-wirtschaftlichen-erfolg-bestrafen-will.html",
-        "https://www.welt.de/wirtschaft/article6b185d1f2bda5d489883161b/frankreich-macron-kuendigt-acht-weitere-atomkraftwerke-bis-2050-an.html"
+        "https://www.welt.de/politik/ausland/article6b1cab048324fcf23b741242/abraham-abkommen-trump-stoppt-atom-deal-mit-saudi-arabien-und-macht-annaeherung-an-israel-zur-bedingung.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -259,11 +259,11 @@
           "count": 6
         },
         {
-          "emotion": "desire",
-          "count": 1
+          "emotion": "curiosity",
+          "count": 2
         },
         {
-          "emotion": "disgust",
+          "emotion": "desire",
           "count": 1
         }
       ]
@@ -274,16 +274,16 @@
       "bias": "left-liberal",
       "article_count": 37,
       "sample_titles": [
+        "Großbritannien: Atomenergiebehörde meldet Hackerangriff",
         "News: Sachsen-Anhalt, AfD, Friedrich Merz, Organspende, Strompreise",
         "Frankreich: Emmanuel Macron kündigt acht neue Atomreaktoren an",
-        "Erneuerbare Energien: Unionsfraktion stimmt Energiepaket zu",
-        "Ultranet : Erste Nord-Süd-Stromautobahn geht in Betrieb"
+        "Erneuerbare Energien: Unionsfraktion stimmt Energiepaket zu"
       ],
       "urls": [
+        "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
         "https://www.spiegel.de/politik/deutschland/news-sachsen-anhalt-afd-friedrich-merz-organspende-strompreise-a-0c108ab8-c462-4643-9446-71b7e0326821#ref=rss",
         "https://www.spiegel.de/wirtschaft/frankreich-emmanuel-macron-kuendigt-acht-neue-atomreaktoren-an-a-5181b634-6cf5-4e2b-96b5-98b68469cc45#ref=rss",
-        "https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9#ref=rss",
-        "https://www.spiegel.de/wirtschaft/ultranet-erste-nord-sued-stromautobahn-geht-in-betrieb-a-cbc8ed7a-3224-4444-9856-19b99ac23da1#ref=rss"
+        "https://www.spiegel.de/wirtschaft/soziales/erneuerbare-energien-unionsfraktion-stimmt-energiepaket-zu-a-70a26180-9f28-4763-81bd-133388d293c9#ref=rss"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -305,7 +305,7 @@
       "source_id": "achgut",
       "source": "Achse des Guten",
       "bias": "far-right",
-      "article_count": 29,
+      "article_count": 28,
       "sample_titles": [
         "Am grünen Wesen soll Afrika genesen",
         "Klimapolitik: Die Torheit der Regierenden",
@@ -367,11 +367,44 @@
         }
       ]
     },
+    "junge_freiheit": {
+      "source_id": "junge_freiheit",
+      "source": "Junge Freiheit",
+      "bias": "far-right",
+      "article_count": 22,
+      "sample_titles": [
+        "Wie Mini-Reaktoren die Energieversorgung verändern könnten",
+        "Deutschland hat Probleme, die Länderchefs ein Buffet",
+        "Das neue Grundsatzprogramm der FDP verspricht viel",
+        "Habeck: „Natürlich“ hätte Strom mit Atomkraft günstiger sein können"
+      ],
+      "urls": [
+        "https://jungefreiheit.de/wissen/wie-mini-reaktoren-die-energieversorgung-veraendern-koennten.html",
+        "https://jungefreiheit.de/meinung/deutschland-hat-probleme-die-laenderchefs-ein-buffet.html",
+        "https://jungefreiheit.de/deutschland/das-neue-grundsatzprogramm-der-fdp-verspricht-viel.html",
+        "https://jungefreiheit.de/wirtschaft/habeck-natuerlich-haette-strom-mit-atomkraft-guenstiger-sein-koennen.html"
+      ],
+      "dominant_emotion": "disapproval",
+      "top_emotions": [
+        {
+          "emotion": "disapproval",
+          "count": 2
+        },
+        {
+          "emotion": "approval",
+          "count": 1
+        },
+        {
+          "emotion": "admiration",
+          "count": 1
+        }
+      ]
+    },
     "nzz": {
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 22,
+      "article_count": 21,
       "sample_titles": [
         "INTERVIEW - Albert Rösti widerspricht Doris Leuthard: «Neue Kernkraftwerke sind viel sicherer»",
         "KOMMENTAR - Ein seltener Sieg der Vernunft: Washington erleichtert den Ausbau der Energienetze",
@@ -400,55 +433,22 @@
         }
       ]
     },
-    "junge_freiheit": {
-      "source_id": "junge_freiheit",
-      "source": "Junge Freiheit",
-      "bias": "far-right",
-      "article_count": 21,
-      "sample_titles": [
-        "Deutschland hat Probleme, die Länderchefs ein Buffet",
-        "Das neue Grundsatzprogramm der FDP verspricht viel",
-        "Habeck: „Natürlich“ hätte Strom mit Atomkraft günstiger sein können",
-        "Die Energiewende weist den Weg in die Planwirtschaft"
-      ],
-      "urls": [
-        "https://jungefreiheit.de/meinung/deutschland-hat-probleme-die-laenderchefs-ein-buffet.html",
-        "https://jungefreiheit.de/deutschland/das-neue-grundsatzprogramm-der-fdp-verspricht-viel.html",
-        "https://jungefreiheit.de/wirtschaft/habeck-natuerlich-haette-strom-mit-atomkraft-guenstiger-sein-koennen.html",
-        "https://jungefreiheit.de/meinung/die-energiewende-weist-den-weg-in-die-planwirtschaft.html"
-      ],
-      "dominant_emotion": "disapproval",
-      "top_emotions": [
-        {
-          "emotion": "disapproval",
-          "count": 2
-        },
-        {
-          "emotion": "admiration",
-          "count": 1
-        },
-        {
-          "emotion": "desire",
-          "count": 1
-        }
-      ]
-    },
     "sz": {
       "source_id": "sz",
       "source": "Süddeutsche Zeitung",
       "bias": "left-liberal",
-      "article_count": 17,
+      "article_count": 18,
       "sample_titles": [
+        "Rechtskolumne: Was gilt jetzt für Heizungen?",
         "Erneuerbare Energien: Bei Taufkirchen sollen Windräder errichtet werden",
         "Erneuerbare Energie: Das Ebersberger Windrad kann endlich aufgestellt werden",
-        "Baden-Württemberg: Ausgerechnet eine grün geführte Landesregierung wird zu mehr Klimaschutz verdonnert",
-        "Bundespolitik: Umweltminister Schneider zu COP31: „Die Welt braucht diese Abschlusserklärung nicht“"
+        "Baden-Württemberg: Ausgerechnet eine grün geführte Landesregierung wird zu mehr Klimaschutz verdonnert"
       ],
       "urls": [
+        "https://www.sueddeutsche.de/stil/heizungsgesetz-gebaeudemodernisierungsgesetz-heizung-klimaziele-waermepumpe-fernwaerme-li.3573858",
         "https://www.sueddeutsche.de/muenchen/erding/taufkirchen-dorfen-windkraft-niklholz-energievision-erding-li.3591963",
         "https://www.sueddeutsche.de/muenchen/ebersberg/windkraft-ebersberg-pollmoos-montage-fertigstellung-li.3590497",
-        "https://www.sueddeutsche.de/meinung/klimaschutz-sofortprogramm-baden-wuerttemberg-deutsche-umwelthilfe-urteil-kommentar-li.3590765",
-        "https://www.sueddeutsche.de/politik/bundesregierung-liveblog-schneider-cop31-wuest-soeder-kalte-progression-li.3580621"
+        "https://www.sueddeutsche.de/meinung/klimaschutz-sofortprogramm-baden-wuerttemberg-deutsche-umwelthilfe-urteil-kommentar-li.3590765"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -461,7 +461,7 @@
           "count": 2
         },
         {
-          "emotion": "amusement",
+          "emotion": "annoyance",
           "count": 1
         }
       ]
@@ -470,7 +470,7 @@
       "source_id": "bild",
       "source": "BILD",
       "bias": "populist-mixed",
-      "article_count": 16,
+      "article_count": 15,
       "sample_titles": [
         "Im Podcast RONZHEIMER - Habeck räumt ein: Atomstrom wäre günstiger für uns",
         "„Oh mein Gott! Jesus!“ - Passanten filmen gewaltige Tankstellen-Explosion",
@@ -557,13 +557,15 @@
       "source_id": "dw",
       "source": "Deutsche Welle",
       "bias": "neutral",
-      "article_count": 3,
+      "article_count": 4,
       "sample_titles": [
+        "Cyberangriffe auf zahlreiche Fluglinien",
         "Neue Stromtrasse: \"Ultranet\" in Deutschland in Betrieb",
         "Iran blockiert Inspektion von Atomanlagen - IAEA besorgt",
         "Ukraine: AKW Saporischschja wieder vom Strom abgetrennt"
       ],
       "urls": [
+        "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-news-1089-xml-mrss",
         "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046?maca=de-rss-de-news-1089-xml-mrss",
         "https://www.dw.com/de/iran-blockiert-inspektion-von-atomanlagen-iaea-besorgt/a-79938196?maca=de-rss-de-news-1089-xml-mrss",
         "https://www.dw.com/de/ukraine-akw-saporischschja-wieder-vom-strom-abgetrennt/a-79890404?maca=de-rss-de-news-1089-xml-mrss"
@@ -573,24 +575,24 @@
     }
   },
   "bias_distribution": {
-    "conservative-liberal": 120,
-    "neutral": 115,
-    "right-conservative": 101,
-    "far-right": 121,
+    "far-right": 120,
+    "right-conservative": 104,
+    "economic-liberal": 71,
+    "conservative-liberal": 121,
     "left": 47,
-    "economic-liberal": 69,
-    "left-liberal": 110,
-    "populist-mixed": 16
+    "left-liberal": 111,
+    "neutral": 115,
+    "populist-mixed": 15
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im gesamten Diskurs wird die steigende Belastung der Strompreise für Haushalte und Unternehmen als zentrales Problem genannt, wobei sowohl konservative als auch linke und wirtschaftsliberale Beiträge auf höhere Netzentgelte und mögliche Förderlücken verweisen. Gleichzeitig besteht ein breiter Konsens darüber, dass die aktuelle Gesetzeslage für Wind und Solarenergie reformiert werden muss, um den Ausbau zu beschleunigen, was in den Titeln aller politischen Lager als EEG Novelle oder neue Wind‑ und Solarregeln thematisiert wird. Ein weiteres gemeinsames Element ist die Diskussion über die Notwendigkeit einer ausgewogenen Energiemischung, wobei sowohl Befürworter erneuerbarer Technologien als auch Verweise auf Kernenergie im Ausland als Beitrag zur Versorgungssicherheit genannt werden.",
-      "controversial_points": "Der Streit um den Energiemix spaltet Befürworter erneuerbarer Technologien von Befürwortern konventioneller Kraftwerke. Die Frage nach Strompreisen verbindet wirtschaftsliberale Kritik an hohen Netzentgelten mit sozialdemokratischer Sorge um Haushalte. Der Atomausstieg erzeugt Konflikte zwischen Grünen, die Klimaziele betonen, und Parteien, die Versorgungssicherheit fordern. Regionale Genehmigungsprozesse für Wind- und Solarparks führen zu Spannungen zwischen Kommunen, Bürgerinitiativen und Energieunternehmen."
+      "shared_perspectives": "Im gesamten deutschen Mediendiskurs wird die Gefahr steigender Strom‑ und Heizkosten für Haushalte und Unternehmen als zentrales Problem hervorgehoben, unabhängig von der politischen Ausrichtung. Gleichzeitig kritisieren Medien aus allen Lagern die aktuelle Geschwindigkeit und Zielklarheit der Energiewende und fordern eine konsequentere Umsetzung von Netzausbau, Speicherlösungen und einer verlässlichen Versorgung. Ein weiterer gemeinsamer Punkt ist die Diskussion über die Rolle von Kernenergie und Gas als mögliche Brückentechnologien, weil die Sicherstellung einer stabilen Energieversorgung als unverzichtbar angesehen wird.",
+      "controversial_points": "Der Streit um den Energiemix spaltet zwischen Befürwortern von Kernenergie und Verfechtern erneuerbarer Quellen. Die Kostenfrage verknüpft Industrieinteressen mit Verbraucherängsten und führt zu Konflikten über Netzentgelte. Der Kohleausstieg kollidiert mit regionalen Arbeitsplätzen und fordert staatliche Kompensationsmodelle. Klimaziele erzeugen Spannungen zwischen EU Regelungen und nationaler Umsetzungsgeschwindigkeit."
     },
     "en": {
-      "shared_perspectives": "Across the German press, from conservative to left‑leaning outlets, there is a clear consensus that the current EEG system must be overhauled to curb rising electricity prices and to give investors reliable signals for expanding wind and solar capacity. All sides also agree that securing supply – through accelerated grid expansion, the development of hydrogen infrastructure and a pragmatic transition away from coal and nuclear – is the central political challenge for meeting Germany’s climate targets without jeopardising industry and households.",
-      "controversial_points": "The core conflict pits rapid renewable expansion against concerns over grid stability and rising electricity prices. A second tension divides proponents of nuclear power as a bridge technology from those demanding a complete phase‑out. Coal phase‑out debates clash with regional economic interests and the fear of job losses in mining areas. The financing dispute pits industry‑friendly cost reductions against climate‑policy advocates demanding higher subsidies for green technologies."
+      "shared_perspectives": "Across the spectrum German media agree that the current pace of the energy transition threatens supply security and is pushing electricity prices upward, leading to repeated calls for accelerated grid expansion and storage deployment. At the same time there is a shared perception that the existing policy framework – from the EEG revisions to the coal‑phase‑out timetable – is insufficiently decisive, prompting demands for clearer and more ambitious targets. Finally, despite divergent ideological positions, most outlets acknowledge that nuclear capacity is being reconsidered as a possible bridge to meet climate goals while safeguarding reliable power supply.",
+      "controversial_points": "The core conflict pits a rapid nuclear revival against a strict renewable‑only pathway. Regional governments demand more wind capacity while the federal coalition protects existing subsidies for solar and storage. Industry lobbies press for lower electricity prices and flexible gas imports, opposing climate‑justice narratives that prioritize decarbonisation costs. Environmental groups warn that delayed grid expansion will lock in fossil plants, clashing with conservative arguments about energy security."
     }
   },
-  "cached_at": "2026-12-12T19:39:22.013560"
+  "cached_at": "2026-12-13T19:05:49.524581"
 }

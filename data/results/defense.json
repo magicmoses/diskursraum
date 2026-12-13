@@ -4,22 +4,55 @@
   "article_count": 800,
   "candidate_count": 800,
   "outlets": {
+    "welt": {
+      "source_id": "welt",
+      "source": "Die Welt",
+      "bias": "right-conservative",
+      "article_count": 112,
+      "sample_titles": [
+        "„Es gibt klare Pläne, wie wir in einem Fight-tonight-Szenario auf einen Angriff reagieren würden“",
+        "„Trump ist auf Seite Putins“",
+        "Tragische Ritter im Rüstungsschrott",
+        "„Wir müssen alles tun, damit Elon Musk unser Freund bleibt“ – Ex-Verteidigungsminister über den Milliardär"
+      ],
+      "urls": [
+        "https://www.welt.de/politik/deutschland/plus6b129a03d08af517bfabd532/nato-gegen-russland-es-gibt-klare-plaene-wie-wir-in-einem-fight-tonight-szenario-auf-einen-angriff-reagieren-wuerden.html",
+        "https://www.welt.de/politik/deutschland/video6b1e6f87ab23a283f86b40a5/g20-gipfel-in-miami-sicherheitspolitiker-joachim-krause-kritisiert-trumps-inszenierung.html",
+        "https://www.welt.de/kultur/article6b18f838e6b55518a303c5eb/so-wird-der-dortmunder-tatort-tragische-ritter-im-ruestungsschrott.html",
+        "https://www.welt.de/politik/ausland/video6b1e5c188324fcf23b7429ca/ukraine-krieg-wir-muessen-alles-tun-damit-elon-musk-unser-freund-bleibt-ex-verteidigungsminister-ueber-den-milliardaer.html"
+      ],
+      "dominant_emotion": "disapproval",
+      "top_emotions": [
+        {
+          "emotion": "disapproval",
+          "count": 3
+        },
+        {
+          "emotion": "admiration",
+          "count": 3
+        },
+        {
+          "emotion": "realization",
+          "count": 2
+        }
+      ]
+    },
     "faz": {
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 112,
+      "article_count": 109,
       "sample_titles": [
-        "Serbien: Sieben Tote und mehr als 1000 Verletzte nach Explosion in Munitionsfabrik",
-        "Vorfall in Munitionsfabrik: So verheerend sind die Folgen der Explosion in Serbien",
-        "Hunderte Opfer: Verheerende Explosion in serbischer Munitionsfabrik",
-        "Proteste der Gen Z: Schüler, denkt nach!"
+        "Digital aufrüsten: Es geht auch ohne Palantir",
+        "Rüstungswerk: Wurde die Explosion in Serbien absichtlich herbeigeführt?",
+        "Liveblog Nahost: Botschafter Ron Prosor wechselt von Deutschland in die USA",
+        "USA unter Trump: Trump will Xi nach G-20-Gipfel zu Abendessen empfangen"
       ],
       "urls": [
-        "https://www.faz.net/aktuell/politik/ausland/mehr-als-1000-verletzte-und-viele-tote-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
-        "https://www.faz.net/video/so-verheerend-sind-die-folgen-der-explosion-in-serbien-201769568.html",
-        "https://www.faz.net/aktuell/politik/ausland/tote-und-verletzte-nach-explosion-in-munitionsfabrik-in-serbien-accg-201769306.html",
-        "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-proteste-gegen-wehrpflicht-werden-sie-putins-nuetzliche-idioten-accg-201766444.html"
+        "https://www.faz.net/aktuell/wirtschaft/unternehmen/palantir-ersetzen-deutsche-firmen-wie-celonis-und-helsing-machen-es-moeglich-accg-201755032.html",
+        "https://www.faz.net/aktuell/politik/ausland/explosion-in-serbien-war-organisierte-kriminalitaet-im-spiel-accg-201770940.html",
+        "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-botschafter-ron-prosor-wechselt-von-deutschland-in-die-usa-faz-200583539.html",
+        "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-praesident-will-xi-nach-g-20-gipfel-zu-abendessen-empfangen-i-faz-19444916.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -37,69 +70,36 @@
         }
       ]
     },
-    "welt": {
-      "source_id": "welt",
-      "source": "Die Welt",
-      "bias": "right-conservative",
-      "article_count": 108,
-      "sample_titles": [
-        "Die Katastrophe in der Sprengstofffabrik und Serbiens heikle Rolle im Ukraine-Krieg",
-        "Trump droht Kubas Führung offenbar mit Militäreinsatz",
-        "Nach Putins TV-Marathon zündet Russland die nächste Eskalationsstufe",
-        "„Von fundamentaler Bedeutung für unsere Sicherheit“ – Hamburg sichert Bundeswehrstandort bis 2136"
-      ],
-      "urls": [
-        "https://www.welt.de/politik/ausland/plus6b1d3788c406446a2f003e69/explosion-mit-tausenden-verletzten-die-katastrophe-in-der-sprengstofffabrik-und-serbiens-heikle-rolle-im-ukraine-krieg.html",
-        "https://www.welt.de/videos/video6b1d0304c7eb3296e00eb85b/noch-vor-jahresende-trump-droht-kubas-fuehrung-offenbar-mit-militaereinsatz.html",
-        "https://www.welt.de/politik/ausland/plus6b1c545c85f2bb048745c25c/ukraine-krieg-nach-putins-tv-marathon-zuendet-russland-die-naechste-eskalationsstufe.html",
-        "https://www.welt.de/regionales/hamburg/article6b1bea6a68370b80b0981c18/generalleutnant-graf-von-baudissin-kaserne-von-fundamentaler-bedeutung-fuer-unsere-sicherheit-hamburg-sichert-bundeswehrstandort-bis-2136.html"
-      ],
-      "dominant_emotion": "admiration",
-      "top_emotions": [
-        {
-          "emotion": "admiration",
-          "count": 3
-        },
-        {
-          "emotion": "realization",
-          "count": 2
-        },
-        {
-          "emotion": "sadness",
-          "count": 2
-        }
-      ]
-    },
     "ntv": {
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 104,
+      "article_count": 102,
       "sample_titles": [
-        "Opfer waren hochrangige Militärs: Ukraine vermutet Ex-Soldaten hinter Autoexplosion in Kiew",
-        "Militärdrohungen gegen Havanna: US-Regierung bietet Kubas Führung wohl Exil in der Türkei an",
-        "Bekannter General unter Toten?: Drei hochrangige Militärs sterben bei Autoexplosion in Kiew",
-        "Vermutete Waffenlieferungen: Ukrainische Schiffstreffer zwingen russische Frachter zur Umkehr"
+        "Aber in nicht zu ferner Zukunft: Trump: Militäreinsatz in Kuba \"noch nicht wirklich\" Thema",
+        "Ursache weiter unklar: Drei Tage Staatstrauer in Serbien nach Explosion in Munitionsfabrik",
+        "Sorge vor Umweltauswirkungen: Inzwischen 13 Tote nach Explosion in Serbien - Behörden suchen Ursache",
+        "Wann bekommt Kiew Nachschub?: Die Piloten verschießen nur noch Übungsmunition"
       ],
       "urls": [
-        "https://www.n-tv.de/politik/Ukraine-vermutet-Ex-Soldaten-hinter-Autoexplosion-in-Kiew-id31638792.html",
-        "https://www.n-tv.de/politik/US-Regierung-bietet-Kubas-Fuehrung-wohl-Exil-in-der-Tuerkei-an-id31637386.html",
-        "https://www.n-tv.de/politik/Drei-hochrangige-Militaers-sterben-bei-Autoexplosion-in-Kiew-id31636876.html",
-        "https://www.n-tv.de/politik/Ukrainische-Schiffstreffer-zwingen-russische-Frachter-zur-Umkehr-id31637882.html"
+        "https://www.n-tv.de/politik/Trump-Militaereinsatz-in-Kuba-noch-nicht-wirklich-Thema-id31640351.html",
+        "https://www.n-tv.de/politik/Drei-Tage-Staatstrauer-in-Serbien-nach-Explosion-in-Munitionsfabrik-id31640315.html",
+        "https://www.n-tv.de/panorama/Inzwischen-13-Tote-nach-Explosion-in-Serbien-Behoerden-suchen-Ursache-id31640787.html",
+        "https://www.n-tv.de/politik/Die-Piloten-verschiessen-nur-noch-Uebungsmunition-id31633305.html"
       ],
-      "dominant_emotion": "annoyance",
+      "dominant_emotion": "fear",
       "top_emotions": [
         {
-          "emotion": "annoyance",
+          "emotion": "fear",
           "count": 4
+        },
+        {
+          "emotion": "annoyance",
+          "count": 3
         },
         {
           "emotion": "approval",
-          "count": 4
-        },
-        {
-          "emotion": "fear",
-          "count": 2
+          "count": 3
         }
       ]
     },
@@ -110,15 +110,15 @@
       "article_count": 68,
       "sample_titles": [
         "Frankfurt: \"Gen Z\" ruft am Samstag zu Protesten auf – Großeinsatz der Polizei",
+        "Wehrpflicht, Bildung, Umwelt: Darum demonstrieren sie bei den Gen Z-Protesten",
         "Frankfurt: \"Gen Z\" ruft am Samstag zu Protesten auf – Großeinsatz der Polizei",
-        "Skateboards von Hilfsprojekt geklaut",
-        "Bundeswehr-Ausbau in Hessen: Friedberg wird Standort für Cyber-Verteidigung"
+        "Frankfurt: \"Gen Z\" ruft am Samstag zu Protesten auf – Großeinsatz der Polizei"
       ],
       "urls": [
+        "https://www.hessenschau.de/gesellschaft/frankfurt-gen-z-ruft-am-samstag-zu-protesten-auf--grosseinsatz-der-polizei-v5,demos-hessen-100.html",
+        "https://www.hessenschau.de/gesellschaft/wehrpflicht-bildung-umwelt-darum-demonstrieren-sie-bei-den-gen-z-protesten-v1,portraits-gen-z-100.html",
         "https://www.hessenschau.de/gesellschaft/frankfurt-gen-z-ruft-am-samstag-zu-protesten-auf--grosseinsatz-der-polizei-v4,demos-hessen-100.html",
-        "https://www.hessenschau.de/gesellschaft/frankfurt-gen-z-ruft-am-samstag-zu-protesten-auf--grosseinsatz-der-polizei-v3,demos-hessen-100.html",
-        "https://www1.wdr.de/nrw/essen/skateboard-diebstahl-essen-skate-aid-100.html",
-        "https://www.hessenschau.de/gesellschaft/bundeswehr-ausbau-in-hessen-friedberg-wird-standort-fuer-cyber-verteidigung-v1,bundeswehr-ausbau-hessen-100.html"
+        "https://www.hessenschau.de/gesellschaft/frankfurt-gen-z-ruft-am-samstag-zu-protesten-auf--grosseinsatz-der-polizei-v3,demos-hessen-100.html"
       ],
       "dominant_emotion": "approval",
       "top_emotions": [
@@ -140,31 +140,31 @@
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 59,
+      "article_count": 63,
       "sample_titles": [
-        "Serbien: Videos zeigen das Ausmaß der Katastrophe in der Rüstungsfabrik nahe Belgrad",
-        "Mark Kelly: Pentagon darf demokratischen Senator nicht wegen Video bestrafen",
-        "Serbien: Augenzeugen berichten von der Katastrophe in der Rüstungsfabrik",
-        "Kuba: USA bieten offenbar Exil in der Türkei an - oder Invasion"
+        "Indien: Behörden fangen entlaufenen Tiger ein",
+        "Serbien: Explodierte Munitionsfabrik soll Ukraine nicht beliefert haben – Staatstrauer angeordnet",
+        "Serbien: Präsident Aleksandar Čupić warnt vor Spekulationen über die Ursache von Explosion in Munitionsfabrik",
+        "Serbien: Erst eine fatale Kettenreaktion, dann die Apokalypse"
       ],
       "urls": [
-        "https://www.spiegel.de/ausland/serbien-videos-zeigen-das-ausmass-der-katastrophe-in-der-ruestungsfabrik-nahe-belgrad-a-659812ec-66b7-4b94-b964-636fa8284a73#ref=rss",
-        "https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss",
-        "https://www.spiegel.de/ausland/serbien-augenzeugen-berichten-von-der-katastrophe-in-der-ruestungsfabrik-a-5f92358e-4256-404f-9b66-897537296c11#ref=rss",
-        "https://www.spiegel.de/ausland/kuba-usa-bieten-offenbar-exil-in-der-tuerkei-an-oder-invasion-a-5207e043-fe12-4731-a423-2f494e965fc2#ref=rss"
+        "https://www.spiegel.de/panorama/indien-behoerden-fangen-entlaufenen-tiger-ein-a-3db8aefa-60a3-4098-b859-7692de52659e#ref=rss",
+        "https://www.spiegel.de/ausland/serbien-explodierte-munitionsfabrik-soll-ukraine-nicht-beliefert-haben-staatstrauer-angeordnet-a-de19a58b-1c32-4545-b76e-cc1f037eec59#ref=rss",
+        "https://www.spiegel.de/ausland/serbien-praesident-aleksandar-cupic-warnt-vor-spekulationen-ueber-die-ursache-von-explosion-in-munitionsfabrik-a-cd2324f1-99aa-45ea-b211-b2d1c5724b6b#ref=rss",
+        "https://www.spiegel.de/ausland/detonation-in-ruestungsfabrik-in-serbien-fatale-kettenreaktion-a-ad8826ad-fb29-455a-bd2d-d63395902e92#ref=rss"
       ],
       "dominant_emotion": "fear",
       "top_emotions": [
         {
           "emotion": "fear",
-          "count": 3
+          "count": 4
+        },
+        {
+          "emotion": "surprise",
+          "count": 2
         },
         {
           "emotion": "realization",
-          "count": 1
-        },
-        {
-          "emotion": "approval",
           "count": 1
         }
       ]
@@ -173,27 +173,131 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 53,
+      "article_count": 54,
       "sample_titles": [
+        "Explosion: Serbien: 1800 Verletzte und 13 Tote bei Explosion in Munitionsfabrik",
+        "Explosion: Serbien: 1600 Verletzte und 11 Tote bei Explosion in Munitionsfabrik",
         "Explosion: Serbien – 1300 Verletzte und 7 Tote bei Explosion in Munitionsfabrik",
-        "+++ Ukraine-Krieg +++: Nach Autoexplosion – Kiew verdächtigt ukrainischen Ex-Soldaten",
-        "Explosion: Serbien: Über 700 Verletzte bei Explosion in Munitionsfabrik",
-        "Verteidigung: 150 neue Einheiten: Wie die Bundeswehr verteidigungsfähig werden will"
+        "+++ Ukraine-Krieg +++: Nach Autoexplosion – Kiew verdächtigt ukrainischen Ex-Soldaten"
       ],
       "urls": [
+        "https://www.handelsblatt.com/politik/international/explosion-serbien-1800-verletzte-und-13-tote-bei-explosion-in-munitionsfabrik/100277264.html",
+        "https://www.handelsblatt.com/politik/international/explosion-serbien-1600-verletzte-und-11-tote-bei-explosion-in-munitionsfabrik/100277264.html",
         "https://www.handelsblatt.com/politik/international/explosion-serbien-1300-verletzte-und-7-tote-bei-explosion-in-munitionsfabrik/100277264.html",
-        "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html",
-        "https://www.handelsblatt.com/politik/international/explosion-serbien-ueber-700-verletzte-bei-explosion-in-munitionsfabrik/100277264.html",
-        "https://www.handelsblatt.com/politik/deutschland/verteidigung-wie-die-bundeswehr-verteidigungsfaehig-werden-will/100276439.html"
+        "https://www.handelsblatt.com/politik/international/ukraine-nach-autoexplosion-kiew-verdaechtigt-ukrainischen-ex-soldaten/27982126.html"
       ],
-      "dominant_emotion": "neutral",
-      "top_emotions": []
+      "dominant_emotion": "grief",
+      "top_emotions": [
+        {
+          "emotion": "grief",
+          "count": 1
+        }
+      ]
+    },
+    "zdf": {
+      "source_id": "zdf",
+      "source": "ZDF heute",
+      "bias": "neutral",
+      "article_count": 39,
+      "sample_titles": [
+        "Explosion in Serbien: Tote und Verletzte",
+        "Kaliningrad: Gefahr für Nato - aber auch Risiko für Russland",
+        "Eisenkot löst Netanjahu ab: Was sich ändern könnte",
+        "Militärexperte Reisner: Putins \"Sommeroffensive gescheitert\""
+      ],
+      "urls": [
+        "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html",
+        "https://www.zdfheute.de/politik/ausland/kaliningrad-russland-nato-putin-drohung-militaeranalyse-100.html",
+        "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html",
+        "https://www.zdfheute.de/politik/ausland/front-lage-reisner-ukraine-krieg-russland-100.html"
+      ],
+      "dominant_emotion": "curiosity",
+      "top_emotions": [
+        {
+          "emotion": "curiosity",
+          "count": 2
+        },
+        {
+          "emotion": "admiration",
+          "count": 1
+        },
+        {
+          "emotion": "disapproval",
+          "count": 1
+        }
+      ]
+    },
+    "stern": {
+      "source_id": "stern",
+      "source": "Stern",
+      "bias": "left-liberal",
+      "article_count": 38,
+      "sample_titles": [
+        "Notfälle: Staatstrauer in Serbien nach Explosion in Munitionsfabrik",
+        "Notfälle: Serbien: 1.300 Verletzte bei Explosion in Munitionsfabrik",
+        "Serbien: Explosionen in Munitionsfabrik: mindestens 600 Verletzte, mehrere Tote",
+        "Notfälle: Serbien: Über 600 Verletzte bei Explosion in Munitionsfabrik"
+      ],
+      "urls": [
+        "https://www.stern.de/panorama/notfaelle--staatstrauer-in-serbien-nach-explosion-in-munitionsfabrik-38691246.html",
+        "https://www.stern.de/panorama/notfaelle--serbien--1-300-verletzte-bei-explosion-in-munitionsfabrik-38688618.html",
+        "https://www.stern.de/panorama/weltgeschehen/serbien--tote-und-verletzte-bei-explosionen-in-sprengstofffabrik-38688296.html",
+        "https://www.stern.de/panorama/notfaelle--serbien--ueber-600-verletzte-bei-explosion-in-munitionsfabrik-38688618.html"
+      ],
+      "dominant_emotion": "disappointment",
+      "top_emotions": [
+        {
+          "emotion": "disappointment",
+          "count": 2
+        },
+        {
+          "emotion": "anger",
+          "count": 1
+        },
+        {
+          "emotion": "grief",
+          "count": 1
+        }
+      ]
+    },
+    "bild": {
+      "source_id": "bild",
+      "source": "BILD",
+      "bias": "populist-mixed",
+      "article_count": 38,
+      "sample_titles": [
+        "Explosionen in Rüstungsfabrik in Serbien - „Kaum ein Haus, das nicht beschädigt wurde“",
+        "Fedorow bei RONZHEIMER - „Wenn uns das gelingt, ist Putins letzter Vorteil dahin“",
+        "Ukraines Ex-Verteidigungsminister - „Dann ist Putins letzter Vorteil dahin“",
+        "Explosion in Sprengstoff-Fabrik - Minister: „Schließen Sabotage nicht aus“"
+      ],
+      "urls": [
+        "https://www.bild.de/news/ausland/explosionen-in-serbien-kaum-ein-haus-das-nicht-beschaedigt-wurde-6b1d35e48324fcf23b741934",
+        "https://www.bild.de/politik/fedorow-bei-ronzheimer-wenn-uns-das-gelingt-ist-putins-letzter-vorteil-dahin-6b1da8916aa962f0630d9ab8",
+        "https://www.bild.de/politik/ausland-und-internationales/ukraines-ex-verteidigungsminister-wenn-uns-das-gelingt-ist-putins-letzter-vorteil-dahin-6b1d08788f56426ff6a19357",
+        "https://www.bild.de/politik/ausland-und-internationales/explosion-in-ruestungsfabrik-in-serbien-unfall-oder-sabotage-6b1d1e0fc7eb3296e00eba2a"
+      ],
+      "dominant_emotion": "fear",
+      "top_emotions": [
+        {
+          "emotion": "fear",
+          "count": 2
+        },
+        {
+          "emotion": "approval",
+          "count": 2
+        },
+        {
+          "emotion": "grief",
+          "count": 1
+        }
+      ]
     },
     "taz": {
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 41,
+      "article_count": 38,
       "sample_titles": [
         "Autobombe in Kyjiw: Selenskyj macht Russland für Anschlag verantwortlich",
         "USA setzen Kubas Regierung unter Drukck: Exil in der Türkei oder Militäroperation?",
@@ -222,121 +326,22 @@
         }
       ]
     },
-    "stern": {
-      "source_id": "stern",
-      "source": "Stern",
-      "bias": "left-liberal",
-      "article_count": 41,
-      "sample_titles": [
-        "Notfälle: Serbien: 1.300 Verletzte bei Explosion in Munitionsfabrik",
-        "Serbien: Explosionen in Munitionsfabrik: mindestens 600 Verletzte, mehrere Tote",
-        "Notfälle: Serbien: Über 600 Verletzte bei Explosion in Munitionsfabrik",
-        "Bundeswehr: Was ist über das neue Musterungszentrum in Schwerin bekannt?"
-      ],
-      "urls": [
-        "https://www.stern.de/panorama/notfaelle--serbien--1-300-verletzte-bei-explosion-in-munitionsfabrik-38688618.html",
-        "https://www.stern.de/panorama/weltgeschehen/serbien--tote-und-verletzte-bei-explosionen-in-sprengstofffabrik-38688296.html",
-        "https://www.stern.de/panorama/notfaelle--serbien--ueber-600-verletzte-bei-explosion-in-munitionsfabrik-38688618.html",
-        "https://www.stern.de/gesellschaft/regional/mecklenburg-vorpommern/bundeswehr--was-ist-ueber-das-neue-musterungszentrum-in-schwerin-bekannt--38688016.html"
-      ],
-      "dominant_emotion": "disappointment",
-      "top_emotions": [
-        {
-          "emotion": "disappointment",
-          "count": 2
-        },
-        {
-          "emotion": "anger",
-          "count": 1
-        },
-        {
-          "emotion": "grief",
-          "count": 1
-        }
-      ]
-    },
-    "zdf": {
-      "source_id": "zdf",
-      "source": "ZDF heute",
-      "bias": "neutral",
-      "article_count": 39,
-      "sample_titles": [
-        "Kaliningrad: Gefahr für Nato - aber auch Risiko für Russland",
-        "Eisenkot löst Netanjahu ab: Was sich ändern könnte",
-        "Militärexperte Reisner: Putins \"Sommeroffensive gescheitert\"",
-        "Tiger-Alarm in Indien: Tier flieht aus Zoo"
-      ],
-      "urls": [
-        "https://www.zdfheute.de/politik/ausland/kaliningrad-russland-nato-putin-drohung-militaeranalyse-100.html",
-        "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html",
-        "https://www.zdfheute.de/politik/ausland/front-lage-reisner-ukraine-krieg-russland-100.html",
-        "https://www.zdfheute.de/video/tiger-indien-video-100.html"
-      ],
-      "dominant_emotion": "curiosity",
-      "top_emotions": [
-        {
-          "emotion": "curiosity",
-          "count": 2
-        },
-        {
-          "emotion": "admiration",
-          "count": 1
-        },
-        {
-          "emotion": "disapproval",
-          "count": 1
-        }
-      ]
-    },
-    "bild": {
-      "source_id": "bild",
-      "source": "BILD",
-      "bias": "populist-mixed",
-      "article_count": 38,
-      "sample_titles": [
-        "Explosion in Sprengstoff-Fabrik - Minister: „Schließen Sabotage nicht aus“",
-        "Panzerbauer will wachsen - Rüstungsindustrie sucht händeringend Mitarbeiter",
-        "Todesopfer bestätigt - Heftige Explosionen in Rüstungsfabrik in Serbien",
-        "Hitlergruß oder Treueschwur? - Diese Geste sorgt für Aufsehen!"
-      ],
-      "urls": [
-        "https://www.bild.de/politik/ausland-und-internationales/explosion-in-ruestungsfabrik-in-serbien-unfall-oder-sabotage-6b1d1e0fc7eb3296e00eba2a",
-        "https://www.bild.de/politik/inland/panzerbauer-knds-auf-expansionskurs-ruestungsindustrie-sucht-mitarbeiter-6b1cfa528324fcf23b741519",
-        "https://www.bild.de/news/ausland/heftige-explosionen-an-sprengstofffabrik-in-serbien-6b1ce335c7eb3296e00eb646",
-        "https://www.bild.de/news/syrien-hitlergruss-oder-treueschwur-bei-militaerparade-6b1a85648d350cf2f9f5f508"
-      ],
-      "dominant_emotion": "approval",
-      "top_emotions": [
-        {
-          "emotion": "approval",
-          "count": 3
-        },
-        {
-          "emotion": "fear",
-          "count": 2
-        },
-        {
-          "emotion": "desire",
-          "count": 1
-        }
-      ]
-    },
     "zeit": {
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 35,
+      "article_count": 36,
       "sample_titles": [
-        "Explosion in Munitionsfabrik: Sieben Tote und mehr als 1.300 Verletzte durch Explosionen in Serbien",
+        "Explosionen nahe Belgrad: Serbien ruft Staatstrauer nach Explosionen in Munitionsfabrik aus",
+        "Explosion in Serbien: Eine gefährliche Erschütterung für das Land",
         "Explosion in Rüstungsfabrik: Was über die Explosionen in Serbien bekannt ist",
-        "Serbien: Tote und Hunderte Verletzte durch Explosionen in Sprengstofffabrik",
-        "USA und Kuba: USA legen Kubas Führung offenbar Exil nahe – und drohen mit Invasion"
+        "Explosion in Munitionsfabrik: Sieben Tote und mehr als 1.300 Verletzte durch Explosionen in Serbien"
       ],
       "urls": [
-        "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-zahl-der-verletzten-durch-explosionen-steigt-auf-ueber-1-000",
+        "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-explosionen-munitionsfabrik-belgrad-staatstrauer",
+        "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-belgrad-baric-sprengstofffabrik",
         "https://www.zeit.de/gesellschaft/2026-12/serbien-explosion-ruestungsfabrik-baric-belgrad-gxe",
-        "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/explosion-serbien-sprengstofffabrik-baric-belgrad-gxe",
-        "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-exil-tuerkei-machtwechsel-gxe"
+        "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/serbien-zahl-der-verletzten-durch-explosionen-steigt-auf-ueber-1-000"
       ],
       "dominant_emotion": "disapproval",
       "top_emotions": [
@@ -345,11 +350,11 @@
           "count": 2
         },
         {
-          "emotion": "sadness",
+          "emotion": "fear",
           "count": 1
         },
         {
-          "emotion": "amusement",
+          "emotion": "sadness",
           "count": 1
         }
       ]
@@ -360,16 +365,16 @@
       "bias": "left-liberal",
       "article_count": 32,
       "sample_titles": [
-        "Serbien: Explosionen in Munitionsfabrik: Tote und mindestens 600 Verletzte",
-        "Sprache: Anpassungskrise? Dieses Wort des Jahres kennt kaum einer – leider",
-        "AfD-Regierung in Sachsen-Anhalt: Der deutsche Konsens ist nicht mehr",
-        "Alice Weidel bei „Markus Lanz“: Umschalten auf Vorwärtsverteidigung"
+        "Serbien: 13 Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik",
+        "Serbien: Elf Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik",
+        "Serbien: Elf Tote und fast 1800 Verletzte bei Explosion in Munitionsfabrik",
+        "Serbien: Explosionen in Munitionsfabrik: Tote und mindestens 600 Verletzte"
       ],
       "urls": [
-        "https://www.sueddeutsche.de/panorama/serbien-explosion-munitionsfabrik-baric-verletzte-tote-li.3595094",
-        "https://www.sueddeutsche.de/meinung/wort-des-jahres-anpassungskrise-kommentar-2026-gesellschaft-fuer-deutsche-sprache-li.3594908",
-        "https://www.sueddeutsche.de/meinung/kommentar-nationalismus-rechtsextremismus-afd-europa-li.3593666",
-        "https://www.sueddeutsche.de/medien/markus-lanz-tv-kritik-alice-weidel-afd-angriff-schutz-kollegen-li.3593690"
+        "https://www.sueddeutsche.de/politik/serbien-explosion-sprengstofffabrik-belgrad-prva-iskra-li.3595143",
+        "https://www.sueddeutsche.de/politik/serbien-explosion-sprengstofffabrik-belgrad-prva-iskra-tote-verletzte-li.3595143",
+        "https://www.sueddeutsche.de/politik/explosion-sprengstofffabrik-belgrad-serbien-prva-iskra-li.3595143",
+        "https://www.sueddeutsche.de/panorama/serbien-explosion-munitionsfabrik-baric-verletzte-tote-li.3595094"
       ],
       "dominant_emotion": "admiration",
       "top_emotions": [
@@ -378,11 +383,11 @@
           "count": 3
         },
         {
-          "emotion": "disapproval",
-          "count": 1
+          "emotion": "grief",
+          "count": 2
         },
         {
-          "emotion": "fear",
+          "emotion": "disapproval",
           "count": 1
         }
       ]
@@ -391,18 +396,18 @@
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 30,
+      "article_count": 31,
       "sample_titles": [
+        "«Kriege werden heute zuerst über Cyberangriffe geführt und erst später mit Soldaten und Panzern», sagt der Zurich-Chef Mario Greco",
         "BILDSTRECKE - Schwere Explosionen in einer serbischen Fabrik: Bilder zeigen das Ausmass der Zerstörung",
         "Putins gefälschte Karten: Was Russlands Generäle dem Kremlchef vorlegen, entspricht immer weniger der Realität",
-        "Ein Kontinent bewaffnet sich: Europas Rüstungsfirmen wachsen deutlich schneller als jene in den USA",
-        "Die Welle der automatischen Cyberangriffe mit KI ist am Anrollen. Die Abwehr müsse schneller werden, sagt der Experte an der Front"
+        "Ein Kontinent bewaffnet sich: Europas Rüstungsfirmen wachsen deutlich schneller als jene in den USA"
       ],
       "urls": [
+        "https://www.nzz.ch/wirtschaft/kriege-werden-heute-zuerst-ueber-cyberangriffe-gefuehrt-und-erst-spaeter-mit-soldaten-und-panzern-sagt-der-zurich-chef-mario-greco-ld.10081148",
         "https://www.nzz.ch/fotografie/schwere-explosionen-in-einer-serbischen-fabrik-bilder-zeigen-das-ausmass-der-zerstoerung-ld.10090676",
         "https://www.nzz.ch/international/putins-gefaelschte-karten-russlands-generaele-melden-dem-kremlchef-fiktive-erfolge-ld.10089702",
-        "https://www.nzz.ch/international/europas-ruestungsbranche-boom-durch-ukraine-krieg-und-eu-milliarden-ld.10088600",
-        "https://www.nzz.ch/pro/die-welle-der-automatischen-cyberangriffe-mit-ki-ist-am-anrollen-die-abwehr-muss-schneller-werden-sagt-der-experte-an-der-front-ld.10082155"
+        "https://www.nzz.ch/international/europas-ruestungsbranche-boom-durch-ukraine-krieg-und-eu-milliarden-ld.10088600"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -453,21 +458,25 @@
       "source_id": "dw",
       "source": "Deutsche Welle",
       "bias": "neutral",
-      "article_count": 13,
+      "article_count": 14,
       "sample_titles": [
+        "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
         "Tote und Verletzte bei Explosion in Munitionsfabrik in Serbien",
         "USA: Hackerangriffe auf Pentagon, Militär und Geheimdienste",
-        "News kompakt: Israel steht vor einem möglichen Machtwechsel",
-        "News kompakt: Rüstungskonzerne setzen zunehmend auf KI"
+        "News kompakt: Israel steht vor einem möglichen Machtwechsel"
       ],
       "urls": [
+        "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-news-1089-xml-mrss",
         "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-news-1089-xml-mrss",
         "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/news-kompakt-rüstungskonzerne-setzen-zunehmend-auf-ki/a-80154734?maca=de-rss-de-news-1089-xml-mrss"
+        "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-news-1089-xml-mrss"
       ],
-      "dominant_emotion": "disapproval",
+      "dominant_emotion": "disappointment",
       "top_emotions": [
+        {
+          "emotion": "disappointment",
+          "count": 1
+        },
         {
           "emotion": "disapproval",
           "count": 1
@@ -482,7 +491,7 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 9,
+      "article_count": 8,
       "sample_titles": [
         "„Der Führer lebt dank Ufo-Technik“",
         "Rubio wirft Selenskyj Undankbarkeit vor – Pentagon erwägt Stopp der Ukraine-Hilfen",
@@ -534,24 +543,24 @@
     }
   },
   "bias_distribution": {
-    "far-right": 27,
+    "right-conservative": 214,
+    "economic-liberal": 54,
+    "conservative-liberal": 140,
+    "left-liberal": 169,
     "populist-mixed": 38,
-    "right-conservative": 212,
-    "economic-liberal": 53,
-    "conservative-liberal": 142,
-    "left": 41,
-    "left-liberal": 167,
-    "neutral": 120
+    "neutral": 121,
+    "far-right": 26,
+    "left": 38
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im deutschen Mediendiskurs wird über alle politischen Lager hinweg einheitlich betont, dass die Ukraine‑Krieg‑Krise die Notwendigkeit einer schnellen Aufstockung der Bundeswehr‑Finanzierung und die Erfüllung des NATO‑Zwei‑Prozent‑Ziels in den Vordergrund rückt; gleichzeitig wird in nahezu allen Berichten die strukturelle Schwäche der Truppe, insbesondere der Mangel an Personal und moderner Ausrüstung, als zentrales Reform‑Problem dargestellt, das durch eine beschleunigte Rekrutierungspolitik und eine stärkere Einbindung der Rüstungsindustrie behoben werden muss. Darüber hinaus finden sich in den Beiträgen von links bis rechts übereinstimmende Hinweise darauf, dass die wachsende Bedrohungslage im Osten – etwa durch die militärische Aufrüstung Russlands und die strategische Bedeutung des Baltikums – die Diskussion über ein stärkeres NATO‑Engagement und eine klarere Anwendung des Art‑5‑Prinzipes befeuert. Diese drei Themen – höhere Verteidigungsausgaben, innerparteiliche Reformforderungen und die sicherheitspolitische Einbindung in das Bündnis – bilden den Kern der einheitlichen deutschen Berichterstattung.",
-      "controversial_points": ""
+      "shared_perspectives": "",
+      "controversial_points": "Die Debatte um das NATO‑Zwei‑Prozent‑Ziel spaltet Befürworter von erhöhter Verteidigungsausgaben und Kritiker, die Haushaltskürzungen fordern."
     },
     "en": {
-      "shared_perspectives": "German media across the spectrum agree that the Bundeswehr must be modernised quickly and its budget raised to fulfil NATO’s 2 percent target, presenting this as a non‑negotiable pillar of Germany’s post‑Ukraine security strategy. They also converge on the view that cyber defence and civil‑protection capabilities are now central to the country’s overall defence concept, linking domestic resilience directly to external threats. Finally, all outlets treat foreign arms incidents and export controversies as a catalyst for tighter oversight and for accelerating the development of a self‑reliant German defence industry.",
-      "controversial_points": "The debate pits NATO‑aligned security expansion against nationalist calls for sovereign defense and limited foreign commitments. Conscription revival clashes with liberal resistance to militarization and concerns over civil‑rights erosion. Defense spending pressure reveals tension between industry‑driven arms export growth and public demand for transparency and ethical constraints. Cyber‑defense initiatives expose conflict between federal coordination and regional autonomy, reflecting broader federal‑state power struggles."
+      "shared_perspectives": "German media, from left‑liberal to conservative‑liberal outlets, converge on the assessment that the Bundeswehr must undergo rapid structural reform, with a particular emphasis on expanding digital and cyber capacities and recruiting enough personnel to fill chronic shortages. Across the spectrum the same discourse frames the NATO 2 percent spending target not as a political bargaining chip but as a concrete security requirement that Germany can no longer afford to miss. Even the most skeptical commentators agree that the conscription debate is now a proxy for a broader societal demand to make the armed forces credible and sustainably funded.",
+      "controversial_points": "German media split between NATO burden‑sharing demands and domestic budget limits.  \nConservative outlets push rapid re‑armament while left‑leaning papers stress demilitarisation and social spending.  \nDebates on conscription reveal tension between citizen security responsibilities and individual freedom narratives.  \nArms‑export coverage pits economic liberal interests against ethical concerns over conflict zones.  \nCyber‑defence discussions clash with privacy advocates over state surveillance powers."
     }
   },
-  "cached_at": "2026-12-12T19:55:29.162365"
+  "cached_at": "2026-12-13T19:22:04.778476"
 }
