@@ -4,98 +4,32 @@
   "article_count": 800,
   "candidate_count": 800,
   "outlets": {
-    "tagesschau": {
-      "source_id": "tagesschau",
-      "source": "Tagesschau (ARD)",
-      "bias": "neutral",
-      "article_count": 109,
-      "sample_titles": [
-        "Gefälschtes Missbrauchs-Video: Täuschend echt: Mareile Höppner kämpft gegen Deepfake-Gewalt",
-        "Kiew von ballistischen Raketen getroffen",
-        "Zoll stellt 153 Kilo Marihuana in Willich sicher",
-        "Heiligabend: Erst Geburtstag, dann Christkind - Bei Ida wird doppelt gefeiert"
-      ],
-      "urls": [
-        "https://www1.wdr.de/nrw/hoeppner-deepfake-anzeige-100.html",
-        "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-        "https://www1.wdr.de/nrw/niederrhein/krefeld/zoll-marihuana-ups-verteilzentrum-100.html",
-        "https://www1.wdr.de/nrw/niederrhein/kreis-wesel/weihnachten-heiligabend-geburtstag-geburt-100.html"
-      ],
-      "dominant_emotion": "curiosity",
-      "top_emotions": [
-        {
-          "emotion": "curiosity",
-          "count": 4
-        },
-        {
-          "emotion": "grief",
-          "count": 4
-        },
-        {
-          "emotion": "annoyance",
-          "count": 4
-        }
-      ]
-    },
     "faz": {
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 97,
+      "article_count": 99,
       "sample_titles": [
-        "„Trump Accounts“: Musk spendet Aktien für Trump-Konten",
-        "Liveblog Ukrainekrieg: Vor Waffenruhe: Russische Armee greift Kiew mit ballistischen Raketen an",
-        "Laut Studie: KI-Agenten von Anthropic täuschen häufiger als angenommen",
-        "Ski alpin: Emma Aicher stürmt in Courchevel noch auf Platz vier"
+        "Mkit 52 Jahren: Hilary Swank zum dritten Mal Mutter geworden",
+        "Liveblog Ukrainekrieg: Finnland meldet nach Raketenabschuss erneute russische Luftraumverletzung",
+        "Strafantrag zurückgezogen: Jens Spahn geht nicht weiter gegen Ski Aggu vor",
+        "Erster Weihnachtstag: Die königliche Familie feiert den Weihnachtsgottesdienst"
       ],
       "urls": [
-        "https://www.faz.net/aktuell/finanzen/elon-musk-verschenkt-spacex-aktien-an-amerikanische-kinder-201799451.html",
-        "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-russische-armee-greift-kiew-mit-ballistischen-raketen-an-faz-110683325.html",
-        "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-agenten-von-anthropic-taeuschen-haeufiger-als-angenommen-201800515.html",
-        "https://www.faz.net/aktuell/sport/wintersport/emma-aicher-stuermt-in-courchevel-noch-auf-platz-vier-201800566.html"
+        "https://www.faz.net/aktuell/gesellschaft/menschen/hollywood-schauspielerin-hilary-swank-mit-52-wieder-mutter-accg-201805710.html",
+        "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-finnland-meldet-nach-raketenabschuss-erneute-russische-luftraumverletzung-faz-110683325.html",
+        "https://www.faz.net/aktuell/gesellschaft/menschen/strafantrag-zurueckgezogen-jens-spahn-geht-nicht-weiter-gegen-ski-aggu-vor-accg-201805601.html",
+        "https://www.faz.net/aktuell/gesellschaft/menschen/charles-william-und-kate-feiern-weihnachten-in-der-kirche-accg-201805556.html"
       ],
-      "dominant_emotion": "realization",
+      "dominant_emotion": "optimism",
       "top_emotions": [
         {
-          "emotion": "realization",
+          "emotion": "optimism",
+          "count": 7
+        },
+        {
+          "emotion": "amusement",
           "count": 5
-        },
-        {
-          "emotion": "disapproval",
-          "count": 4
-        },
-        {
-          "emotion": "curiosity",
-          "count": 4
-        }
-      ]
-    },
-    "bild": {
-      "source_id": "bild",
-      "source": "BILD",
-      "bias": "populist-mixed",
-      "article_count": 87,
-      "sample_titles": [
-        "Vergessen Sie den KI-Hype - Bei diesen Aktien locken jetzt Börsen-Gewinne",
-        "Neuer Trainer-Job nach 13,5 Jahren - Stanislawski spricht über Sensations-Comeback",
-        "36 Jahre nach dem Kultfilm - Das wurde aus „Pretty Woman“-Freundin Kit",
-        "Als Jugendliche zu Besuch war - Frau soll Tochter (15) mit 70 Beil-Hieben getötet haben"
-      ],
-      "urls": [
-        "https://www.bild.de/leben-wissen/mein-geld-finanzportal/vergessen-sie-den-ki-hype-bei-diesen-aktien-locken-2027-starke-boersen-gewinne-6b28fc52cb4650fa248ac794",
-        "https://www.bild.de/sport/fussball/fussball-holger-stanislawski-spricht-ueber-sensations-comeback-bei-drochtersen-assel-6b2ae0e55a25007e0a368386",
-        "https://www.bild.de/unterhaltung/film-kino/pretty-woman-das-wurde-aus-julia-roberts-film-freundin-kit-6b2ad69b690a1123deaaa805",
-        "https://www.bild.de/regional/hamburg/als-die-jugendliche-zu-besuch-war-mutter-soll-tochter-15-mit-70-beil-hieben-getoetet-haben-6b2a526666f4895ef19b893d"
-      ],
-      "dominant_emotion": "excitement",
-      "top_emotions": [
-        {
-          "emotion": "excitement",
-          "count": 6
-        },
-        {
-          "emotion": "admiration",
-          "count": 4
         },
         {
           "emotion": "joy",
@@ -103,36 +37,69 @@
         }
       ]
     },
-    "spiegel": {
-      "source_id": "spiegel",
-      "source": "Spiegel Online",
-      "bias": "left-liberal",
-      "article_count": 80,
+    "tagesschau": {
+      "source_id": "tagesschau",
+      "source": "Tagesschau (ARD)",
+      "bias": "neutral",
+      "article_count": 97,
       "sample_titles": [
-        "Ein Kino ohne Clint Eastwood ist möglich – aber hat es noch einen Sinn?",
-        "Geldanlage: Aktien, Anleihen, Bitcoin – was aus 10.000 Euro wurde",
-        "Kirchensteuer: Mit diesen Ausnahmen reduzieren Sie Ihre Steuerlast",
-        "Clint Eastwood ist tot: Der glorreiche Halunke – Bilder einer Legende"
+        "Nach der Waffenruhe fallen wieder Bomben auf Kiew",
+        "Mutter und zwei Kinder erleiden Kohlenmonoxid-Vergiftung: Gastherme mögliche Ursache?",
+        "Jens Spahn zieht Strafantrag gegen Berliner Rapper Ski Aggu zurück",
+        "Das Verbindende nicht aus den Augen verlieren"
       ],
       "urls": [
-        "https://www.spiegel.de/kultur/ein-kino-ohne-clint-eastwood-ist-moeglich-aber-hat-es-noch-einen-sinn-a-74d44ea9-e9b1-4a03-a8ef-415ef5b60032#ref=rss",
-        "https://www.spiegel.de/wirtschaft/service/geldanlage-aktien-anleihen-bitcoin-was-aus-10-000-euro-wurde-a-9cf405ec-74b3-45e6-b527-87fa5a2ac262#ref=rss",
-        "https://www.spiegel.de/wirtschaft/service/kirchensteuer-mit-diesen-ausnahmen-reduzieren-sie-ihre-steuerlast-a-c852f218-536b-4101-8d03-37b03ce4e217#ref=rss",
-        "https://www.spiegel.de/kultur/kino/clint-eastwood-ist-tot-der-glorreiche-halunke-bilder-einer-legende-a-b3688c1f-705f-4a71-bbb7-a6e0f5fa1469#ref=rss"
+        "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/grosseinsatz-moeglicher-gasaustritt-goeppingen-100.html",
+        "https://www.rbb24.de/panorama/beitrag/2026/12/jens-spahn-ski-aggu-strafantrag-verleumdung-zurueckgezogen.html",
+        "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html"
       ],
-      "dominant_emotion": "admiration",
+      "dominant_emotion": "grief",
       "top_emotions": [
         {
-          "emotion": "admiration",
-          "count": 4
+          "emotion": "grief",
+          "count": 3
         },
         {
-          "emotion": "optimism",
-          "count": 4
+          "emotion": "approval",
+          "count": 3
+        },
+        {
+          "emotion": "confusion",
+          "count": 3
+        }
+      ]
+    },
+    "bild": {
+      "source_id": "bild",
+      "source": "BILD",
+      "bias": "populist-mixed",
+      "article_count": 84,
+      "sample_titles": [
+        "Eine Stunde nach Waffenruhe-Ende - Russen feuern schon wieder Raketen auf Kiew",
+        "Sparkassen-Einbruch Gelsenkirchen - Der Millionencoup",
+        "Linken-Politikerin fordert - Passagiere sollen Abschiebeflug blockieren",
+        "„Das beste Weihnachtsgeschenk aller Zeiten“ - Hilary Swank (52) ist wieder Mama geworden!"
+      ],
+      "urls": [
+        "https://www.bild.de/politik/ausland-und-internationales/eine-stunde-nach-waffenruhe-ende-russen-feuern-schon-wieder-raketen-auf-kiew-6b2ee84da11b8fcd318490ff",
+        "https://www.bild.de/news/sparkassen-einbruch-gelsenkirchen-der-millionencoup-6b2a57b79418357c2b2fcad5",
+        "https://www.bild.de/politik/inland/linken-politikerin-fordert-passagiere-sollen-abschiebeflug-blockieren-6b2f1082a11b8fcd3184919f",
+        "https://www.bild.de/unterhaltung/stars-und-leute/hilary-swank-babyglueck-zu-weihnachten-sie-ist-wieder-mutter-6b2e87485a25007e0a36b37b"
+      ],
+      "dominant_emotion": "excitement",
+      "top_emotions": [
+        {
+          "emotion": "excitement",
+          "count": 8
         },
         {
           "emotion": "amusement",
-          "count": 4
+          "count": 5
+        },
+        {
+          "emotion": "admiration",
+          "count": 5
         }
       ]
     },
@@ -142,29 +109,62 @@
       "bias": "right-conservative",
       "article_count": 78,
       "sample_titles": [
-        "Stromausfälle nach Luftangriffen: Russische Raketen bringen Kiew Feuer und Finsternis",
-        "Verluste bei Chip-Herstellern: KI-Sorgen trüben Stimmung ab der Wall Street",
-        "Einweihung in der Region Kursk: Russland ehrt gefallene Nordkoreaner mit Denkmal",
-        "Weihnachtsklassiker von 1990: Viele Stars aus \"Kevin - Allein zu Haus\" sind bereits tot"
+        "\"Arbeitsmarkt verändert sich\": Wildberger rät wegen KI zu Handwerksberufen",
+        "Fußfessel schlug an: Islamistin soll sich Berliner Weihnachtsmarkt genähert haben",
+        "Neue Angriffe erwartet: Weihnachts-Waffenruhe zwischen Moskau und Kiew endet",
+        "Alles auf Papier: Bei den Archivaren des Bundes wird es eng"
       ],
       "urls": [
-        "https://www.n-tv.de/politik/Russische-Raketen-bringen-Kiew-Feuer-und-Finsternis-id31673693.html",
-        "https://www.n-tv.de/wirtschaft/KI-Sorgen-trueben-Stimmung-ab-der-Wall-Street-id31673660.html",
-        "https://www.n-tv.de/politik/Russland-ehrt-gefallene-Nordkoreaner-mit-Denkmal-id31673528.html",
-        "https://www.n-tv.de/leute/Viele-Stars-aus-Kevin-Allein-zu-Haus-sind-bereits-tot-id31673062.html"
+        "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html",
+        "https://www.n-tv.de/politik/Islamistin-soll-sich-Berliner-Weihnachtsmarkt-genaehert-haben-id31679407.html",
+        "https://www.n-tv.de/politik/Weihnachts-Waffenruhe-zwischen-Moskau-und-Kiew-endet-id31679377.html",
+        "https://www.n-tv.de/panorama/Bei-den-Archivaren-des-Bundes-wird-es-eng-id31630816.html"
       ],
-      "dominant_emotion": "sadness",
+      "dominant_emotion": "confusion",
       "top_emotions": [
         {
-          "emotion": "sadness",
+          "emotion": "confusion",
           "count": 4
         },
         {
+          "emotion": "grief",
+          "count": 4
+        },
+        {
+          "emotion": "annoyance",
+          "count": 3
+        }
+      ]
+    },
+    "spiegel": {
+      "source_id": "spiegel",
+      "source": "Spiegel Online",
+      "bias": "left-liberal",
+      "article_count": 69,
+      "sample_titles": [
+        "Finnland meldet weitere mutmaßliche Verletzung des Luftraums durch Russland",
+        "Familie und Einzelkinder: Warum ich kein zweites Kind will",
+        "Eltern nach der Trennung: Welches Betreuungsmodell passt zu Ihrer Familie?",
+        "Papst Leo prangert in Weihnachtsbotschaft »schwere Verstöße gegen humanitäres Völkerrecht« an"
+      ],
+      "urls": [
+        "https://www.spiegel.de/ausland/finnland-meldet-weitere-mutmassliche-verletzung-des-luftraums-durch-russland-a-b55841a8-d6c7-479b-a125-c9586230212a#ref=rss",
+        "https://www.spiegel.de/familie/familie-und-einzelkinder-warum-ich-kein-zweites-kind-will-a-02f75d56-1574-4055-a1c9-b0126c2d4f94#ref=rss",
+        "https://www.spiegel.de/familie/eltern-nach-der-trennung-welches-betreuungsmodell-passt-zu-ihrer-familie-a-ad3720c5-194a-4c77-b8da-29da1453fcc2#ref=rss",
+        "https://www.spiegel.de/panorama/papst-leo-prangert-in-weihnachtsbotschaft-schwere-verstoesse-gegen-humanitaeres-voelkerrecht-an-a-35b0d384-c551-4346-a337-a0572729edc5#ref=rss"
+      ],
+      "dominant_emotion": "admiration",
+      "top_emotions": [
+        {
           "emotion": "admiration",
+          "count": 5
+        },
+        {
+          "emotion": "optimism",
           "count": 3
         },
         {
-          "emotion": "joy",
+          "emotion": "annoyance",
           "count": 3
         }
       ]
@@ -173,18 +173,18 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 57,
+      "article_count": 66,
       "sample_titles": [
-        "Einschläge, Stromausfall, Dunkelheit – Russland beschießt Kiew mit Raketen kurz vor Waffenruhe",
-        "Kein TikTok, kein Instagram, kein Snapchat – Breiter Zuspruch für Social-Media-Verbot für Kinder",
-        "Deal mit Putin, sonst kein Schutz für die Ukraine – Trumps brutales Ultimatum an Europa",
-        "„Mein Eindruck ist, dass Jesus sehr wohl zu Ulrich Siegmund gegangen wäre“"
+        "„Bleiben Sie in den Schutzräumen“ – Explosionen in Kiew nach Ende der Waffenruhe gemeldet",
+        "„Die Stimmung kippt“ – Deutschlands neue Angst vor der Zukunft",
+        "Islamistische Gefährderin in unmittelbarer Nähe von Weihnachtsmarkt festgenommen",
+        "Akute Lawinengefahr – mehrere Orte nach starkem Schneefall von Außenwelt abgeschnitten"
       ],
       "urls": [
-        "https://www.welt.de/politik/ausland/article6b2affa1690a1123deaaa958/ukraine-krieg-einschlaege-stromausfall-dunkelheit-russland-beschiesst-kiew-mit-raketen-kurz-vor-waffenruhe.html",
-        "https://www.welt.de/politik/deutschland/article6b2b03705a25007e0a368495/smartphone-nutzung-kein-tiktok-kein-instagram-kein-snapchat-breiter-zuspruch-fuer-social-media-verbot-fuer-kinder.html",
-        "https://www.welt.de/politik/ausland/plus6b2a2a60369371d2290f15cb/neue-sicherheitsordnung-deal-mit-putin-sonst-kein-schutz-fuer-die-ukraine-trumps-brutales-ultimatum-an-europa.html",
-        "https://www.welt.de/politik/deutschland/video6b2ab8385d22e006c25df636/sternsinger-meiden-staatskanzlei-mein-eindruck-ist-dass-jesus-sehr-wohl-zu-ulrich-siegmund-gegangen-waere.html"
+        "https://www.welt.de/politik/ausland/article6b2ef0bda11b8fcd3184911b/ukraine-krieg-explosionen-in-kiew-nach-ende-der-waffenruhe-gemeldet.html",
+        "https://www.welt.de/wirtschaft/plus6b1bc29f045f645ee4f60b17/die-stimmung-kippt-deutschlands-neue-angst-vor-der-zukunft.html",
+        "https://www.welt.de/politik/deutschland/article6b2ed0bd5a25007e0a36b6c1/berlin-islamistische-gefaehrderin-in-unmittelbarer-naehe-von-weihnachtsmarkt-festgenommen.html",
+        "https://www.welt.de/vermischtes/article6b2edb6da11b8fcd318490d3/oesterreich-akute-lawinengefahr-mehrere-orte-nach-starkem-schneefall-von-aussenwelt-abgeschnitten.html"
       ],
       "dominant_emotion": "admiration",
       "top_emotions": [
@@ -193,11 +193,11 @@
           "count": 3
         },
         {
-          "emotion": "realization",
+          "emotion": "optimism",
           "count": 2
         },
         {
-          "emotion": "curiosity",
+          "emotion": "excitement",
           "count": 2
         }
       ]
@@ -206,98 +206,32 @@
       "source_id": "stern",
       "source": "Stern",
       "bias": "left-liberal",
-      "article_count": 53,
+      "article_count": 54,
       "sample_titles": [
-        "Cyberkriminalität: Hacker erbeuten Daten von 35.000 Journalisten in Frankreich",
-        "Handball-Bundesliga: Kiels Handballer feiern klaren Heimsieg zum Jahresausklang",
-        "Basketball-Eurocup: Starke Seawolves verpassen Überraschung",
-        "„Immer noch eine Familie“: Wayne und Annemarie Carpendale holen Christbaum gemeinsam"
+        "Familienplanung: Ricarda Lang: Mehr Unterstützung für Kinderwunschbehandlung",
+        "Die Lage im Überblick: Neue Angriffe in der Ukraine kurz nach Ende der Waffenruhe",
+        "Sitz hält Aufprall nicht stand: Vierjähriges Kind bei Autounfall schwer verletzt",
+        "Video mit Ski Aggu: Jens Spahn geht nicht weiter gegen Äußerungen von Rapper vor"
       ],
       "urls": [
-        "https://www.stern.de/politik/ausland/hackerangriff--daten-von-35-000-journalisten-in-frankreich-erbeutet-38736464.html",
-        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/handball-bundesliga--kiels-handballer-feiern-klaren-heimsieg-zum-jahresausklang-38736328.html",
-        "https://www.stern.de/gesellschaft/regional/mecklenburg-vorpommern/basketball-eurocup--starke-seawolves-verpassen-ueberraschung-38736320.html",
-        "https://www.stern.de/gesellschaft/regional/bayern/-immer-noch-eine-familie---wayne-und-annemarie-carpendale-holen-christbaum-gemeinsam-38736102.html"
+        "https://www.stern.de/politik/deutschland/familienplanung--ricarda-lang--mehr-unterstuetzung-fuer-kinderwunschbehandlung-38744764.html",
+        "https://www.stern.de/politik/ausland/die-lage-im-ueberblick--neue-angriffe-in-der-ukraine-kurz-nach-ende-der-waffenruhe-38744614.html",
+        "https://www.stern.de/gesellschaft/regional/mecklenburg-vorpommern/sitz-haelt-aufprall-nicht-stand--vierjaehriges-kind-bei-autounfall-schwer-verletzt-38744840.html",
+        "https://www.stern.de/lifestyle/video-mit-ski-aggu--jens-spahn-geht-nicht-weiter-gegen-aeusserungen-von-rapper-vor-38744396.html"
       ],
-      "dominant_emotion": "confusion",
+      "dominant_emotion": "sadness",
       "top_emotions": [
         {
-          "emotion": "confusion",
-          "count": 3
-        },
-        {
-          "emotion": "optimism",
-          "count": 3
-        },
-        {
-          "emotion": "annoyance",
-          "count": 2
-        }
-      ]
-    },
-    "handelsblatt": {
-      "source_id": "handelsblatt",
-      "source": "Handelsblatt",
-      "bias": "economic-liberal",
-      "article_count": 39,
-      "sample_titles": [
-        "Interview: UBS-Strategin Sonja Laud: „Wir erleben gerade einen Realitätscheck“",
-        "Märkte Insight: Zwei Trends, die das kommende Börsenjahr prägen werden",
-        "Cyber-Kriminalität: „d-you“-App vor dem Start: Hackerangriffe auf digitale Brieftasche des Bundes erwartet",
-        "Gastkommentar: Sozialer Aufstieg darf nicht länger ein Familienprojekt sein"
-      ],
-      "urls": [
-        "https://www.handelsblatt.com/finanzen/maerkte/aktien-wir-erleben-gerade-einen-realitaetscheck/100276478.html",
-        "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktienmarkt-zwei-trends-die-das-kommende-boersenjahr-praegen-werden/100279072.html",
-        "https://www.handelsblatt.com/politik/deutschland/d-you-app-cyberattacken-auf-digitale-brieftasche-des-bundes-erwartet/100279769.html",
-        "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-sozialer-aufstieg-darf-nicht-laenger-ein-familienprojekt-sein/100277070.html"
-      ],
-      "dominant_emotion": "admiration",
-      "top_emotions": [
-        {
-          "emotion": "admiration",
-          "count": 2
-        },
-        {
-          "emotion": "curiosity",
-          "count": 1
-        },
-        {
-          "emotion": "desire",
-          "count": 1
-        }
-      ]
-    },
-    "zdf": {
-      "source_id": "zdf",
-      "source": "ZDF heute",
-      "bias": "neutral",
-      "article_count": 32,
-      "sample_titles": [
-        "Mittelalter - Verbotene Begierde",
-        "2,9 Milliarden Euro bei Weihnachts-Tombola verlost",
-        "Wirbel um Merz' Absage und ein \"Weihnachtswunder\"",
-        "Wenn Strom nicht dort ankommt, wo er gebraucht wird"
-      ],
-      "urls": [
-        "https://www.zdf.de/video/dokus/zdfinfo-geschichte-der-liebe-100/zdfinfo-geschichte-der-liebe-mittelalter-verbotene-begierde-100",
-        "https://www.zdfheute.de/video/panorama-weihnachtslotterie-el-gordo-spanien-video-100.html",
-        "https://www.zdfheute.de/briefing/merz-afd-verbot-zdfheute-update-100.html",
-        "https://www.zdfheute.de/wirtschaft/strom-mangel-energie-windkraft-batteriespeicher-rechenzentrum-100.html"
-      ],
-      "dominant_emotion": "curiosity",
-      "top_emotions": [
-        {
-          "emotion": "curiosity",
-          "count": 3
-        },
-        {
-          "emotion": "optimism",
-          "count": 3
+          "emotion": "sadness",
+          "count": 4
         },
         {
           "emotion": "confusion",
-          "count": 2
+          "count": 4
+        },
+        {
+          "emotion": "fear",
+          "count": 3
         }
       ]
     },
@@ -305,31 +239,31 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 28,
+      "article_count": 36,
       "sample_titles": [
-        "Soziale Medien: Vier von fünf Erwachsenen unterstützen Social-Media-Verbot für Kinder",
-        "Hackerangriff: Persönliche Daten tausender französischer Journalisten gestohlen",
-        "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
-        "Kinojahr 2026: Das sind die besten Filme des Jahres"
+        "Geldanlage in Krisenzeiten: Die nächste Krise kommt gewiss. So wappnen Sie Ihre Finanzen dafür",
+        "»Dune: Part Three«: Der falsche Messias",
+        "Jens Spahn: Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
+        "Kohlenmonoxid-Austritt: Vergiftet wegen Gastherme im Bad? Mutter und Kinder verletzt"
       ],
       "urls": [
-        "https://www.zeit.de/digital/internet/2026-12/social-media-verbot-kinder-iw-umfrage",
-        "https://www.zeit.de/feuilleton/2026-12/hackerangriff-journalisten-frankreich-ccijp-datenbank",
-        "https://www.zeit.de/digital/2026-12/ki-agenten-anthropic-metr-model-4-bericht",
-        "https://www.zeit.de/feuilleton/film/2026-12/beste-filme-2026-kino-jahresrueckblick-top-kino"
+        "https://www.zeit.de/wirtschaft/2026-12/geldanlage-klimakriese-kriege-kuenstliche-intelligenz-finanzen-unsicherheit",
+        "https://www.zeit.de/2026/56/dune-part-three-premiere-china-absage-dalai-lama-jacqueline-west",
+        "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/jens-spahn-ski-aggu-strafantrag-zurueckgezogen",
+        "https://www.zeit.de/news/2026-12/25/vergiftet-wegen-gastherme-im-bad-mutter-und-kinder-verletzt"
       ],
-      "dominant_emotion": "confusion",
+      "dominant_emotion": "annoyance",
       "top_emotions": [
         {
-          "emotion": "confusion",
-          "count": 3
-        },
-        {
-          "emotion": "admiration",
+          "emotion": "annoyance",
           "count": 2
         },
         {
-          "emotion": "annoyance",
+          "emotion": "curiosity",
+          "count": 2
+        },
+        {
+          "emotion": "confusion",
           "count": 2
         }
       ]
@@ -338,31 +272,130 @@
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 27,
+      "article_count": 35,
       "sample_titles": [
-        "Brüssel sieht Schikane aus Washington: USA wollen Europa Handel mit China verbieten",
-        "Angriffe auf Großstadt in Sudan: Kinderleichen auf dem Fußballplatz",
-        "Am Flughafen München festgesetzt: Bundespolizei sperrt Vierjährige ein",
-        "Abgaben für Spotify und Google: Italien bittet Big Tech zur Kasse"
+        "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
+        "Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI",
+        "Ricarda Langs Rückkehr in die Kirche: Glaube schützt vor Faschismus nicht",
+        "Kinderbuch über Obdachlosigkeit: Am Rande der Gesellschaft"
       ],
       "urls": [
-        "https://taz.de/Bruessel-sieht-Schikane-aus-Washington/!6240560/",
-        "https://taz.de/Angriffe-auf-Grossstadt-in-Sudan/!6240628/",
-        "https://taz.de/Am-Flughafen-Muenchen-festgesetzt/!6240296/",
-        "https://taz.de/Abgaben-fuer-Spotify-und-Google/!6240693/"
+        "https://taz.de/Stadtgespraech-aus-Haernoesand/!6235299/",
+        "https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/",
+        "https://taz.de/Ricarda-Langs-Rueckkehr-in-die-Kirche/!6235329/",
+        "https://taz.de/Kinderbuch-ueber-Obdachlosigkeit/!6240543/"
       ],
-      "dominant_emotion": "curiosity",
+      "dominant_emotion": "annoyance",
       "top_emotions": [
+        {
+          "emotion": "annoyance",
+          "count": 4
+        },
         {
           "emotion": "curiosity",
           "count": 4
         },
         {
           "emotion": "grief",
+          "count": 3
+        }
+      ]
+    },
+    "zdf": {
+      "source_id": "zdf",
+      "source": "ZDF heute",
+      "bias": "neutral",
+      "article_count": 31,
+      "sample_titles": [
+        "Weihnachts-Waffenruhe in der Ukraine beendet",
+        "KI-Agenten: Diese drei Wirtschaftsbranchen profitieren",
+        "US-Präsident Trump telefoniert an Heiligabend mit Kindern",
+        "Studie: KI-Chatbots knicken bei medizinischen Notfällen ein"
+      ],
+      "urls": [
+        "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+        "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+        "https://www.zdfheute.de/video/trump-weihnachten-anrufe-100.html",
+        "https://www.zdfheute.de/wissen/ki-notfaelle-schwaechelt-100.html"
+      ],
+      "dominant_emotion": "curiosity",
+      "top_emotions": [
+        {
+          "emotion": "curiosity",
+          "count": 3
+        },
+        {
+          "emotion": "confusion",
+          "count": 3
+        },
+        {
+          "emotion": "optimism",
+          "count": 2
+        }
+      ]
+    },
+    "sz": {
+      "source_id": "sz",
+      "source": "Süddeutsche Zeitung",
+      "bias": "left-liberal",
+      "article_count": 30,
+      "sample_titles": [
+        "Krieg in der Ukraine: Weihnachts-Waffenruhe endet – Kiew wieder unter Beschuss",
+        "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
+        "Karin Hanczewski: „Ich hatte immer Sehnsucht nach etwas Großem“",
+        "Kirche: Papst prangert Leid der Kinder in Ukraine, Gaza und Sudan an"
+      ],
+      "urls": [
+        "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-waffenruhe-ende-weihnachten-kiew-russland-beschuss-li.3597521",
+        "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
+        "https://www.sueddeutsche.de/leben/karin-hanczewski-tatort-interview-li.3574790",
+        "https://www.sueddeutsche.de/politik/papst-leo-urbi-et-orbi-weihnachtssegen-vatikan-ukraine-gaza-sudan-li.3601193"
+      ],
+      "dominant_emotion": "desire",
+      "top_emotions": [
+        {
+          "emotion": "desire",
+          "count": 2
+        },
+        {
+          "emotion": "pride",
+          "count": 2
+        },
+        {
+          "emotion": "sadness",
+          "count": 2
+        }
+      ]
+    },
+    "handelsblatt": {
+      "source_id": "handelsblatt",
+      "source": "Handelsblatt",
+      "bias": "economic-liberal",
+      "article_count": 30,
+      "sample_titles": [
+        "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
+        "Künstliche Intelligenz: Trotz hoher Ausgaben kaum Gewinne? Warum KI-Effekte oft verpuffen",
+        "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+        "Arbeiten: Immer mit der Ruhe! Warum Langsamkeit für uns wieder wichtiger wird"
+      ],
+      "urls": [
+        "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
+        "https://www.handelsblatt.com/unternehmen/management/deutschland-warum-ki-effekte-in-unternehmen-oft-verpuffen/100273703.html",
+        "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+        "https://www.handelsblatt.com/karriere/karriere-warum-im-ki-zeitalter-die-langsamkeit-das-tempo-schlaegt/100277934.html"
+      ],
+      "dominant_emotion": "disappointment",
+      "top_emotions": [
+        {
+          "emotion": "disappointment",
           "count": 1
         },
         {
-          "emotion": "desire",
+          "emotion": "annoyance",
+          "count": 1
+        },
+        {
+          "emotion": "admiration",
           "count": 1
         }
       ]
@@ -371,98 +404,32 @@
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 25,
+      "article_count": 28,
       "sample_titles": [
-        "IT-Sicherheit war bisher Nebensache. Das rächt sich mit KI. Es ist Zeit für ein radikales Umdenken",
-        "Russland rehabilitiert seine Schlächter",
-        "Vorweihnachtlicher Knall bei der Zürcher Kantonalbank: Die erfolgreiche Leiterin des Private Banking tritt per sofort zurück",
-        "Der Rückzug des Vorstands markiert die endgültige Kapitulation der Commerzbank"
+        "SERIE - Dieses Münchner Unternehmen revolutioniert mit KI die Arbeitswelt – und jetzt auch die Polizei",
+        "Kindergeld, Altersvorsorge, Mindestlohn, digitale Brieftasche: Das ändert sich 2027 in Deutschland",
+        "S-400 gegen F-35: warum der türkische Verzicht das strategische Kalkül von Athen bis Peking verändert",
+        "Seit zweitausend Jahrentaumelt die katholische Kirchevon Krise zu Krise.Und aus jeder geht sie gestärkt hervor"
       ],
       "urls": [
-        "https://www.nzz.ch/pro/it-sicherheit-war-bisher-nebensache-das-raecht-sich-mit-ki-es-ist-zeit-fuer-ein-radikales-umdenken-ld.10098460",
-        "https://www.nzz.ch/international/russland-rehabilitiert-seine-schlaechter-ld.10096429",
-        "https://www.nzz.ch/wirtschaft/vorweihnachtlicher-knall-bei-der-zuercher-kantonalbank-die-erfolgreiche-leiterin-des-private-banking-tritt-per-sofort-zurueck-ld.10099445",
-        "https://www.nzz.ch/wirtschaft/der-rueckzug-des-vorstands-markiert-die-endgueltige-kapitulation-der-commerzbank-ld.10099446"
+        "https://www.nzz.ch/wirtschaft/dieses-muenchner-unternehmen-revolutioniert-mit-ki-die-arbeitswelt-und-jetzt-auch-die-polizei-ld.10086546",
+        "https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310",
+        "https://www.nzz.ch/pro/tuerkei-verzichtet-auf-s-400-und-soll-dafuer-wieder-f-35-erhalten-ld.10099835",
+        "https://www.nzz.ch/feuilleton/seit-zweitausend-jahrentaumelt-die-katholische-kirchevon-krise-zu-kriseund-aus-jeder-geht-sie-gestaerkt-hervor-ld.10077255"
       ],
       "dominant_emotion": "admiration",
       "top_emotions": [
         {
           "emotion": "admiration",
-          "count": 3
+          "count": 4
+        },
+        {
+          "emotion": "excitement",
+          "count": 2
         },
         {
           "emotion": "fear",
-          "count": 1
-        },
-        {
-          "emotion": "sadness",
-          "count": 1
-        }
-      ]
-    },
-    "cicero": {
-      "source_id": "cicero",
-      "source": "Cicero",
-      "bias": "conservative-liberal",
-      "article_count": 24,
-      "sample_titles": [
-        "Behördenwirrwarr in NRW - „Der größte Abschiebeskandal der BRD“",
-        "Kein AfD-Verbot, aber Vorwurf der „ethnischen Säuberungen“ - Merz schadet mit einer maßlosen Vokabel nicht nur sich selbst",
-        "Eskalationsgefahr in Kaliningrad - „Irgendwann kann ein Funke überspringen“",
-        "Brief an das Christkind - Mein politischer Wunschzettel 2026"
-      ],
-      "urls": [
-        "https://www.cicero.de/innenpolitik/behordenwirrwarr-in-nrw-der-grosste-abschiebeskandal-der-brd",
-        "https://www.cicero.de/innenpolitik/kein-afd-verbot-aber-vorwurf-der-ethnische-sauberungen-merz-schadet-mit-einer-masslosen-vokabel-nicht-nur-sich-selbst",
-        "https://www.cicero.de/aussenpolitik/eskalationsgefahr-in-kaliningrad-irgendwann-kann-ein-funke-uberspringen",
-        "https://www.cicero.de/innenpolitik/brief-an-das-christkind-mein-politischer-wunschzettel-2026"
-      ],
-      "dominant_emotion": "love",
-      "top_emotions": [
-        {
-          "emotion": "love",
-          "count": 5
-        },
-        {
-          "emotion": "amusement",
-          "count": 3
-        },
-        {
-          "emotion": "approval",
-          "count": 1
-        }
-      ]
-    },
-    "sz": {
-      "source_id": "sz",
-      "source": "Süddeutsche Zeitung",
-      "bias": "left-liberal",
-      "article_count": 23,
-      "sample_titles": [
-        "Krieg in der Ukraine: Ballistische Raketen tauchen Kiew in Finsternis",
-        "Newsblog zu KI: Nvidia-Chef Huang legt Plan zur Nachfolge vor",
-        "Deutscher Alltag: Stille Tage ohne Selbstoptimierung",
-        "Elternkolumne „Die Erziehungsberechtigten“: Unc geht steil"
-      ],
-      "urls": [
-        "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-unicef-foto-des-jahres-roman-gaelle-girbes-raketen-li.3597521",
-        "https://www.sueddeutsche.de/politik/ki-newsblog-nvidia-huang-nachfolge-uebergangsteam-li.3593860",
-        "https://www.sueddeutsche.de/leben/weihnachten-geschenkelisten-kommentar-selbstoptimierung-kinder-li.3599453",
-        "https://www.sueddeutsche.de/leben/elternkolumne-erziehung-familie-kinder-peinlichkeit-li.3596092"
-      ],
-      "dominant_emotion": "admiration",
-      "top_emotions": [
-        {
-          "emotion": "admiration",
           "count": 2
-        },
-        {
-          "emotion": "optimism",
-          "count": 2
-        },
-        {
-          "emotion": "realization",
-          "count": 1
         }
       ]
     },
@@ -470,18 +437,18 @@
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 22,
+      "article_count": 20,
       "sample_titles": [
-        "Merz’ Verbots-Gänseblümchen: Verbieten, nicht verbieten, verbieten … – TE-Wecker am 23. Dezember 2026",
-        "Was haben die Römer je für uns getan?",
-        "Das große Missverständnis bei künstlicher Intelligenz",
-        "Selfie-Diplomatie statt Staatsräson: Giorgia Meloni auf Brüsseler Kurs?"
+        "Steinmeiers letzte Weihnachtsansprache ist die erste von Ilse Aigner",
+        "NRW-Wirtschaftsministerium: Vorwürfe über Beförderungen nach grünem Parteibuch",
+        "Christentum in Europa: Die Kirchen lassen sich abschaffen",
+        "Ein Loblied auf das weihnachtliche Geburtstagskind"
       ],
       "urls": [
-        "https://www.tichyseinblick.de/podcast/wecker-am-23-dezember-2026/",
-        "https://www.tichyseinblick.de/kolumnen/stephans-spitzen/was-haben-roemer-fuer-uns-getan/",
-        "https://www.tichyseinblick.de/kolumnen/neue-wege/kuenstliche-intelligenz-2/",
-        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/selfie-statt-staatsraison-giorgia-meloni-bruessel/"
+        "https://www.tichyseinblick.de/meinungen/weihnachtsansprache-steinmeier-aigner/",
+        "https://www.tichyseinblick.de/daili-es-sentials/nrw-neubaur-mobbing-vorwuerfe-parteibuch/",
+        "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/christentum-europa-kirchen-lassen-sich-abschaffen/",
+        "https://www.tichyseinblick.de/kolumnen/vorwort-zum-sonntag/ein-loblied-auf-das-weihnachtliche-geburtstagskind/"
       ],
       "dominant_emotion": "curiosity",
       "top_emotions": [
@@ -490,11 +457,44 @@
           "count": 2
         },
         {
-          "emotion": "approval",
+          "emotion": "sadness",
+          "count": 1
+        },
+        {
+          "emotion": "gratitude",
+          "count": 1
+        }
+      ]
+    },
+    "cicero": {
+      "source_id": "cicero",
+      "source": "Cicero",
+      "bias": "conservative-liberal",
+      "article_count": 19,
+      "sample_titles": [
+        "Bürgerliche Mitte regelt - Die stille Rückeroberung des deutschen Protestantismus",
+        "Meistgelesene Artikel 2026: Juni - Die CDU im Stockholm-Syndrom",
+        "Filippo Tommaso Marinetti - Ein zerschlagenes Ei macht noch kein Omelett",
+        "Mathias Brodkorb, Kristina Schröder und Alexander Marguier im Cicero-Jahresrückblick - „Ein staatliches Pflegeheim für jede Lebensäußerung“"
+      ],
+      "urls": [
+        "https://www.cicero.de/kultur/burgerliche-mitte-regelt-die-stille-ruckeroberung-des-deutschen-protestantismus",
+        "https://www.cicero.de/innenpolitik/meistgelesene-artikel-2026-juni-die-cdu-im-stockholm-syndrom",
+        "https://www.cicero.de/kultur/filippo-tommaso-marinetti-ein-zerschlagenes-ei-macht-noch-kein-omelett",
+        "https://www.cicero.de/innenpolitik/mathias-brodkorb-kristina-schroeder-alexander-marguier-jahresrueckblick-podcast"
+      ],
+      "dominant_emotion": "love",
+      "top_emotions": [
+        {
+          "emotion": "love",
+          "count": 9
+        },
+        {
+          "emotion": "amusement",
           "count": 2
         },
         {
-          "emotion": "optimism",
+          "emotion": "disgust",
           "count": 1
         }
       ]
@@ -503,31 +503,31 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 12,
+      "article_count": 13,
       "sample_titles": [
-        "„Ich habe nicht gesagt, dass wir alle Hilfe einstellen werden“ – Le Pen macht Ukraine-Rückzieher",
-        "Siegmund lacht im Politikerranking schon von Platz sechs",
-        "Berliner Bischof warnt vor Christenverfolgung in der Hauptstadt",
-        "Trump will ganz genau wissen, wer Europas Abschiebungen blockiert"
+        "O Tannenbaum",
+        "„Was ist ein Geschenk?“",
+        "Nein, Jesus war kein Asylbewerber",
+        "Die wirren Weihnachtsgrüße der Politiker"
       ],
       "urls": [
-        "https://jungefreiheit.de/ausland/ich-habe-nicht-gesagt-dass-wir-alle-hilfe-einstellen-werden-le-pen-macht-ukraine-rueckzieher.html",
-        "https://jungefreiheit.de/deutschland/siegmund-lacht-im-politikerranking-schon-von-platz-sechs.html",
-        "https://jungefreiheit.de/deutschland/bischof-warnt-vor-christenverfolgung-in-der-hauptstadt.html",
-        "https://jungefreiheit.de/ausland/trump-will-ganz-genau-wissen-wer-europas-abschiebungen-blockiert.html"
+        "https://jungefreiheit.de/kultur/o-tannenbaum.html",
+        "https://jungefreiheit.de/kultur/was-ist-ein-geschenk.html",
+        "https://jungefreiheit.de/kultur/nein-jesus-war-naemlich-kein-asylbewerber.html",
+        "https://jungefreiheit.de/deutschland/die-wirren-weihnachtsgruesse-der-politiker.html"
       ],
-      "dominant_emotion": "anger",
+      "dominant_emotion": "surprise",
       "top_emotions": [
+        {
+          "emotion": "surprise",
+          "count": 1
+        },
         {
           "emotion": "anger",
           "count": 1
         },
         {
           "emotion": "disapproval",
-          "count": 1
-        },
-        {
-          "emotion": "curiosity",
           "count": 1
         }
       ]
@@ -536,18 +536,18 @@
       "source_id": "dw",
       "source": "Deutsche Welle",
       "bias": "neutral",
-      "article_count": 5,
+      "article_count": 7,
       "sample_titles": [
-        "Australien: Keine staatlichen Akteure hinter Cyberangriffen",
-        "News kompakt: UN finden Guterres-Nachfolgerin auf Zeit",
-        "China sagt \"Dune\"-Premiere wegen Dalai-Lama-Bezugs ab",
-        "Australien meldet Hackerangriff auf Innenministerium"
+        "Papst beklagt an Weihnachten Kriege und Risiken der Technik",
+        "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+        "USA und China verlängern Pause im Zollstreit um sechs Monate",
+        "Serbiens Studenten benennen Ex-Banker als Regierungschef"
       ],
       "urls": [
-        "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/china-sagt-dune-premiere-wegen-dalai-lama-bezugs-ab/a-80269351?maca=de-rss-de-news-1089-xml-mrss",
-        "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-news-1089-xml-mrss"
+        "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-news-1089-xml-mrss",
+        "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-news-1089-xml-mrss"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -561,38 +561,51 @@
       "source_id": "achgut",
       "source": "Achse des Guten",
       "bias": "far-right",
-      "article_count": 2,
+      "article_count": 4,
       "sample_titles": [
-        "Separatisten-Prozess: Das Schrumpfen der Anklage",
-        "Ausgestoßene der Woche: Bückbürger kicken Poschardt"
+        "Ausgestoßene der Woche: Eiseskälte im „Sonnenschein“",
+        "Unsere Wurzelkrippe im Allgäu",
+        "Zur Christmette: Erlöse uns von den Moralpredigern",
+        "Separatisten-Prozess: Das Schrumpfen der Anklage"
       ],
       "urls": [
-        "https://www.achgut.com/artikel/separatisten_prozess_das_schrumpfen_der_anklage",
-        "https://www.achgut.com/artikel/ausgestossene_der_woche_2026_12_18"
+        "https://www.achgut.com/artikel/ausgestossene_der_woche_2026_12_25_eiseskaelte_im_sonnenschein",
+        "https://www.achgut.com/artikel/unsere_wurzelkrippe_im_allgaeu",
+        "https://www.achgut.com/artikel/zur_christmette_erloese_uns_von_den_moralpredigern",
+        "https://www.achgut.com/artikel/separatisten_prozess_das_schrumpfen_der_anklage"
       ],
-      "dominant_emotion": "neutral",
-      "top_emotions": []
+      "dominant_emotion": "sadness",
+      "top_emotions": [
+        {
+          "emotion": "sadness",
+          "count": 1
+        },
+        {
+          "emotion": "admiration",
+          "count": 1
+        }
+      ]
     }
   },
   "bias_distribution": {
-    "far-right": 36,
-    "populist-mixed": 87,
-    "right-conservative": 135,
+    "populist-mixed": 84,
+    "right-conservative": 144,
     "conservative-liberal": 146,
-    "left-liberal": 184,
-    "neutral": 146,
-    "economic-liberal": 39,
-    "left": 27
+    "left-liberal": 189,
+    "neutral": 135,
+    "far-right": 37,
+    "economic-liberal": 30,
+    "left": 35
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im deutschen Mediendiskurs wird trotz unterschiedlicher politischer Ausrichtung einheitlich betont, dass die fortschreitende Digitalisierung und der Einsatz von Künstlicher Intelligenz erhebliche Sicherheitsrisiken mit sich bringen und deshalb ein stärkeres regulatorisches Eingreifen – etwa durch den EU‑AI‑Act oder nationale Datenschutz‑ und Cybersicherheitsmaßnahmen – notwendig ist, um sowohl die digitale Souveränität als auch den Schutz kritischer Infrastrukturen zu gewährleisten. Gleichzeitig kritisieren Medien aus allen Lagern den überhöhten Hype um KI, fordern eine realistische Bewertung der wirtschaftlichen Chancen und warnen vor möglichen negativen Folgen für den Arbeitsmarkt, wobei sie zugleich den Ausbau von Breitband‑ und Bildungsinfrastrukturen als zentrale Voraussetzung für eine wettbewerbsfähige digitale Zukunft hervorheben.",
-      "controversial_points": "Der Staat fordert Regulierung, während die Wirtschaft auf Innovationsfreiheit pocht. Datenschutzverbände betonen Bürgerrechte, Unternehmen kritisieren Kosten und Wettbewerbsnachteil. Die Union will schnellen Breitbandausbau, die Linke fordert öffentliche Finanzierung und soziale Teilhabe. Der EU AI Act spaltet Befürworter von Risikomanagement und von globaler Wettbewerbsfähigkeit."
+      "shared_perspectives": "Alle deutschen Medien betonen, dass ein flächendeckender Breitbandausbau und der Ausbau von Rechenkapazitäten als zentrale Voraussetzung für die Wettbewerbsfähigkeit der deutschen Wirtschaft und Verwaltung gelten. Gleichzeitig wird in nahezu allen Beiträgen die Notwendigkeit einer klaren regulatorischen Rahmen­politik, insbesondere durch den EU‑AI‑Act, hervorgehoben, um Innovation zu fördern und gleichzeitig Datenschutz sowie Cybersicherheit zu gewährleisten. Ein weiteres gemeinsames Motiv ist die Forderung nach umfassenden Qualifizierungs‑ und Weiterbildungsprogrammen, weil KI und Automatisierung laut den Analysen den Fachkräftemangel verschärfen und den Arbeitsmarkt grundlegend verändern werden.",
+      "controversial_points": "Der Staat fordert Regulierung, während die Industrie auf Innovationsfreiheit pocht. Datenschützer betonen Bürgerrechte, Unternehmen betonen Wettbewerbsfähigkeit und globale Führungsanspruch. Gewerkschaften warnen vor Jobverlust durch Automatisierung, während Parteien die Qualifizierungschancen hervorheben. Der EU AI Act erzeugt Spannungen zwischen nationaler Souveränität und europäischer Harmonisierung."
     },
     "en": {
-      "shared_perspectives": "German media across the spectrum agree that the rapid rollout of AI and digital services is exposing critical gaps in cybersecurity and data protection, prompting calls for a decisive regulatory overhaul such as a stronger EU AI Act and stricter safeguards for children’s use of social platforms. At the same time, there is a shared recognition that Germany’s economic competitiveness depends on accelerating broadband expansion, digital education and upskilling programmes to mitigate the employment impact of automation. Finally, most outlets, from conservative to left‑liberal, stress that the current hype around large language models must be balanced with realistic assessments of their limitations and potential societal risks.",
-      "controversial_points": "The far‑right frames AI as a cultural threat and calls for bans, while liberal parties push rapid adoption."
+      "shared_perspectives": "Synthesis not available.",
+      "controversial_points": "German media clash over AI regulation versus rapid innovation. Data protection advocates fear privacy loss while industry demands fewer restrictions. Labor unions warn automation will erode jobs, governments stress upskilling programs. Federal ministries argue for national digital sovereignty, EU officials push a harmonized AI Act. Regional broadband gaps expose a divide between prosperous states and lagging rural areas."
     }
   },
-  "cached_at": "2026-12-23T11:40:19.268582"
+  "cached_at": "2026-12-26T11:21:31.784023"
 }

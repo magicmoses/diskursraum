@@ -8,18 +8,18 @@
       "source_id": "tagesschau",
       "source": "Tagesschau (ARD)",
       "bias": "neutral",
-      "article_count": 159,
+      "article_count": 155,
       "sample_titles": [
-        "Bremer Beschäftigte von Thermo Fisher streiken weiter",
-        "Zeichen auf Arbeitskampf: IG Metall kündigt Warnstreiks bei VW an",
-        "IG Metall will Warnstreiks ab Jahresanfang",
-        "Charité und Verdi einigen auf Entlastungsvertrag"
+        "\"Grandma-Hobbys\" - Warum altmodische Freizeitbeschäftigungen bei der Gen Z wieder so beliebt sind",
+        "Weniger Homeoffice bei Mercedes: Warum die neue Regel umstritten ist",
+        "Höherer Mindestlohn: Wer in NRW ab Januar mehr Geld bekommt",
+        "Bremer Beschäftigte von Thermo Fisher streiken weiter"
       ],
       "urls": [
-        "https://www.butenunbinnen.de/nachrichten/thermo-fisher-streik-bremen-106.html",
-        "https://www.ndr.de/nachrichten/niedersachsen/braunschweig_harz_goettingen/zeichen-auf-arbeitskampf-ig-metall-kuendigt-warnstreiks-bei-vw-an,warnstreiks-262.html",
-        "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
-        "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-charite-verdi-tarifvertrag-entlastung-einigung-personal.html"
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/grandma-hobbys-100.html",
+        "https://www.swr.de/swraktuell/baden-wuerttemberg/homeoffice-mercedes-100.html",
+        "https://www1.wdr.de/wirtschaft/mindestlohn-2027-wie-hoch-erhoehung-100.html",
+        "https://www.butenunbinnen.de/nachrichten/thermo-fisher-streik-bremen-106.html"
       ],
       "dominant_emotion": "desire",
       "top_emotions": [
@@ -32,8 +32,8 @@
           "count": 5
         },
         {
-          "emotion": "curiosity",
-          "count": 4
+          "emotion": "excitement",
+          "count": 3
         }
       ]
     },
@@ -41,21 +41,25 @@
       "source_id": "faz",
       "source": "FAZ",
       "bias": "conservative-liberal",
-      "article_count": 87,
+      "article_count": 89,
       "sample_titles": [
-        "Warnstreiks: VW-Beschäftigte sollen im Januar die Arbeit niederlegen",
-        "Koalitionsklima: CDU: Ohne Arbeitsmarktreform keine schärfere Reichensteuer",
-        "Automobilkrise: Warum der Mercedes-Deal den Industriestandort nicht rettet",
-        "DGB-Chefin: Fahimi: Hohe Arbeitskosten kein Grund für Wirtschaftsschwäche"
+        "Neuorientierung im Job: Schaulaufen für den Jobwechsel",
+        "Beratung für Mittelstand: Warum ein KI-Berater Fachkräfte in Ghana anheuert",
+        "Kolumne „Mein Urteil“: Darf ich meinen ganzen Jahresurlaub am Stück nehmen?",
+        "Automatisierungstechnologie: Warum wir Roboter aus Italien brauchen"
       ],
       "urls": [
-        "https://www.faz.net/aktuell/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-ab-januar-zu-warnstreiks-auf-201795043.html",
-        "https://www.faz.net/aktuell/wirtschaft/hubertus-heil-bremst-bei-arbeitsmarktreform-cdu-blockiert-reichensteuer-201795954.html",
-        "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/mercedes-einigung-warum-der-deal-den-industriestandort-deutschland-nicht-rettet-201781768.html",
-        "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/yasmin-fahimi-hohe-arbeitskosten-kein-grund-fuer-wirtschaftsschwaeche-accg-201791420.html"
+        "https://www.faz.net/aktuell/karriere-hochschule/schaulaufen-fuer-den-jobwechsel-accg-201761530.html",
+        "https://www.faz.net/premium/weltwirtschaft/weltwissen/frankfurter-ki-berater-findet-in-ghana-die-it-talente-die-er-in-europa-nicht-mehr-bekommt-accg-201784549.html",
+        "https://www.faz.net/aktuell/karriere-hochschule/mein-urteil/darf-ich-meinen-jahresurlaub-laut-arbeitsrecht-am-stueck-nehmen-accg-201776040.html",
+        "https://www.faz.net/aktuell/wirtschaft/robotik-aus-pisa-warum-italien-fuer-europa-im-wettbewerb-mit-usa-und-china-zaehlt-accg-201743068.html"
       ],
-      "dominant_emotion": "optimism",
+      "dominant_emotion": "annoyance",
       "top_emotions": [
+        {
+          "emotion": "annoyance",
+          "count": 5
+        },
         {
           "emotion": "optimism",
           "count": 5
@@ -63,10 +67,6 @@
         {
           "emotion": "anger",
           "count": 5
-        },
-        {
-          "emotion": "annoyance",
-          "count": 4
         }
       ]
     },
@@ -74,7 +74,7 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 81,
+      "article_count": 78,
       "sample_titles": [
         "Modell Mercedes für ganz Deutschland? „Das Interesse ist enorm“",
         "Drei Verletzte bei Messerattacke an Schule – 17-Jähriger wird von Erwachsenen überwältigt",
@@ -103,22 +103,55 @@
         }
       ]
     },
+    "spiegel": {
+      "source_id": "spiegel",
+      "source": "Spiegel Online",
+      "bias": "left-liberal",
+      "article_count": 69,
+      "sample_titles": [
+        "Israel: Gewerkschaften rufen nach Attacken auf Muslime, Christen und Drusen zum Streik auf",
+        "Israel: Gewerkschaften rufen nach Attacken zum Streik auf",
+        "News des Tages: Trauer um Clint Eastwood, Altbundespräsident Gauck kritisiert Kanzler Merz, Abfindungen in der Autobranche",
+        "Starklar-Newsletter: Wie fühlt es sich an, monatelang auf Jobsuche zu sein?"
+      ],
+      "urls": [
+        "https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-auf-muslime-christen-und-drusen-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss",
+        "https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss",
+        "https://www.spiegel.de/politik/deutschland/news-des-tages-trauer-um-clint-eastwood-altbundespraesident-gauck-kritisiert-kanzler-merz-abfindungen-in-der-autobranche-a-4b1cf0e4-c70d-41fb-9011-275977c365bf#ref=rss",
+        "https://www.spiegel.de/start/starklar-newsletter-wie-fuehlt-es-sich-an-monatelang-auf-jobsuche-zu-sein-a-a8e20ba4-4451-43b2-97f9-1b8c7abaa0d3#ref=rss"
+      ],
+      "dominant_emotion": "annoyance",
+      "top_emotions": [
+        {
+          "emotion": "annoyance",
+          "count": 3
+        },
+        {
+          "emotion": "disgust",
+          "count": 2
+        },
+        {
+          "emotion": "sadness",
+          "count": 2
+        }
+      ]
+    },
     "handelsblatt": {
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 68,
+      "article_count": 69,
       "sample_titles": [
+        "Tarifpolitik: „Wenn die Chinesen ein fliegendes Auto erfinden zu einem günstigen Preis, dann hilft auch der Tarifvertrag Invest nicht“",
         "Autobauer: IG Metall macht Weg für Warnstreiks bei Volkswagen frei",
         "Kommentar: Der SPD ist nicht zu trauen – auch nicht mit Schwesig und Heil",
-        "Kommentar: Der SPD ist nicht zu trauen – auch nicht mit Schwesig und Heil",
-        "Gesundheit: Hausärzte kritisieren Regeln zur Teilkrankschreibung als „realitätsfern“"
+        "Kommentar: Der SPD ist nicht zu trauen – auch nicht mit Schwesig und Heil"
       ],
       "urls": [
+        "https://www.handelsblatt.com/politik/deutschland/tarifpolitik-traegt-der-neue-metalltarifvertrag-zur-standortsicherung-bei/100276360.html",
         "https://www.handelsblatt.com/unternehmen/industrie/autobauer-ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei/100279510.html",
         "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-spd-ist-nicht-zu-trauen/100278428.html",
-        "https://www.handelsblatt.com/meinung/kommentar-der-spd-ist-nicht-zu-trauen/100278428.html",
-        "https://www.handelsblatt.com/politik/deutschland/gesundheit-hausaerzte-kritisieren-regeln-zur-teilkrankschreibung-als-realitaetsfern/100279107.html"
+        "https://www.handelsblatt.com/meinung/kommentar-der-spd-ist-nicht-zu-trauen/100278428.html"
       ],
       "dominant_emotion": "optimism",
       "top_emotions": [
@@ -140,18 +173,18 @@
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 65,
+      "article_count": 62,
       "sample_titles": [
-        "Nur für Besserverdienende?: Arbeitsmarktforscher lobt Aktivrente - DIW bleibt skeptisch",
-        "Gewerkschafter fürchten Sparkurs: Ex-Lufthansa-Manager soll offenbar Chef-Aufseher der Bahn werden",
-        "Einstimmiges Votum: IG Metall will bei Volkswagen mit Warnstreiks beginnen",
-        "Große Opfer, wenig Ertrag: Warum die Macht der IG Metall dahinschmilzt"
+        "\"Arbeitsmarkt verändert sich\": Wildberger rät wegen KI zu Handwerksberufen",
+        "Schifffahrt im Iran-Krieg: \"Die Hilferufe von Seeleuten reißen nicht ab\"",
+        "Warmer Handschlag: Kündigung durch den Arbeitgeber: Wann gibt's eine Abfindung?",
+        "Nur für Besserverdienende?: Arbeitsmarktforscher lobt Aktivrente - DIW bleibt skeptisch"
       ],
       "urls": [
-        "https://www.n-tv.de/wirtschaft/Arbeitsmarktforscher-lobt-Aktivrente-DIW-bleibt-skeptisch-id31672542.html",
-        "https://www.n-tv.de/wirtschaft/Ex-Lufthansa-Manager-soll-offenbar-Chef-Aufseher-der-Bahn-werden-id31672531.html",
-        "https://www.n-tv.de/wirtschaft/IG-Metall-will-bei-Volkswagen-mit-Warnstreiks-beginnen-id31668804.html",
-        "https://www.n-tv.de/wirtschaft/Warum-die-Macht-der-IG-Metall-dahinschmilzt-id31626612.html"
+        "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html",
+        "https://www.n-tv.de/wirtschaft/Die-Hilferufe-von-Seeleuten-reissen-nicht-ab-id31660010.html",
+        "https://www.n-tv.de/ratgeber/Kuendigung-durch-den-Arbeitgeber-Wann-gibt-s-eine-Abfindung-id31621791.html",
+        "https://www.n-tv.de/wirtschaft/Arbeitsmarktforscher-lobt-Aktivrente-DIW-bleibt-skeptisch-id31672542.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -164,40 +197,7 @@
           "count": 3
         },
         {
-          "emotion": "excitement",
-          "count": 2
-        }
-      ]
-    },
-    "spiegel": {
-      "source_id": "spiegel",
-      "source": "Spiegel Online",
-      "bias": "left-liberal",
-      "article_count": 64,
-      "sample_titles": [
-        "AfD in Sachsen-Anhalt: Warum Migranten in Magdeburg streiken",
-        "Volkswagen: IG Metall ruft zu Warnstreiks auf",
-        "Neue AfD-Sprecherin Sophie-Marie Schulz: Die Neutralitätsshow ist beendet",
-        "Berlin: BASF-Beschäftigte demonstrieren gegen Verlagerung ihrer Jobs nach Indien"
-      ],
-      "urls": [
-        "https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss",
-        "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ig-metall-ruft-zu-warnstreiks-auf-a-c7fe6303-2a1d-4444-90e4-5a2c635a01fe#ref=rss",
-        "https://www.spiegel.de/kultur/neue-afd-sprecherin-sophie-marie-schulz-die-neutralitaetsshow-ist-beendet-a-9cc91427-b0c5-4e5c-b4d6-b9b67f0125ad#ref=rss",
-        "https://www.spiegel.de/wirtschaft/unternehmen/berlin-basf-beschaeftigte-demonstrieren-gegen-verlagerung-ihrer-jobs-nach-indien-a-01e882d1-0c66-4158-b6af-3e50a57b2697#ref=rss"
-      ],
-      "dominant_emotion": "annoyance",
-      "top_emotions": [
-        {
-          "emotion": "annoyance",
-          "count": 3
-        },
-        {
-          "emotion": "optimism",
-          "count": 3
-        },
-        {
-          "emotion": "approval",
+          "emotion": "confusion",
           "count": 2
         }
       ]
@@ -208,16 +208,16 @@
       "bias": "left-liberal",
       "article_count": 47,
       "sample_titles": [
+        "Schwarz-rote Koalition: Reiche zu Reformen: „Erwartung noch einmal gestiegen“",
+        "Gewerkschaftsbund: DGB fordert mehr Wirtschaftsimpulse von Schwarz-Grün",
         "Firmen buhlen um Pendler: Jahreswechsel: Jobmessen werben um Rückkehrer nach Sachsen",
-        "Neue Grundsicherung seit Juli: Sachsens Jobcenter verhängen weniger Sanktionen",
-        "Seit Inkrafttreten: Grundsicherung: Weniger Sanktionen in Sachsen-Anhalt",
-        "Seit Inkrafttreten: Grundsicherung: Deutlich weniger Sanktionen in Thüringen"
+        "Neue Grundsicherung seit Juli: Sachsens Jobcenter verhängen weniger Sanktionen"
       ],
       "urls": [
+        "https://www.stern.de/wirtschaft/news/schwarz-rote-koalition--reiche-zu-reformen---erwartung-noch-einmal-gestiegen--38743102.html",
+        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/gewerkschaftsbund--dgb-fordert-mehr-wirtschaftsimpulse-von-schwarz-gruen-38741086.html",
         "https://www.stern.de/gesellschaft/regional/sachsen/firmen-buhlen-um-pendler--jahreswechsel--jobmessen-werben-um-rueckkehrer-nach-sachsen-38736864.html",
-        "https://www.stern.de/gesellschaft/regional/sachsen/neue-grundsicherung-seit-juli--sachsens-jobcenter-verhaengen-weniger-sanktionen-38724230.html",
-        "https://www.stern.de/gesellschaft/regional/sachsen-anhalt/seit-inkrafttreten--grundsicherung--weniger-sanktionen-in-sachsen-anhalt-38724226.html",
-        "https://www.stern.de/gesellschaft/regional/thueringen/seit-inkrafttreten--grundsicherung--deutlich-weniger-sanktionen-in-thueringen-38724234.html"
+        "https://www.stern.de/gesellschaft/regional/sachsen/neue-grundsicherung-seit-juli--sachsens-jobcenter-verhaengen-weniger-sanktionen-38724230.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -239,31 +239,31 @@
       "source_id": "bild",
       "source": "BILD",
       "bias": "populist-mixed",
-      "article_count": 42,
+      "article_count": 43,
       "sample_titles": [
+        "Halbes Jahr nach Bürgergeld-Aus - Harte Zeiten! Jobcenter-Mitarbeiter packen aus",
+        "Essen gehen wird teurer - Höherer Mindestlohn zwingt Wirte zu Not-Maßnahmen",
         "Kurz vor Weihnachten - Autozulieferer rutscht in die Insolvenz",
-        "BILD exklusiv - Mauert Syrien beim vereinbarten Rückführungs-Deal?",
-        "Arbeitgeber-Boss - „Der Staat sollte seine Gier endlich zügeln“",
-        "Verzögerung bei neuem Gesetzesentwurf - Gesuchte Straftäter kassieren noch bis 2028 Stütze"
+        "BILD exklusiv - Mauert Syrien beim vereinbarten Rückführungs-Deal?"
       ],
       "urls": [
+        "https://www.bild.de/politik/inland/mitarbeiter-des-jobcenters-packen-aus-so-hart-ist-ihr-arbeitsalltag-6b256bce27544939c2f0eb10",
+        "https://www.bild.de/politik/inland/essen-gehen-wird-teurer-hoeherer-mindestlohn-zwingt-wirte-zu-not-massnahmen-6b213edb04944194581be153",
         "https://www.bild.de/regional/baden-wuerttemberg/kurz-vor-weihnachten-autozulieferer-rutscht-in-die-insolvenz-6b265d6f27544939c2f0f607",
-        "https://www.bild.de/politik/ausland-und-internationales/bild-exklusiv-mauert-syrien-beim-vereinbarten-rueckfuehrungs-deal-6b18fcdf37e774de9ed6aa7c",
-        "https://www.bild.de/politik/inland/arbeitnehmer-boss-der-staat-sollte-seine-gier-endlich-zuegeln-6b26487dddac4028c494d4fb",
-        "https://www.bild.de/politik/inland/haftbefehl-gesuchte-leistungsausschluss-erst-ab-juli-2028-6b240dc8625f011961bf11b1"
+        "https://www.bild.de/politik/ausland-und-internationales/bild-exklusiv-mauert-syrien-beim-vereinbarten-rueckfuehrungs-deal-6b18fcdf37e774de9ed6aa7c"
       ],
-      "dominant_emotion": "annoyance",
+      "dominant_emotion": "anger",
       "top_emotions": [
-        {
-          "emotion": "annoyance",
-          "count": 3
-        },
         {
           "emotion": "anger",
           "count": 2
         },
         {
           "emotion": "optimism",
+          "count": 2
+        },
+        {
+          "emotion": "amusement",
           "count": 2
         }
       ]
@@ -272,18 +272,18 @@
       "source_id": "taz",
       "source": "taz",
       "bias": "left",
-      "article_count": 34,
+      "article_count": 33,
       "sample_titles": [
-        "Ärger für Anarcho-Gewerkschaft: Kontenkündigungen nun auch bei der FAU",
-        "Gewerkschaftliche Kämpfe: Ein verdammt harter Machtkampf",
-        "Arbeitskampf bei Eventim: Union Busting beim Ticketriesen",
-        "Tarifeinigung für Charité-Mitarbeiter: Endlich Entlastung für die Belegschaft"
+        "Protest gegen Apartheid: Solidarität aus 10.000 Kilometern Entfernung",
+        "Arbeitsmarkt und KI: Chattie, gibt es wirklich noch Jobs?",
+        "Dem Fachkräftemangel zum Trotz: Pflegehelferin in den Irak abgeschoben",
+        "Ärger für Anarcho-Gewerkschaft: Kontenkündigungen nun auch bei der FAU"
       ],
       "urls": [
-        "https://taz.de/Aerger-fuer-Anarcho-Gewerkschaft/!6240370/",
-        "https://taz.de/Gewerkschaftliche-Kaempfe/!6238996/",
-        "https://taz.de/Arbeitskampf-bei-Eventim/!6239070/",
-        "https://taz.de/Tarifeinigung-fuer-Charite-Mitarbeiter/!6240142/"
+        "https://taz.de/Protestgeschichte/!6236252/",
+        "https://taz.de/Arbeitsmarkt-und-KI/!6236258/",
+        "https://taz.de/Dem-Fachkraeftemangel-zum-Trotz/!6240658/",
+        "https://taz.de/Aerger-fuer-Anarcho-Gewerkschaft/!6240370/"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -292,11 +292,11 @@
           "count": 4
         },
         {
-          "emotion": "optimism",
+          "emotion": "anger",
           "count": 3
         },
         {
-          "emotion": "anger",
+          "emotion": "excitement",
           "count": 3
         }
       ]
@@ -305,7 +305,7 @@
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 28,
+      "article_count": 27,
       "sample_titles": [
         "Läuft die Energiewende „nach Plan“, fehlt 2032 plötzlich der Strom – TE-Wecker am 22. Dezember 2026",
         "Unternehmen planen 2027 weiteren Stellenabbau – auch Dienstleister wollen Personal einsparen",
@@ -340,16 +340,16 @@
       "bias": "neutral",
       "article_count": 25,
       "sample_titles": [
+        "Immer mehr junge Menschen mit befristeten Arbeitsverträgen",
         "IG Metall ruft zu Warnstreiks bei Volkswagen auf",
         "Wehrübungen für Reservisten werden verpflichtend",
-        "Mronz muss liefern: Was die Athleten erwarten",
-        "Rüstung boomt - kann die Wirtschaft aber nicht retten"
+        "Mronz muss liefern: Was die Athleten erwarten"
       ],
       "urls": [
+        "https://www.zdfheute.de/wirtschaft/befristeter-arbeitsvertrag-studie-dgb-junge-menschen-100.html",
         "https://www.zdfheute.de/wirtschaft/unternehmen/vw-volkswagen-warnstreik-2027-ig-metall-100.html",
         "https://www.zdfheute.de/politik/deutschland/reserve-bundeswehr-gesetz-uebungen-verstaerkung-100.html",
-        "https://www.zdfheute.de/sport/dosb-praesident-michael-mronz-mareike-miller-athletenkommission-forderungen-100.html",
-        "https://www.zdfheute.de/wirtschaft/ruestungsindustrie-deutschland-aufruestung-umsatz-wirtschaft-100.html"
+        "https://www.zdfheute.de/sport/dosb-praesident-michael-mronz-mareike-miller-athletenkommission-forderungen-100.html"
       ],
       "dominant_emotion": "annoyance",
       "top_emotions": [
@@ -359,10 +359,43 @@
         },
         {
           "emotion": "approval",
-          "count": 1
+          "count": 2
         },
         {
           "emotion": "admiration",
+          "count": 1
+        }
+      ]
+    },
+    "cicero": {
+      "source_id": "cicero",
+      "source": "Cicero",
+      "bias": "conservative-liberal",
+      "article_count": 21,
+      "sample_titles": [
+        "Bürgerliche Mitte regelt - Die stille Rückeroberung des deutschen Protestantismus",
+        "Meistgelesene Artikel 2026: Juni - Die CDU im Stockholm-Syndrom",
+        "Wetten, dass alles bleibt, wie es ist? - Die Kaulitz-Brüder und Ulrich Siegmund: Was die Gewinner 2026 gemeinsam haben",
+        "Umgang mit der AfD - Wir brauchen stabile Liberale"
+      ],
+      "urls": [
+        "https://www.cicero.de/kultur/burgerliche-mitte-regelt-die-stille-ruckeroberung-des-deutschen-protestantismus",
+        "https://www.cicero.de/innenpolitik/meistgelesene-artikel-2026-juni-die-cdu-im-stockholm-syndrom",
+        "https://www.cicero.de/kultur/wetten-dass-afd-tokio-hotel-siegmund",
+        "https://www.cicero.de/innenpolitik/umgang-mit-der-afd-stabile-liberale"
+      ],
+      "dominant_emotion": "love",
+      "top_emotions": [
+        {
+          "emotion": "love",
+          "count": 7
+        },
+        {
+          "emotion": "confusion",
+          "count": 1
+        },
+        {
+          "emotion": "amusement",
           "count": 1
         }
       ]
@@ -371,7 +404,7 @@
       "source_id": "junge_freiheit",
       "source": "Junge Freiheit",
       "bias": "far-right",
-      "article_count": 23,
+      "article_count": 21,
       "sample_titles": [
         "Spanischer Pilot weigert sich, Migranten mitzunehmen",
         "Nach Bürgergeld-Reform verhängen Jobcenter deutlich weniger Sanktionen",
@@ -404,7 +437,7 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 21,
+      "article_count": 20,
       "sample_titles": [
         "Google: Google-Mutterkonzern Alphabet zahlt in Europa nur geringfügig Steuern",
         "VW-Betriebsratschefin fordert Veränderungen im Vorstand",
@@ -426,10 +459,6 @@
         {
           "emotion": "optimism",
           "count": 1
-        },
-        {
-          "emotion": "curiosity",
-          "count": 1
         }
       ]
     },
@@ -437,18 +466,18 @@
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
-      "article_count": 19,
+      "article_count": 18,
       "sample_titles": [
+        "Kindergeld, Altersvorsorge, Mindestlohn, digitale Brieftasche: Das ändert sich 2027 in Deutschland",
         "DER ANDERE BLICK - Rettet die Fabriken – nicht nur den Tarifvertrag",
         "Weniger strenge Auflagen für Homeoffice, aber keine zusätzlichen Sonntagsverkäufe",
-        "Steigende Arbeitslosigkeit wegen KI: Zürcher Ökonomen erachten den Effekt als vergleichbar mit jenem in der Covid-Pandemie",
-        "Dutzende Personen nach Explosion in indischer Kohlegrube vermisst"
+        "Steigende Arbeitslosigkeit wegen KI: Zürcher Ökonomen erachten den Effekt als vergleichbar mit jenem in der Covid-Pandemie"
       ],
       "urls": [
+        "https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310",
         "https://www.nzz.ch/der-andere-blick/rettet-die-fabriken-nicht-nur-den-tarifvertrag-ld.10098726",
         "https://www.nzz.ch/schweiz/weniger-strenge-auflagen-fuer-homeoffice-aber-keine-zusaetzlichen-sonntagsverkaeufe-ld.10093339",
-        "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170",
-        "https://www.nzz.ch/panorama/dutzende-personen-nach-explosion-in-indischer-kohlegrube-vermisst-ld.10091385"
+        "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170"
       ],
       "dominant_emotion": "disapproval",
       "top_emotions": [
@@ -457,11 +486,11 @@
           "count": 2
         },
         {
-          "emotion": "anger",
+          "emotion": "curiosity",
           "count": 1
         },
         {
-          "emotion": "annoyance",
+          "emotion": "anger",
           "count": 1
         }
       ]
@@ -470,7 +499,7 @@
       "source_id": "sz",
       "source": "Süddeutsche Zeitung",
       "bias": "left-liberal",
-      "article_count": 16,
+      "article_count": 15,
       "sample_titles": [
         "Autokonzern: Die Streiks bei VW sind trotz Krise richtig",
         "Einigung mit Arbeitnehmerseite: Mercedes kippt die 35-Stunden-Woche - dafür bleiben Werke erhalten",
@@ -483,12 +512,8 @@
         "https://www.sueddeutsche.de/meinung/inklusion-arbeitsmarkt-deutschland-schwerbehinderung-arbeitslosigkeit-kommentar-li.3587290",
         "https://www.sueddeutsche.de/meinung/tarifeinigung-ig-metall-metallindustrie-kommentar-demokratie-li.3586833"
       ],
-      "dominant_emotion": "pride",
+      "dominant_emotion": "curiosity",
       "top_emotions": [
-        {
-          "emotion": "pride",
-          "count": 2
-        },
         {
           "emotion": "curiosity",
           "count": 1
@@ -496,31 +521,10 @@
         {
           "emotion": "optimism",
           "count": 1
-        }
-      ]
-    },
-    "cicero": {
-      "source_id": "cicero",
-      "source": "Cicero",
-      "bias": "conservative-liberal",
-      "article_count": 12,
-      "sample_titles": [
-        "Politischer Diskurs - Hinter einem moralischen Anspruch muss kein moralischer Charakter stecken",
-        "Mathias Miedreich im Porträt - Läufer gegen die Zeit",
-        "Chefredakteur der Jüdischen Allgemeinen - „Die AfD ist nicht die neue NSDAP“",
-        "Schulden, Reformblockaden, Zerfall - Der französische Fluch"
-      ],
-      "urls": [
-        "https://www.cicero.de/kultur/politischer-diskurs-moral-moralismus",
-        "https://www.cicero.de/wirtschaft/mathias-miedreich-im-portrat-laufer-gegen-die-zeit",
-        "https://www.cicero.de/innenpolitik/chefredakteur-der-judischen-allgemeinen-die-afd-ist-nicht-die-neue-nsdap-",
-        "https://www.cicero.de/wirtschaft/schulden-reformblockaden-zerfall-der-franzosische-fluch"
-      ],
-      "dominant_emotion": "love",
-      "top_emotions": [
+        },
         {
-          "emotion": "love",
-          "count": 3
+          "emotion": "pride",
+          "count": 1
         }
       ]
     },
@@ -528,7 +532,7 @@
       "source_id": "achgut",
       "source": "Achse des Guten",
       "bias": "far-right",
-      "article_count": 7,
+      "article_count": 6,
       "sample_titles": [
         "Ford in Köln: Der Ikarus der Elektromobilität",
         "Der Sonntagsfahrer: Hatten die Amish doch recht?",
@@ -567,24 +571,24 @@
     }
   },
   "bias_distribution": {
-    "left-liberal": 148,
-    "far-right": 58,
-    "right-conservative": 146,
-    "populist-mixed": 42,
-    "left": 34,
-    "neutral": 186,
-    "conservative-liberal": 118,
-    "economic-liberal": 68
+    "right-conservative": 140,
+    "conservative-liberal": 128,
+    "populist-mixed": 43,
+    "left": 33,
+    "left-liberal": 151,
+    "neutral": 182,
+    "economic-liberal": 69,
+    "far-right": 54
   },
   "statements": {
     "de": {
-      "shared_perspectives": "Im deutschen Mediendiskurs wird trotz unterschiedlicher politischer Ausrichtung einheitlich betont, dass der Fachkräftemangel durch gezielte Qualifizierungs‑ und Umschulungsprogramme sowie durch die Stärkung tariflicher Bindungen und eines angemessenen Mindestlohns langfristig behoben werden muss, weil sonst die Wettbewerbsfähigkeit der Industrie gefährdet ist. Gleichzeitig kritisieren sowohl linke als auch konservative Beiträge die wachsende Zahl von Sanktionen im Bürgergeld‑System und fordern eine sozialpolitische Neujustierung, um Beschäftigungsanreize zu erhalten und prekäre Beschäftigungsformen wie Plattformarbeit zu regulieren. Schließlich wird in fast allen Berichten die Notwendigkeit von kollektiven Arbeitskampfmaßnahmen, insbesondere Warnstreiks bei Volkswagen, als wirksames Mittel zur Durchsetzung von Tarifforderungen und zur Sicherung von Arbeitsplätzen hervorgehoben.",
-      "controversial_points": "Der Streit um den Mindestlohn spaltet linke Medien, die höhere Werte fordern, und konservative Wirtschaftskreise, die Belastungsängste betonen. Tarifbindung wird von Gewerkschaften als Schutz gegen prekäre Beschäftigung dargestellt, während Arbeitgeberverbände Flexibilisierung und Wettbewerbsfähigkeit betonen. Die Debatte um Plattformarbeit verbindet linke Kritik an Ausbeutung mit liberaler Forderung nach Deregulierung und Innovation. Fachkräftemangel löst Spannungen zwischen staatlichen Qualifizierungsprogrammen, die soziale Gerechtigkeit betonen, und Unternehmen, die schnelle Zuwanderung fordern."
+      "shared_perspectives": "Im deutschen Mediendiskurs wird über alle politischen Lager hinweg einheitlich betont, dass der Fachkräftemangel durch die fortschreitende Digitalisierung und Automatisierung verstärkt wird und deshalb gezielte Qualifizierungs‑ und Umschulungsprogramme gefordert werden. Gleichzeitig kritisieren nahezu alle Berichte, dass der aktuelle Mindestlohn und die Zunahme befristeter sowie Plattform‑Arbeitsverhältnisse die soziale Sicherung von Beschäftigten unter Druck setzen, was zu Forderungen nach einer stärkeren Tarifbindung und einer Ausweitung von Schutzmechanismen wie dem Bürgergeld führt.",
+      "controversial_points": "Der Streit um den Mindestlohn spaltet konservative Wirtschaftsliberale, die Abschaffung fordern, und linke Gewerkschaften, die höhere Anhebungen verlangen. Tarifbindung wird als Wettbewerbsnachteil von Arbeitgeberverbänden kritisiert, während Arbeitnehmervertretungen sie als Schutz vor Prekarisierung verteidigen. Fachkräftemangel löst Debatten über Einwanderungspolitik aus; rechte Medien fordern restriktive Grenzen, linke fordern gezielte Anwerbung. Digitalisierung und Plattformarbeit erzeugen Konflikte zwischen Flexibilitätsbefürwortern, die Deregulierung wollen, und Sozialverbänden, die Absicherung fordern."
     },
     "en": {
-      "shared_perspectives": "German media from the left, centre and right uniformly stress that the looming skills shortage, intensified by automation and digitalisation, makes large‑scale reskilling programmes a prerequisite for maintaining competitiveness, especially in the automotive sector. At the same time there is broad agreement that collective bargaining – exemplified by the IG Metall warning strikes at Volkswagen – remains the decisive arena for negotiating wages, working conditions and the impact of platform and home‑office work. Finally, coverage of the recent Bürgergeld reforms consistently frames the reduction of job‑center sanctions as a central, yet contested, element of a wider debate on how to adapt the social‑security system to a more flexible labour market.",
-      "controversial_points": "The clash between unions demanding higher wages and employers pushing wage restraint defines the core labor conflict. Digitalization fuels a divide between calls for robust reskilling programs and fears of unchecked automation eroding job security. Debates over basic income and citizen benefits expose ideological rifts between social safety net expansion and fiscal conservatism. Platform work intensifies tension between calls for stronger collective bargaining rights and employer arguments for labor market flexibility."
+      "shared_perspectives": "Across the spectrum German outlets converge on the assessment that accelerating digitalisation is creating a structural skills shortage, which obliges unions, employers and works councils to intensify reskilling programmes and to coordinate the transition of jobs. They also uniformly acknowledge that the recent rise in the statutory minimum wage is already generating cost pressures in low‑wage sectors such as hospitality, prompting calls for sector‑specific adjustments while preserving collective‑bargaining as the primary instrument for wage regulation.",
+      "controversial_points": "German media split between market‑liberal demand for deregulation and social‑democratic defense of collective bargaining. Unions and works councils clash with employers over automation, platform work, and flexible contracts. Conservatives push higher minimum wage and basic income cuts, while leftist outlets demand wage growth and social security expansion. Regional media highlight disparities between skilled‑labour shortages in the south and precarious jobs in the east."
     }
   },
-  "cached_at": "2026-12-23T11:44:19.009550"
+  "cached_at": "2026-12-26T11:25:34.224456"
 }
