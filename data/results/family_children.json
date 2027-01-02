@@ -4,55 +4,22 @@
   "article_count": 800,
   "candidate_count": 800,
   "outlets": {
-    "tagesschau": {
-      "source_id": "tagesschau",
-      "source": "Tagesschau (ARD)",
-      "bias": "neutral",
-      "article_count": 114,
-      "sample_titles": [
-        "Wird das letzte Kita-Jahr in Bayern zur kostenlosen Pflicht?",
-        "Wie eine Familie aus Kolumbien wegen drohender Abschiebung den Kreis Kaiserslautern verließ",
-        "Verdacht auf Tötungsdelikt: 55-Jähriger tot in Tübinger Wohnung aufgefunden",
-        "21-Jähriger aus Wassenberg erfindet eigenes Brettspiel"
-      ],
-      "urls": [
-        "https://www.br.de/nachrichten/bayern/wird-das-letzte-kita-jahr-in-bayern-zur-kostenlosen-pflicht,Vf7Tosj",
-        "https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/familie-arango-abschiebung-neuhemsbach-kreis-kaiserslautern-100.html",
-        "https://www.swr.de/swraktuell/baden-wuerttemberg/tuebingen/toter-in-tuebinger-wohnung-vermutlich-toetungsdelikt-100.html",
-        "https://www1.wdr.de/nrw/aachen-eifel/kreis-heinsberg/brettspiel-wassenberg-erfinder-goldrausch-100.html"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 5
-        },
-        {
-          "emotion": "realization",
-          "count": 4
-        },
-        {
-          "emotion": "excitement",
-          "count": 4
-        }
-      ]
-    },
     "ntv": {
       "source_id": "ntv",
       "source": "n-tv",
       "bias": "right-conservative",
-      "article_count": 107,
+      "article_count": 108,
       "sample_titles": [
-        "Mittlerweile sieben Todesopfer: Helfer bergen weitere Leichen aus eingestürztem Haus",
-        "Vierte Leiche geborgen: Ermittlungen gegen Bewohner nach Hauseinsturz in Leverkusen",
-        "Ex-Partnerin unter den Opfern: Leverkusen-Verdächtiger war bereits polizeilich bekannt - Beziehungstat?",
-        "Droht das Maduro-Szenario?: Bericht: Raúl Castro weist Familie an, ihn vor US-Gefangennahme zu töten"
+        "Kein Kurswechsel unter Eisenkot: Israel tötet trotz Waffenruhe etliche Menschen im Gazastreifen",
+        "Fahrplan für Angehörige: Umzug ins Pflegeheim: So gelingt er in fünf Schritten",
+        "Feuer und Wunden in Sindelfingen: Böller durch Balkontür geworfen - Vater verhindert Schlimmeres",
+        "Böllerverkauf im Kinderzimmer: Polizei entdeckt 81.000 Feuerwerkskörper in Dortmunder Einfamilienhaus"
       ],
       "urls": [
-        "https://www.n-tv.de/panorama/Helfer-bergen-weitere-Leichen-aus-eingestuerztem-Haus-id31688001.html",
-        "https://www.n-tv.de/panorama/Ermittlungen-gegen-Bewohner-nach-Hauseinsturz-in-Leverkusen-id31687399.html",
-        "https://www.n-tv.de/panorama/Leverkusen-Verdaechtiger-war-bereits-polizeilich-bekannt-Beziehungstat-id31687802.html",
-        "https://www.n-tv.de/politik/Bericht-Raul-Castro-weist-Familie-an-ihn-vor-US-Gefangennahme-zu-toeten-id31686980.html"
+        "https://www.n-tv.de/politik/Israel-toetet-trotz-Waffenruhe-etliche-Menschen-im-Gazastreifen-id31694125.html",
+        "https://www.n-tv.de/ratgeber/Umzug-ins-Pflegeheim-So-gelingt-er-in-fuenf-Schritten-id31441294.html",
+        "https://www.n-tv.de/panorama/Boeller-durch-Balkontuer-geworfen-Vater-verhindert-Schlimmeres-id31693201.html",
+        "https://www.n-tv.de/panorama/Polizei-entdeckt-81-000-Feuerwerkskoerper-in-Dortmunder-Einfamilienhaus-id31690366.html"
       ],
       "dominant_emotion": "sadness",
       "top_emotions": [
@@ -65,6 +32,39 @@
           "count": 5
         },
         {
+          "emotion": "disapproval",
+          "count": 4
+        }
+      ]
+    },
+    "tagesschau": {
+      "source_id": "tagesschau",
+      "source": "Tagesschau (ARD)",
+      "bias": "neutral",
+      "article_count": 105,
+      "sample_titles": [
+        "Mehr Zeit, weniger Handy: Was sind eure Vorsätze für das Jahr 2027?",
+        "Snap schließt Vergleich im Jugendschutz-Streit",
+        "Wieso viele Jülicher an Silvester aufs Böllern verzichten",
+        "Enkel ringen mit NS-Vergangenheit ihrer Familie"
+      ],
+      "urls": [
+        "https://www1.wdr.de/nrw/vorsaetze-neues-jahr-100.html",
+        "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
+        "https://www1.wdr.de/nrw/aachen-eifel/kreis-dueren/juelich-verzichtet-auf-boellern-100.html",
+        "https://www1.wdr.de/nrw/aachen-eifel/staedteregion-aachen/ns-vergangenheit-familie-enkel-heerlen-krieg-archiv-100.html"
+      ],
+      "dominant_emotion": "realization",
+      "top_emotions": [
+        {
+          "emotion": "realization",
+          "count": 4
+        },
+        {
+          "emotion": "curiosity",
+          "count": 4
+        },
+        {
           "emotion": "annoyance",
           "count": 3
         }
@@ -74,65 +74,32 @@
       "source_id": "stern",
       "source": "Stern",
       "bias": "left-liberal",
-      "article_count": 91,
+      "article_count": 88,
       "sample_titles": [
-        "Neymar: Fußballer zum fünften Mal Vater geworden",
-        "Sieben Verletzte: Brand in Langenhagen - Feuerwerkskörper fliegen aus Fenster",
-        "Leverkusen: Vier Tote nach Hauseinsturz – Ermittler vermuten Beziehungstat",
-        "Hauseinsturz in Leverkusen: Vier Tote nach Hauseinsturz – Ermittlungen gegen Bewohner"
+        "Polizeieinsatz: 56-Jähriger tot in München gefunden - Sohn unter Tatverdacht",
+        "Promi-Umfrage: Das erhoffen sich die Stars für das neue Jahr",
+        "Feuer: Todesopfer bei Brand in Mehrfamilienhaus in Flensburg",
+        "Brände: 80.000 Euro Schaden bei Hausbrand in Kölleda"
       ],
       "urls": [
-        "https://www.stern.de/lifestyle/leute/neymar--fussballer-zum-fuenften-mal-vater-geworden-38757700.html",
-        "https://www.stern.de/gesellschaft/regional/niedersachsen-bremen/sieben-verletzte--brand-in-langenhagen---feuerwerkskoerper-fliegen-aus-fenster-38757692.html",
-        "https://www.stern.de/panorama/leverkusen--vier-tote-nach-hauseinsturz---beziehungstat-vermutet-38754260.html",
-        "https://www.stern.de/panorama/hauseinsturz-in-leverkusen--vier-tote-nach-hauseinsturz---ermittlungen-gegen-bewohner-38753786.html"
+        "https://www.stern.de/gesellschaft/regional/bayern/polizeieinsatz--56-jaehriger-tot-in-muenchen-gefunden---sohn-unter-tatverdacht-38766488.html",
+        "https://www.stern.de/lifestyle/leute/wuensche-der-stars--das-erhoffen-sich-die-promis-fuer-2027-38764638.html",
+        "https://www.stern.de/gesellschaft/regional/hamburg-schleswig-holstein/feuer--todesopfer-bei-brand-in-mehrfamilienhaus-in-flensburg-38764532.html",
+        "https://www.stern.de/gesellschaft/regional/thueringen/braende--80-000-euro-schaden-bei-hausbrand-in-koelleda-38764528.html"
       ],
       "dominant_emotion": "joy",
       "top_emotions": [
         {
           "emotion": "joy",
-          "count": 9
+          "count": 8
         },
         {
           "emotion": "excitement",
           "count": 7
         },
         {
-          "emotion": "optimism",
+          "emotion": "fear",
           "count": 5
-        }
-      ]
-    },
-    "faz": {
-      "source_id": "faz",
-      "source": "FAZ",
-      "bias": "conservative-liberal",
-      "article_count": 85,
-      "sample_titles": [
-        "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
-        "Unternehmer Krone: „Die Erbschaftsteuer ist die ungerechteste Steuer in Deutschland“",
-        "Kapital für Nachhaltigkeit: Familienvermögen wollen den Wandel",
-        "Weihnachtsferien: Warum die Hessenwoche ausfällt"
-      ],
-      "urls": [
-        "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/eine-ads-diagnose-kann-anspornend-sein-201813435.html",
-        "https://www.faz.net/aktuell/wirtschaft/unternehmen/unternehmer-krone-zur-afd-und-regierung-ich-halte-eine-brandmauer-fuer-falsch-accg-201633072.html",
-        "https://www.faz.net/premium/meine-finanzen/family-offices-wollen-den-wandel-finanzieren-accg-201799898.html",
-        "https://www.faz.net/aktuell/rhein-main/region-und-hessen/teurer-skiurlaub-warum-es-2027-keine-hessenwoche-gibt-201809097.html"
-      ],
-      "dominant_emotion": "optimism",
-      "top_emotions": [
-        {
-          "emotion": "optimism",
-          "count": 7
-        },
-        {
-          "emotion": "admiration",
-          "count": 7
-        },
-        {
-          "emotion": "curiosity",
-          "count": 4
         }
       ]
     },
@@ -140,32 +107,65 @@
       "source_id": "bild",
       "source": "BILD",
       "bias": "populist-mixed",
-      "article_count": 81,
+      "article_count": 85,
       "sample_titles": [
-        "Vom 28.12. bis 3.1.2027 - Das Wochenhoroskop für Krebs",
-        "Ukraine-Präsident im Exklusiv-Interview - Nach dem Krieg will Selenskyj mit der Familie ans Meer",
-        "Ukraine-Präsident im Exklusiv-Interview - Nach dem Krieg will Selenskyj mit der Familie ans Meer",
-        "Vom 28.12. bis 3.1.2027 - Das Wochenhoroskop für Krebs"
+        "Familienstreit in München - Sohn soll seinen Vater erwürgt haben",
+        "Wegen seiner 49 Jahre jüngeren Ex-Freundin - NFL-Legende liefert sich heftigen Familien-Zoff",
+        "„Habe auf viele Filme verzichtet“ - Film-Ikone Barbara Sukowa stellte Kinder vor Karriere",
+        "Polizist über Silvester - „Bin froh, unverletzt wieder bei Familie zu sein“"
       ],
       "urls": [
-        "https://www.bild.de/leben-wissen/horoskop/horoskop-krebs-vom-28-12-3-1-27-in-der-liebe-koennte-es-jetzt-ernst-werden-6b227f622390cebdff15ffff",
-        "https://www.bild.de/politik/ukraine-praesident-im-exklusiv-interview-nach-dem-krieg-will-selenskyj-mit-der-familie-ans-meer-6b33d5bf3f69e5304bc8ed55",
-        "https://www.bild.de/politik/ausland-und-internationales/selenskyj-nach-dem-krieg-will-er-mit-seiner-familie-ans-meer-6b3373855a25007e0a36f6cc",
-        "https://www.bild.de/leben-wissen/horoskop/horoskop-krebs-vom-28-12-bis-3-1-2027-mit-frischer-energie-ins-neue-jahr-6b227f622390cebdff15ffff"
+        "https://www.bild.de/regional/muenchen/muenchen-26-jaehriger-soll-eigenen-vater-getoetet-haben-6b3826e0a11b8fcd31851f0f",
+        "https://www.bild.de/sport/mehr-sport/nfl-streit-von-bill-belichick-mit-schwiegertochter-wegen-seiner-ex-6b381ac9a11b8fcd31851e97",
+        "https://www.bild.de/unterhaltung/stars-und-leute/barbara-sukowa-stellte-kinder-vor-karriere-habe-auf-viele-filme-verzichtet-6b2a8c985a25007e0a367cdc",
+        "https://www.bild.de/regional/berlin/berliner-polizist-schildert-seinen-silvesterdienst-6b37a5e0276c1fdc4cfafe1e"
       ],
-      "dominant_emotion": "excitement",
+      "dominant_emotion": "curiosity",
       "top_emotions": [
         {
-          "emotion": "excitement",
+          "emotion": "curiosity",
           "count": 5
         },
         {
-          "emotion": "sadness",
+          "emotion": "excitement",
           "count": 4
         },
         {
-          "emotion": "grief",
+          "emotion": "admiration",
           "count": 3
+        }
+      ]
+    },
+    "faz": {
+      "source_id": "faz",
+      "source": "FAZ",
+      "bias": "conservative-liberal",
+      "article_count": 81,
+      "sample_titles": [
+        "Nachruf auf Bora Ćosić: 94 Jahre und 800 Meter",
+        "Unglück in Brasilien: Santos-Torwart gestorben: Ehefrau schildert Bootsunfall",
+        "Entsetzen in Ungarn: Neun Jahre altes Roma-Mädchen getötet",
+        "Silvester mit Anke Engelke: „Scheiß auf die Klunker“"
+      ],
+      "urls": [
+        "https://www.faz.net/aktuell/feuilleton/buecher/literatur/jugoslawischer-weltautor-bora-osi-gestorben-accg-201819030.html",
+        "https://www.faz.net/aktuell/sport/fussball/frau-von-fc-santos-torwart-schildert-bootsunglueck-in-brasilien-accg-201819258.html",
+        "https://www.faz.net/aktuell/politik/ausland/roma-maedchen-in-ungarn-erschossen-peter-magyar-reist-zum-tatort-accg-201819418.html",
+        "https://www.faz.net/aktuell/feuilleton/medien-und-film/fernsehfilm/zwillingszoff-anke-engelkes-silvesterfilm-in-der-ard-201771725.html"
+      ],
+      "dominant_emotion": "admiration",
+      "top_emotions": [
+        {
+          "emotion": "admiration",
+          "count": 9
+        },
+        {
+          "emotion": "optimism",
+          "count": 6
+        },
+        {
+          "emotion": "confusion",
+          "count": 4
         }
       ]
     },
@@ -173,28 +173,28 @@
       "source_id": "spiegel",
       "source": "Spiegel Online",
       "bias": "left-liberal",
-      "article_count": 67,
+      "article_count": 62,
       "sample_titles": [
+        "Donald Trump: US-Präsident erwartet Ausreise der Castro-Familie aus Kuba",
         "Vorsorge: Welche Dokumente in Ihren Notfallordner gehören",
         "Nachlass: »In jeder Erbengemeinschaft mit Immobilien schlummert eine Zeitbombe«",
-        "Leverkusen: Katze aus Trümmern des eingestürzten Hauses gerettet",
-        "Neujahrsvorsätze 2027: Deutsche wollen kommendes Jahr Stress abbauen"
+        "Leverkusen: Katze aus Trümmern des eingestürzten Hauses gerettet"
       ],
       "urls": [
+        "https://www.spiegel.de/ausland/donald-trump-us-praesident-erwartet-ausreise-der-castro-familie-aus-kuba-a-8d77dd9d-83ed-4a8e-a866-224da56798b3#ref=rss",
         "https://www.spiegel.de/wirtschaft/service/vorsorge-welche-dokumente-in-ihren-notfallordner-gehoeren-a-5cd83c97-7e06-4748-8e1f-0b0f4a78f315#ref=rss",
         "https://www.spiegel.de/wirtschaft/service/nachlass-in-jeder-erbengemeinschaft-mit-immobilien-schlummert-eine-zeitbombe-a-477264dd-2500-4de9-a5ea-05b6c332f6b6#ref=rss",
-        "https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss",
-        "https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss"
+        "https://www.spiegel.de/panorama/leverkusen-katze-aus-truemmern-des-eingestuerzten-hauses-gerettet-a-2e0a5e0d-a396-4b1c-ac72-e55277b57555#ref=rss"
       ],
-      "dominant_emotion": "grief",
+      "dominant_emotion": "admiration",
       "top_emotions": [
-        {
-          "emotion": "grief",
-          "count": 5
-        },
         {
           "emotion": "admiration",
           "count": 5
+        },
+        {
+          "emotion": "grief",
+          "count": 4
         },
         {
           "emotion": "optimism",
@@ -206,31 +206,31 @@
       "source_id": "welt",
       "source": "Die Welt",
       "bias": "right-conservative",
-      "article_count": 48,
+      "article_count": 54,
       "sample_titles": [
-        "Nach Hausexplosion in Jülich – Fünf Tage später bergen Einsatzkräfte eine Leiche aus dem Keller",
-        "Zwei Tote nach Hauseinsturz in Leverkusen – Retter suchen weiter nach Vermissten",
-        "Mindestens ein Toter nach Hauseinsturz in Leverkusen – Retter suchen weiter nach Vermissten",
-        "„Ich nenne das Mobbing gegen Reichtum“ – die Abrechnung einer Millionenerbin"
+        "Anatomie einer Diktatur und die Frage, wann sie zusammenbricht",
+        "Hunderte mutmaßliche Straftäter, keine Abschiebung – kriminelle Großfamilien beschäftigen Köln",
+        "„Ich flehte ihn an“ – Diógenes-Witwe erhebt nach tödlichem Bootsunfall Vorwürfe gegen Kapitän",
+        "18-Jähriger hortet 81.000 Böller – Hessens Innenminister fordert Haft bei Angriffen auf Polizei"
       ],
       "urls": [
-        "https://www.welt.de/vermischtes/article6b33b58da11b8fcd3184daaf/juelich-nrw-nach-hausexplosion-fuenf-tage-spaeter-bergen-einsatzkraefte-eine-leiche-aus-dem-keller.html",
-        "https://www.welt.de/vermischtes/article6b31ed1b5a25007e0a36db7d/leverkusen-zwei-tote-nach-hauseinsturz-retter-suchen-nach-weiteren-vermissten.html",
-        "https://www.welt.de/vermischtes/video6b324a52c4219ced89dc7a6d/nrw-mindestens-ein-toter-nach-hauseinsturz-in-leverkusen-retter-suchen-weiter-nach-vermissten.html",
-        "https://www.welt.de/finanzen/plus6b294ddaaa1b70b3025aab11/die-abrechnung-einer-millionenerbin-ich-nenne-das-mobbing-gegen-reichtum.html"
+        "https://www.welt.de/politik/ausland/plus6b378751276c1fdc4cfafb7c/kuba-anatomie-einer-diktatur-und-die-frage-wann-sie-zusammenbricht.html",
+        "https://www.welt.de/politik/deutschland/article6b36a7d55a25007e0a372fc4/raub-drogenhandel-gewalt-hunderte-mutmassliche-straftaeter-keine-abschiebung-kriminelle-grossfamilien-beschaeftigen-koeln.html",
+        "https://www.welt.de/vermischtes/article6b3696e85a25007e0a372ed1/santos-torwart-25-ich-flehte-ihn-an-diogenes-witwe-erhebt-nach-toedlichem-bootsunfall-vorwuerfe-gegen-kapitaen.html",
+        "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-18-jaehriger-hortet-81-000-boeller-hessens-innenminister-fordert-haft-bei-angriffen-auf-polizei.html"
       ],
       "dominant_emotion": "sadness",
       "top_emotions": [
         {
           "emotion": "sadness",
-          "count": 4
+          "count": 6
         },
         {
-          "emotion": "disappointment",
+          "emotion": "amusement",
           "count": 2
         },
         {
-          "emotion": "curiosity",
+          "emotion": "fear",
           "count": 2
         }
       ]
@@ -239,31 +239,31 @@
       "source_id": "cicero",
       "source": "Cicero",
       "bias": "conservative-liberal",
-      "article_count": 40,
+      "article_count": 47,
       "sample_titles": [
-        "Unterschätzter Linkspopulismus - Populismus mit moralischer Tarnkappe",
-        "Das sind unsere Gewinner und Verlierer 2026 - Ulrich Siegmund, Jürgen Klopp, Issa Remmo",
-        "Eskalation in der Karibik - Trump befiehlt US-Angriff auf Kuba",
-        "Literaturen im Dezember - Joachim Fest, surreale Innenwelten, Doppelkrise von 1956"
+        "Verbotene Liebe - China denkt bei KI deutlich weiter als Europa",
+        "UN verabschiedet Iran-Resolution - Die Achse der Autokraten gegen die Menschenrechte",
+        "Meistgelesene Artikel 2026: Dezember - „Wetten, dass …?“ mit den Kaulitz-Brüdern: Hochamt des deutschen Spießers",
+        "Mehr Schröder, Sabbatjahr für den Gesetzgeber, Frieden für die Ukraine - Unser politischer Wunschzettel für 2027"
       ],
       "urls": [
-        "https://www.cicero.de/kultur/unterschatzter-linkspopulismus-moralismus",
-        "https://www.cicero.de/innenpolitik/der-jahresruckblick-unserer-redaktion-das-sind-die-gewinner-und-verlierer-2026",
-        "https://www.cicero.de/aussenpolitik/eskalation-in-der-karibik-trump-befiehlt-us-angriff-auf-kuba",
-        "https://www.cicero.de/kultur/fest-seiler-augstein-suezkanal-literaturen"
+        "https://www.cicero.de/kultur/china-sexroboter-kunstliche-intelligenz",
+        "https://www.cicero.de/aussenpolitik/un-verabschiedet-iran-resolution-die-achse-der-autokraten-gegen-die-menschenrechte",
+        "https://www.cicero.de/kultur/meistgelesene-artikel-2026-dezember-wetten-dass-mit-den-kaulitz-brudern-hochamt-des-deutschen-spiessers",
+        "https://www.cicero.de/innenpolitik/politischer-wunschzettel-fur-2027"
       ],
       "dominant_emotion": "love",
       "top_emotions": [
         {
           "emotion": "love",
-          "count": 9
+          "count": 10
         },
         {
-          "emotion": "approval",
+          "emotion": "amusement",
           "count": 3
         },
         {
-          "emotion": "confusion",
+          "emotion": "approval",
           "count": 3
         }
       ]
@@ -272,23 +272,56 @@
       "source_id": "sz",
       "source": "Süddeutsche Zeitung",
       "bias": "left-liberal",
-      "article_count": 29,
+      "article_count": 31,
       "sample_titles": [
-        "Familientrio: Wie unterstütze ich eine Freundin, deren Sohn oft „durchdreht“?",
-        "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
-        "Neuer Untersuchungsausschuss: Wie Israel die Wahrheit über den 7. Oktober erfahren will",
-        "Baurechtsstreit: Dem Erdboden gleich"
+        "Mordkommission ermittelt: Toter Mann im Haus entdeckt: Sohn unter Tatverdacht",
+        "Krieg in Nahost: Viele Tote bei israelischen Angriffen in Gaza – trotz Waffenruhe",
+        "Parken, Kitas, Naturschutz: Was sich in Bayern 2027 ändert",
+        "Familientrio: Wie unterstütze ich eine Freundin, deren Sohn oft „durchdreht“?"
       ],
       "urls": [
-        "https://www.sueddeutsche.de/leben/familientrio-nora-imlau-jacinta-nandi-herbert-renz-polster-adhs-ads-neurodivergentes-kind-aggression-li.3602154",
-        "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-medienkonzern-guetersloh-li.3589864",
-        "https://www.sueddeutsche.de/politik/israel-hamas-7-oktober-2023-untersuchungsausschuss-gaza-li.3598068",
-        "https://www.sueddeutsche.de/muenchen/wolfratshausen/wolfratshausen-schwarzbauten-isarspitz-abriss-2026-baurecht-li.3583294"
+        "https://www.sueddeutsche.de/muenchen/pasing-obermenzing-toetungsdelikt-muenchen-mordkommission-festnahme-li.3603785",
+        "https://www.sueddeutsche.de/politik/liveblog-nahost-gaza-tote-israel-luftangriffe-hamas-li.3600447",
+        "https://www.sueddeutsche.de/bayern/bayern-tanken-parken-baykibig-kita-reform-naturschutz-2027-li.3600040",
+        "https://www.sueddeutsche.de/leben/familientrio-nora-imlau-jacinta-nandi-herbert-renz-polster-adhs-ads-neurodivergentes-kind-aggression-li.3602154"
       ],
-      "dominant_emotion": "optimism",
+      "dominant_emotion": "sadness",
       "top_emotions": [
         {
+          "emotion": "sadness",
+          "count": 3
+        },
+        {
+          "emotion": "annoyance",
+          "count": 2
+        },
+        {
           "emotion": "optimism",
+          "count": 2
+        }
+      ]
+    },
+    "taz": {
+      "source_id": "taz",
+      "source": "taz",
+      "bias": "left",
+      "article_count": 30,
+      "sample_titles": [
+        "Stationäre Eltern-Kind-Therapie: Wenn es in der Familie nicht mehr geht",
+        "AfD und rechtsextreme Identitäre: Unvereinbar vereint",
+        "Vierjährige aus München rückgeschoben: It’s the system, stupid",
+        "Buch über russische Desinformation: Propaganda für die ganze Familie"
+      ],
+      "urls": [
+        "https://taz.de/Stationaere-Eltern-Kind-Therapie/!6222992/",
+        "https://taz.de/AfD-und-rechtsextreme-Identitaere/!6241901/",
+        "https://taz.de/Vierjaehrige-aus-Muenchen-rueckgeschoben/!6236033/",
+        "https://taz.de/Buch-ueber-russische-Desinformation/!6238991/"
+      ],
+      "dominant_emotion": "annoyance",
+      "top_emotions": [
+        {
+          "emotion": "annoyance",
           "count": 3
         },
         {
@@ -296,7 +329,7 @@
           "count": 3
         },
         {
-          "emotion": "annoyance",
+          "emotion": "confusion",
           "count": 2
         }
       ]
@@ -305,7 +338,7 @@
       "source_id": "handelsblatt",
       "source": "Handelsblatt",
       "bias": "economic-liberal",
-      "article_count": 24,
+      "article_count": 22,
       "sample_titles": [
         "Bildung: Wie junge Kinder fit für die Schule gemacht werden sollen",
         "Porträt: Miguel Díaz-Canel, der starke Mann Kubas – oder ein ohnmächtiger Präsident?",
@@ -334,61 +367,28 @@
         }
       ]
     },
-    "taz": {
-      "source_id": "taz",
-      "source": "taz",
-      "bias": "left",
-      "article_count": 24,
-      "sample_titles": [
-        "Männer bei der Geburt: „Wer ist da nicht überfordert?“",
-        "Weihnachten mit der Familie: Friendsmas statt Familiendrama",
-        "Zwangsräumungen wegen Brandschutzmängeln: Zu Unrecht geräumt?",
-        "Entwicklungsforscher über Babys: „Kinder sind aktive Gestalter ihrer eigenen Entwicklung“"
-      ],
-      "urls": [
-        "https://taz.de/Maenner-bei-der-Geburt/!6235392/",
-        "https://taz.de/Weihnachten-mit-der-Familie/!6239861/",
-        "https://taz.de/Zwangsraeumungen-wegen-Brandschutzmaengeln/!6236348/",
-        "https://taz.de/Entwicklungsforscher-ueber-Babys/!6235284/"
-      ],
-      "dominant_emotion": "sadness",
-      "top_emotions": [
-        {
-          "emotion": "sadness",
-          "count": 3
-        },
-        {
-          "emotion": "confusion",
-          "count": 2
-        },
-        {
-          "emotion": "excitement",
-          "count": 2
-        }
-      ]
-    },
     "nzz": {
       "source_id": "nzz",
       "source": "Neue Zürcher Zeitung",
       "bias": "conservative-liberal",
       "article_count": 21,
       "sample_titles": [
-        "VIDEO - Kocht er den besten jüdischen Eintopf der Welt?",
-        "So schützt man das Vermögen der Familie: Zwei Anwälte geben wichtige Tipps zum Erben und Vererben",
-        "Wer hat in Kuba das Sagen? Ein Blick auf das Führungspersonal der Insel",
-        "Mehrfamilienhauses in Leverkusen eingestürzt: Zwei Tote aus den Trümmern geborgen, zehn Personen vermisst"
+        "Seinem Grossvater sagte er, er werde Kuba befreien. Dafür opferte Marco Rubio fast alles. Sogar geflohene Kubaner",
+        "Der Kreml mobilisiert selbst Väterchen Frost für den Krieg",
+        "Weltliterarische Vermessungen des schrecklichen 20. Jahrhunderts – der grosse serbische Schriftsteller Bora Ćosić ist gestorben",
+        "VIDEO - Kocht er den besten jüdischen Eintopf der Welt?"
       ],
       "urls": [
-        "https://www.nzz.ch/shorts/kocht-er-den-besten-juedischen-eintopf-der-welt-ld.10098817",
-        "https://www.nzz.ch/finanzen/so-schuetzt-man-das-vermoegen-der-familie-zwei-anwaelte-geben-wichtige-tipps-zum-erben-und-vererben-ld.10095198",
-        "https://www.nzz.ch/international/wer-hat-in-kuba-das-sagen-ein-blick-auf-das-fuehrungspersonal-der-insel-ld.10103726",
-        "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505"
+        "https://www.nzz.ch/international/marco-rubios-endspiel-der-kampf-um-ein-freies-kuba-ld.10104408",
+        "https://www.nzz.ch/panorama/der-kreml-mobilisiert-selbst-vaeterchen-frost-fuer-den-krieg-ld.10103839",
+        "https://www.nzz.ch/feuilleton/weltliterarische-vermessungen-des-schrecklichen-20-jahrhunderts-der-grosse-serbische-schriftsteller-bora-osi-ist-gestorben-ld.10006973",
+        "https://www.nzz.ch/shorts/kocht-er-den-besten-juedischen-eintopf-der-welt-ld.10098817"
       ],
       "dominant_emotion": "approval",
       "top_emotions": [
         {
           "emotion": "approval",
-          "count": 3
+          "count": 2
         },
         {
           "emotion": "grief",
@@ -400,22 +400,55 @@
         }
       ]
     },
+    "zdf": {
+      "source_id": "zdf",
+      "source": "ZDF heute",
+      "bias": "neutral",
+      "article_count": 20,
+      "sample_titles": [
+        "Kubas Führung ruft nach US-Angriff zu Geschlossenheit auf",
+        "Familie hielt 84 verwahrloste Hunde",
+        "Hogwarts-Zug für Kinder in der Ukraine",
+        "Kinderarmut, Vereine, Erholung: Ihr Kreis im Sozialcheck"
+      ],
+      "urls": [
+        "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html",
+        "https://www.zdfheute.de/video/panorama-grossbritannien-hunde-verwahrlosung-video-100.html",
+        "https://www.zdfheute.de/video/panorama-hogwarts-express-ukraine-weihnachten-kinder-video-100.html",
+        "https://www.zdfheute.de/wissen/kinderarmut-kita-verein-kreise-sozialcheck-100.html"
+      ],
+      "dominant_emotion": "admiration",
+      "top_emotions": [
+        {
+          "emotion": "admiration",
+          "count": 2
+        },
+        {
+          "emotion": "grief",
+          "count": 1
+        },
+        {
+          "emotion": "disappointment",
+          "count": 1
+        }
+      ]
+    },
     "tichys": {
       "source_id": "tichys",
       "source": "Tichys Einblick",
       "bias": "far-right",
-      "article_count": 21,
+      "article_count": 19,
       "sample_titles": [
+        "Arbeitspflicht im Kriegsfall: Staat kann künftig auch Mütter und Schwerbehinderte heranziehen",
         "Kita-Betreuung wird teurer: Immer mehr Bundesländer greifen Eltern tiefer in die Taschen",
         "Hans-Georg Maaßen über Haft von Ex-BND-Chef August Hanning – TE-Wecker am 26. Dezember 2026",
-        "Afghanischen Migranten sei Abschiebung nach Spanien nicht zumutbar",
-        "BAMF-Sprachpolizei zu Weihnachten: Sagt nicht „Asylmissbrauch“"
+        "Afghanischen Migranten sei Abschiebung nach Spanien nicht zumutbar"
       ],
       "urls": [
+        "https://www.tichyseinblick.de/daili-es-sentials/arbeitspflicht-kriegsfall-auch-fuer-muetter-und-schwerbehinderte/",
         "https://www.tichyseinblick.de/daili-es-sentials/kita-gebuehren-2027/",
         "https://www.tichyseinblick.de/podcast/wecker-am-26-dezember-2026/",
-        "https://www.tichyseinblick.de/daili-es-sentials/abschiebung-nach-spanien-nicht-zumutbar/",
-        "https://www.tichyseinblick.de/daili-es-sentials/bamf-sprachpolizei-weihnachten-asylmissbrauch/"
+        "https://www.tichyseinblick.de/daili-es-sentials/abschiebung-nach-spanien-nicht-zumutbar/"
       ],
       "dominant_emotion": "approval",
       "top_emotions": [
@@ -437,7 +470,7 @@
       "source_id": "zeit",
       "source": "Zeit Online",
       "bias": "left-liberal",
-      "article_count": 20,
+      "article_count": 16,
       "sample_titles": [
         "Härtefallregelung beim Familiennachzug: Fast alle Ersuchen um Familiennachzug in Härtefällen abgelehnt",
         "Unfall auf A5: Sieben Menschen in Fünfsitzer - Familie verunglückt mit Auto",
@@ -450,12 +483,8 @@
         "https://www.zeit.de/news/2026-12/28/vorsaetze-fuer-2027-weniger-stress-und-mehr-zeit-fuer-familie",
         "https://www.zeit.de/bildung/2026-12/mathias-allemand-psychologie-universitaet-zuerich"
       ],
-      "dominant_emotion": "love",
+      "dominant_emotion": "fear",
       "top_emotions": [
-        {
-          "emotion": "love",
-          "count": 2
-        },
         {
           "emotion": "fear",
           "count": 1
@@ -463,38 +492,9 @@
         {
           "emotion": "anger",
           "count": 1
-        }
-      ]
-    },
-    "zdf": {
-      "source_id": "zdf",
-      "source": "ZDF heute",
-      "bias": "neutral",
-      "article_count": 18,
-      "sample_titles": [
-        "Kinderarmut, Vereine, Erholung: Ihr Kreis im Sozialcheck",
-        "Tote nach Hauseinsturz in Leverkusen",
-        "Hauseinsturz in Leverkusen: Toter in Trümmern gefunden",
-        "Explosion in Jülich: Wollte der Vermisste Böller bauen?"
-      ],
-      "urls": [
-        "https://www.zdfheute.de/wissen/kinderarmut-kita-verein-kreise-sozialcheck-100.html",
-        "https://www.zdfheute.de/video/panorama-leverkusen-wohnhaus-einsturz-tote-video-100.html",
-        "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html",
-        "https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html"
-      ],
-      "dominant_emotion": "admiration",
-      "top_emotions": [
-        {
-          "emotion": "admiration",
-          "count": 2
         },
         {
-          "emotion": "grief",
-          "count": 1
-        },
-        {
-          "emotion": "disappointment",
+          "emotion": "love",
           "count": 1
         }
       ]
@@ -538,39 +538,53 @@
       "bias": "far-right",
       "article_count": 4,
       "sample_titles": [
+        "Mehr Familiennachzug ab Sommer 2027?",
         "Ausgestoßene der Woche: Eiseskälte im „Sonnenschein“",
         "Die Kongo-Belgien-Connection: 446 Millionen in Sporttaschen",
-        "Am grünen Wesen soll Afrika genesen",
-        "Als wir noch selber bestimmten, wohin die Reise geht"
+        "Am grünen Wesen soll Afrika genesen"
       ],
       "urls": [
+        "https://www.achgut.com/artikel/mehr_familiennachzug_ab_sommer_2027",
         "https://www.achgut.com/artikel/ausgestossene_der_woche_2026_12_25_eiseskaelte_im_sonnenschein",
         "https://www.achgut.com/artikel/kongo_Belgien_446_millionen_in_sporttaschen_und_im_porsche",
-        "https://www.achgut.com/artikel/am_gruenen_wesen_soll_afrika_genesen",
-        "https://www.achgut.com/artikel/als_wir_noch_selbst_bestimmten_wohin_die_reise_geht"
+        "https://www.achgut.com/artikel/am_gruenen_wesen_soll_afrika_genesen"
       ],
-      "dominant_emotion": "sadness",
+      "dominant_emotion": "optimism",
       "top_emotions": [
         {
-          "emotion": "sadness",
+          "emotion": "optimism",
           "count": 1
         },
         {
-          "emotion": "approval",
+          "emotion": "sadness",
           "count": 1
         }
       ]
+    },
+    "dw": {
+      "source_id": "dw",
+      "source": "Deutsche Welle",
+      "bias": "neutral",
+      "article_count": 1,
+      "sample_titles": [
+        "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen"
+      ],
+      "urls": [
+        "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-news-1089-xml-mrss"
+      ],
+      "dominant_emotion": "neutral",
+      "top_emotions": []
     }
   },
   "bias_distribution": {
-    "populist-mixed": 81,
-    "right-conservative": 155,
-    "economic-liberal": 24,
-    "conservative-liberal": 146,
-    "left-liberal": 207,
-    "left": 24,
-    "neutral": 132,
-    "far-right": 31
+    "populist-mixed": 85,
+    "left-liberal": 197,
+    "right-conservative": 162,
+    "conservative-liberal": 149,
+    "left": 30,
+    "neutral": 126,
+    "far-right": 29,
+    "economic-liberal": 22
   },
   "statements": {
     "de": {
@@ -582,5 +596,5 @@
       "controversial_points": "Synthesis not available."
     }
   },
-  "cached_at": "2026-12-30T12:10:04.844635"
+  "cached_at": "2027-01-02T11:44:03.439372"
 }
